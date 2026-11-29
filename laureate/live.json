@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "sources": [
   {
    "source": "Opportunities for Africans",
@@ -9,7 +9,7 @@
   {
    "source": "Opportunity Desk",
    "ok": true,
-   "items": 3
+   "items": 2
   },
   {
    "source": "Opportunities Corners",
@@ -18,8 +18,8 @@
   },
   {
    "source": "Scholarship Region",
-   "ok": true,
-   "items": 7
+   "ok": false,
+   "error": "not well-formed (invalid token): line 1, column 119"
   },
   {
    "source": "Opportunities for Youth",
@@ -56,6 +56,56 @@
   }
  ],
  "items": [
+  {
+   "title": "One Future Conference Switzerland 2027 (Fully Funded)",
+   "link": "https://opportunitiescorners.com/one-future-conference-switzerland-2027/",
+   "date": "2026-11-29",
+   "source": "Opportunities Corners",
+   "official": false,
+   "ids": [],
+   "summary": "Applications are now open for the One Future Conference Switzerland 2027, an international conference taking place in Geneva, Switzerland, from 14th to 17th April 2027, organized by One Future Confer…",
+   "seen": "2026-11-29"
+  },
+  {
+   "title": "Law AI Summer Fellowship 2027 in UK (Fully Funded)",
+   "link": "https://opportunitiescorners.com/law-ai-summer-fellowship-2027-in-uk/",
+   "date": "2026-11-29",
+   "source": "Opportunities Corners",
+   "official": false,
+   "ids": [],
+   "summary": "Applications are now open for the fully funded Law AI Summer Fellowship 2027, held in Cambridge, UK, and welcoming applicants from around the world. The fellowship has a duration of 10 weeks and incl…",
+   "seen": "2026-11-29"
+  },
+  {
+   "title": "The 1954 Project Luminary Award 2026: Apply for $1 Million in Unrestricted Funding and Three Years of Strategic Support for Education Leaders",
+   "link": "https://opportunitiesforyouth.org/2026/11/29/the-1954-project-luminary-award-2026-apply-for-1-million-in-unrestricted-funding-and-three-years-of-strategic-support-for-education-leaders/",
+   "date": "2026-11-29",
+   "source": "Opportunities for Youth",
+   "official": false,
+   "ids": [],
+   "summary": "Are you an education leader building an organization that is creating meaningful change for Black students, families and communities? Do you have an established record of leadership, a clear vision f…",
+   "seen": "2026-11-29"
+  },
+  {
+   "title": "Harry Frank Guggenheim African Fellow Awards 2027-2028 ($10,000 grant)",
+   "link": "https://opportunitydesk.org/2026/11/28/harry-frank-guggenheim-african-fellow-awards-2027-2028/",
+   "date": "2026-11-28",
+   "source": "Opportunity Desk",
+   "official": false,
+   "ids": [],
+   "summary": "Deadline: January 15, 2027 Applications are open for the Harry Frank Guggenheim African Fellow Awards 2027-2028. The Harry Frank Guggenheim African Fellow Awards (formerly the Harry Frank Guggenheim …",
+   "seen": "2026-11-29"
+  },
+  {
+   "title": "Heidelberg Laureate Forum 2027 in Germany (Fully Funded)",
+   "link": "https://opportunitiescorners.com/heidelberg-laureate-forum-2027/",
+   "date": "2026-11-28",
+   "source": "Opportunities Corners",
+   "official": false,
+   "ids": [],
+   "summary": "Applications are now open for the 14th Heidelberg Laureate Forum 2027 in Germany. A fully funded annual forum in Heidelberg from September 12 to 17, 2027. Undergraduate, Master’s, graduate, PhD, and …",
+   "seen": "2026-11-29"
+  },
   {
    "title": "Erasmus Mundus Master Nanoscience and Nanotechnology",
    "link": "http://www.emm-nano.org/",
@@ -1650,56 +1700,6 @@
    "official": false,
    "ids": [],
    "summary": "Refugee students seeking access to higher education have several scholarship opportunities to consider for the 2026–2027 academic period. A new list shared by the Local Engagement Refugee Research Ne…",
-   "seen": "2026-11-15"
-  },
-  {
-   "title": "HZDR Summer Student Program 2027 in Germany (Fully Funded)",
-   "link": "https://opportunitiescorners.com/hzdr-summer-student-program-2027/",
-   "date": "2026-11-15",
-   "source": "Opportunities Corners",
-   "official": false,
-   "ids": [],
-   "summary": "Another Summer Program in Europe is now open for applications! Applications are now being accepted for the HZDR Summer Student Program 2027 in Germany, which welcomes international students from all …",
-   "seen": "2026-11-16"
-  },
-  {
-   "title": "Summer Programs in Europe in 2027 (Fully Funded)",
-   "link": "https://opportunitiescorners.com/summer-programs-in-europe-in-2027/",
-   "date": "2026-11-14",
-   "source": "Opportunities Corners",
-   "official": false,
-   "ids": [],
-   "summary": "Europe is Calling. Your European Summer Adventure Starts Here! Exciting Summer Programs in Europe in 2027. Whether you’re an undergraduate student, a Master’s or PhD candidate, a young professional, …",
-   "seen": "2026-11-14"
-  },
-  {
-   "title": "Ocean Futures Fellowship 2027: Building Ocean Career Pathways",
-   "link": "https://opportunitydesk.org/2026/11/14/ocean-futures-fellowship-2027-building-ocean-career-pathways/",
-   "date": "2026-11-14",
-   "source": "Opportunity Desk",
-   "official": false,
-   "ids": [],
-   "summary": "Deadline: November 17, 2026 Applications are open for the Ocean Futures Fellowship 2027. The Ocean Futures Fellowship empowers the next generation of ocean professionals, equipping them to address pr…",
-   "seen": "2026-11-15"
-  },
-  {
-   "title": "Food and Agriculture Organization of the United Nations (UN FAO) Award for Innovation 2027 ($10,000 prize)",
-   "link": "https://opportunitydesk.org/2026/11/14/un-fao-award-for-innovation-2027/",
-   "date": "2026-11-14",
-   "source": "Opportunity Desk",
-   "official": false,
-   "ids": [],
-   "summary": "Deadline: December 31, 2026 Applications are open for the UN FAO Award for Innovation 2027. At its Forty-second session, the Food and Agriculture Organization of the United Nations (FAO) Conference d…",
-   "seen": "2026-11-15"
-  },
-  {
-   "title": "Council of Europe Grants for Civil Society Organisations 2026 (up to €20,000)",
-   "link": "https://opportunitydesk.org/2026/11/14/council-of-europe-grants-for-civil-society-organisations-2026/",
-   "date": "2026-11-14",
-   "source": "Opportunity Desk",
-   "official": false,
-   "ids": [],
-   "summary": "Deadline: December 2, 2026 Applications are open for the Council of Europe Grants for Civil Society Organisations 2026. The Council of Europe’s democratic institutions and civil society division is g…",
    "seen": "2026-11-15"
   }
  ]
