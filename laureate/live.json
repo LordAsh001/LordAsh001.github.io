@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "sources": [
   {
    "source": "Opportunities for Africans",
@@ -9,7 +9,7 @@
   {
    "source": "Opportunity Desk",
    "ok": true,
-   "items": 2
+   "items": 3
   },
   {
    "source": "Opportunities Corners",
@@ -18,13 +18,13 @@
   },
   {
    "source": "Scholarship Region",
-   "ok": false,
-   "error": "not well-formed (invalid token): line 1, column 119"
+   "ok": true,
+   "items": 7
   },
   {
    "source": "Opportunities for Youth",
-   "ok": true,
-   "items": 3
+   "ok": false,
+   "error": "HTTP Error 403: Forbidden"
   },
   {
    "source": "Commonwealth Scholarship Commission",
@@ -56,6 +56,96 @@
   }
  ],
  "items": [
+  {
+   "title": "CDC Evaluation Fellowship Program Class of 2027",
+   "link": "https://opportunitydesk.org/2026/11/30/cdc-evaluation-fellowship-program-class-of-2027/",
+   "date": "2026-11-30",
+   "source": "Opportunity Desk",
+   "official": false,
+   "ids": [],
+   "summary": "Deadline: January 7, 2027 Applications are open for the CDC Evaluation Fellowship Program Class of 2027. The CDC Evaluation Fellowship Program (EFP) is a two-year fellowship that enhances the quality…",
+   "seen": "2026-11-30"
+  },
+  {
+   "title": "Innocent Chukwuma Social Impact (ICSI) Youth Fellowship Programme 2027-2028",
+   "link": "https://opportunitydesk.org/2026/11/30/icsi-youth-fellowship-programme-2027-2028/",
+   "date": "2026-11-30",
+   "source": "Opportunity Desk",
+   "official": false,
+   "ids": [],
+   "summary": "Deadline: January 8, 2027 Applications are open for the ICSI Youth Fellowship Programme 2027-2028. The ICSI Youth Fellowship Programme is the flagship initiative of the Chair. It supports young peopl…",
+   "seen": "2026-11-30"
+  },
+  {
+   "title": "Trinity Leadership Fellowship 2027 in USA (Fully Funded)",
+   "link": "https://opportunitiescorners.com/trinity-leadership-fellowship-2027-in-usa/",
+   "date": "2026-11-30",
+   "source": "Opportunities Corners",
+   "official": false,
+   "ids": [],
+   "summary": "Another Fully Funded Fellowship opportunity is available in the USA! Are you ready to experience some unforgettable moments in New York City, the city that never sleeps? Applications are now open for…",
+   "seen": "2026-11-30"
+  },
+  {
+   "title": "Rest and Resilience Fellowship in Germany 2027 (Fully Funded)",
+   "link": "https://opportunitiescorners.com/rest-and-resilience-fellowship-in-germany-2027/",
+   "date": "2026-11-30",
+   "source": "Opportunities Corners",
+   "official": false,
+   "ids": [],
+   "summary": "Applications are now open for the Rest & Resilience Fellowship 2027 in Germany. This fully funded fellowship is offered by the taz Panter Foundation for six months in Berlin, Germany. The program wil…",
+   "seen": "2026-11-30"
+  },
+  {
+   "title": "2027 Mono Fellowship Programme For Young Nigerians | How To Apply",
+   "link": "https://www.scholarshipregion.com/mono-fellowship-programme/",
+   "date": "2026-11-30",
+   "source": "Scholarship Region",
+   "official": false,
+   "ids": [],
+   "summary": "Mono, a financial technology company, is welcoming applications for its 2027 fellowship program for early-career professionals. The 2027 Mono Fellowship Program is a six-month opportunity for young N…",
+   "seen": "2026-11-30"
+  },
+  {
+   "title": "2027 International Capital Market Association (ICMA) Scholarship For Africans, Asians, and Latin Americans (APPLY)",
+   "link": "https://www.scholarshipregion.com/international-capital-market-association-icma-scholarship/",
+   "date": "2026-11-30",
+   "source": "Scholarship Region",
+   "official": false,
+   "ids": [],
+   "summary": "Applications are now open for the 2027 International Capital Market Association (ICMA) Scholarship Programme. The International Capital Market Association (ICMA) offers an online annual scholarship p…",
+   "seen": "2026-11-30"
+  },
+  {
+   "title": "University College London (UCL) MBA Health Scholarships 2027 | Step-by-Step Process",
+   "link": "https://www.scholarshipregion.com/ucl-mba-health-scholarships/",
+   "date": "2026-11-30",
+   "source": "Scholarship Region",
+   "official": false,
+   "ids": [],
+   "summary": "The UCL Global Business School for Health is calling on international and UK students to apply for its 2027 MBA Health Scholarships. Through the MBA Health Scholarships, the University College London…",
+   "seen": "2026-11-30"
+  },
+  {
+   "title": "American University of Beirut (AUB) ACTS Scholarship For Undergraduates 2027 (Fully Funded)",
+   "link": "https://www.scholarshipregion.com/american-university-acts-scholarship/",
+   "date": "2026-11-30",
+   "source": "Scholarship Region",
+   "official": false,
+   "ids": [],
+   "summary": "The American University of Beirut (AUB) invites suitably qualified for the ACTS Scholarship for undergraduate students from home and foreign countries. The American University of Beirut Scholarship i…",
+   "seen": "2026-11-30"
+  },
+  {
+   "title": "University of Manchester Humanitarian Scholarship 2027 in UK | Fully Funded",
+   "link": "https://www.scholarshipregion.com/university-of-manchester-humanitarian-scholarship/",
+   "date": "2026-11-30",
+   "source": "Scholarship Region",
+   "official": false,
+   "ids": [],
+   "summary": "The University of Manchester in the United Kingdom (UK) is pleased to offer fully funded Humanitarian Scholarships to undergraduate international students. The University of Manchester Humanitarian S…",
+   "seen": "2026-11-30"
+  },
   {
    "title": "One Future Conference Switzerland 2027 (Fully Funded)",
    "link": "https://opportunitiescorners.com/one-future-conference-switzerland-2027/",
@@ -1607,100 +1697,6 @@
    "ids": [],
    "summary": "Applications are open for the Leadership & Peace Summit Morocco 2027, an international summit bringing together emerging leaders, young professionals, students, changemakers, and peace advocates from…",
    "seen": "2026-11-16"
-  },
-  {
-   "title": "UNIQLO Global Management Program 2027 in Japan (Fully Funded)",
-   "link": "https://opportunitiescorners.com/uniqlo-global-management-program-2027/",
-   "date": "2026-11-16",
-   "source": "Opportunities Corners",
-   "official": false,
-   "ids": [],
-   "summary": "Applications are now open for the UNIQLO Global Management Program 2027 in Japan. It is a fully funded 6 Day intensive program in Japan and is open to students from all around the world. The Global M…",
-   "seen": "2026-11-16"
-  },
-  {
-   "title": "2027 DAAD AgEcon Scholarship in Germany For Developing Countries (Fully Funded)",
-   "link": "https://www.scholarshipregion.com/daad-agecon-scholarship/",
-   "date": "2026-11-16",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [
-    "daad-epos"
-   ],
-   "summary": "The 2027 University of Hohenheim DAAD EPOS Scholarships are funded by the German Government to support international students from developing countries seeking to pursue master’s degrees in Agricultu…",
-   "seen": "2026-11-16"
-  },
-  {
-   "title": "Master Mind Ku Leven Scholarship in Belgium 2027 | Fully Funded",
-   "link": "https://www.scholarshipregion.com/master-mind-ku-leven-scholarship/",
-   "date": "2026-11-16",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "The Master Mind Ku Leven Scholarships are awarded to highly passionate international students with strong academic records to study in Belgium. The Master Mind Scholarship includes a €10,750 grant an…",
-   "seen": "2026-11-16"
-  },
-  {
-   "title": "Brunel University London Commonwealth Shared Scholarship 2027 | Fully Funded",
-   "link": "https://www.scholarshipregion.com/brunel-university-london-commonwealth-shared-scholarship/",
-   "date": "2026-11-16",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [
-    "csc-masters"
-   ],
-   "summary": "Interested in studying in the UK for free? Apply for the 2027 Brunel University London Commonwealth Shared Scholarship. The Commonwealth Shared Scholarship at Brunel University London provides full t…",
-   "seen": "2026-11-16"
-  },
-  {
-   "title": "International Court of Justice Judicial Fellowship Programme 2027-2028",
-   "link": "https://opportunitydesk.org/2026/11/16/icj-judicial-fellowship-2027-2028/",
-   "date": "2026-11-16",
-   "source": "Opportunity Desk",
-   "official": false,
-   "ids": [],
-   "summary": "Deadline: February 5, 2027 Applications are open for the International Court of Justice Judicial Fellowship Programme 2027-2028. The Judicial Fellowship Programme, formerly known as the University Tr…",
-   "seen": "2026-11-17"
-  },
-  {
-   "title": "Zoom AI Launchpad Startup Grants 2027",
-   "link": "https://opportunitydesk.org/2026/11/16/zoom-ai-launchpad-startup-grants-2027/",
-   "date": "2026-11-16",
-   "source": "Opportunity Desk",
-   "official": false,
-   "ids": [],
-   "summary": "Deadline: On Rolling Basis Applications are open for the Zoom AI Launchpad Startup Grants 2027. AI Launchpad is a grant program designed for startups building innovative products powered by artificia…",
-   "seen": "2026-11-17"
-  },
-  {
-   "title": "Food and Agriculture Organization of the United Nations (UN FAO) Award for Achievement 2027 (up to $10,000)",
-   "link": "https://opportunitydesk.org/2026/11/16/un-fao-award-for-achievement-2027/",
-   "date": "2026-11-16",
-   "source": "Opportunity Desk",
-   "official": false,
-   "ids": [],
-   "summary": "Deadline: December 31, 2026 Applications are open for the Food and Agriculture Organization of the United Nations (UN FAO) Award for Achievement 2027. The award recognises the outstanding performance…",
-   "seen": "2026-11-17"
-  },
-  {
-   "title": "ECOWAS WAHO Public Health Scholarships 2027 (Fully Funded)",
-   "link": "https://www.scholarshipregion.com/ecowas-waho-public-health-scholarship/",
-   "date": "2026-11-16",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "The West African Health Organisation (WAHO), in partnership with the Association Galien Africa (AGA), is inviting applications for the ECOWAS WAHO Public Health Scholarships 2026–2027. The programme …",
-   "seen": "2026-11-17"
-  },
-  {
-   "title": "9 Scholarship Opportunities for Refugees in 2026–2027: Undergraduate, Master’s and PhD Funding in Africa, Europe, North America and Latin America",
-   "link": "https://opportunitiesforyouth.org/2026/11/15/9-scholarship-opportunities-for-refugees-in-2026-2027-undergraduate-masters-and-phd-funding-in-africa-europe-north-america-and-latin-america/",
-   "date": "2026-11-15",
-   "source": "Opportunities for Youth",
-   "official": false,
-   "ids": [],
-   "summary": "Refugee students seeking access to higher education have several scholarship opportunities to consider for the 2026–2027 academic period. A new list shared by the Local Engagement Refugee Research Ne…",
-   "seen": "2026-11-15"
   }
  ]
 }
