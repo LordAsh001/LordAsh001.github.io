@@ -28,6 +28,7 @@ const FEEDS = [
   { name: "Google News · Comedy", url: gnews('Nigerian (comedian OR "skit maker" OR "stand-up")'), field: "comedy" },
   { name: "Google News · Journalism", url: gnews('Nigerian journalist OR "press freedom" Nigeria'), field: "journalism" },
   { name: "Google News · Digital Creators", url: gnews('Nigerian (influencer OR "content creator" OR YouTuber OR TikToker)'), field: "digital" },
+  { name: "Google News · AI in the arts", url: gnews('Nigeria ("artificial intelligence" OR "AI-generated" OR "AI music" OR "AI film" OR ChatGPT OR deepfake) (music OR Nollywood OR film OR author OR book OR comedian OR creators OR journalism)'), field: null, ai: true },
   { name: "Google News · Deaths", url: gnews('Nigerian (actor OR actress OR singer OR musician OR writer OR comedian OR journalist) dies'), field: null },
   // publisher feeds
   { name: "Brittle Paper", url: "https://brittlepaper.com/feed/", field: "literature" },
@@ -67,7 +68,7 @@ async function fetchFeed(f) {
     if (src) { source = decode(src[1]); title = title.replace(new RegExp("\\s+-\\s+" + source.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "$"), ""); }
     const link = tag(it, "link") || (it.match(/<link[^>]*href="([^"]+)"/i) || [])[1] || "";
     const date = new Date(tag(it, "pubDate") || tag(it, "dc:date") || Date.now());
-    return { title, link, source, date: isNaN(date) ? new Date().toISOString() : date.toISOString(), summary: tag(it, "description").slice(0, 300), feedField: f.field };
+    return { title, link, source, date: isNaN(date) ? new Date().toISOString() : date.toISOString(), summary: tag(it, "description").slice(0, 300), feedField: f.field, aiFeed: !!f.ai };
   }).filter(x => x.title && x.link);
 }
 
@@ -105,12 +106,14 @@ for (const f of FEEDS) {
   await sleep(800);
 }
 
+// stories about artificial intelligence in the creative fields (AI written in capitals, so "ai" inside words never matches)
+const AI_RE = /(\bA\.?I\b|\bAI-|artificial intelligence|generative|ChatGPT|\bSuno\b|\bUdio\b|OpenAI.s Sora|Sora 2|Midjourney|deepfakes?|voice clon\w*|machine learning|chatbot)/;
 const cutoff = Date.now() - KEEP_DAYS * 864e5;
 const byKey = new Map();
 for (const x of [...(prev.items || []), ...all]) {
   if (Date.parse(x.date) < cutoff) continue;
   const key = x.title.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim().slice(0, 120);
-  if (byKey.has(key)) continue;
+  if (byKey.has(key)) { if (x.aiFeed === false && byKey.get(key).aiOnly) byKey.get(key).aiOnly = false; continue; }
   const text = x.title + " " + (x.summary || "");
   const matched = x.people || nameRes.filter(([, re]) => re.test(text)).map(([n]) => n).slice(0, 6);
   const kinds = x.kinds || KIND.filter(([, re]) => re.test(x.title)).map(([k]) => k);
@@ -122,7 +125,9 @@ for (const x of [...(prev.items || []), ...all]) {
   }
   // keep only items relevant to the creative fields
   if (!fields.size) continue;
-  byKey.set(key, { title: x.title, link: x.link, source: x.source, date: x.date, fields: [...fields], people: matched, kinds });
+  const ai = x.ai ?? AI_RE.test(x.title + " " + (x.summary || ""));
+  const aiOnly = x.aiOnly ?? !!x.aiFeed; // found only by the AI search, so it is left out of the share-of-coverage measure
+  byKey.set(key, { title: x.title, link: x.link, source: x.source, date: x.date, fields: [...fields], people: matched, kinds, ...(ai ? { ai: true } : {}), ...(aiOnly ? { aiOnly: true } : {}) });
 }
 const items = [...byKey.values()].sort((a, b) => b.date.localeCompare(a.date)).slice(0, MAX_ITEMS);
 
@@ -194,7 +199,23 @@ if (TOKEN) {
 }
 const alerts = [...toIssue, ...digest].map(t => ({ kind: t.kind, name: t.name, title: t.it.title, link: t.it.link, date: t.it.date }));
 
-await fs.writeFile(OUT, JSON.stringify({ updated: new Date().toISOString(), keepDays: KEEP_DAYS, sources, items, alerts: alerts.slice(0, 50) }));
-await fs.writeFile(STATE, JSON.stringify({ v2: !!state.v2, issued: [...issued].slice(-3000) }));
+// ---- AI watch: monthly tallies per field, kept for good (items themselves expire after KEEP_DAYS) ----
+// monthly[YYYY-MM][field] = [regular stories, regular stories mentioning AI, all AI stories]
+const monthly = state.monthly || {}, counted = new Set(state.counted || []);
+for (const it of items) {
+  const k = it.link;
+  if (counted.has(k)) continue;
+  counted.add(k);
+  const m = it.date.slice(0, 7);
+  monthly[m] = monthly[m] || {};
+  for (const f of ["all", ...it.fields]) {
+    const c = monthly[m][f] = monthly[m][f] || [0, 0, 0];
+    if (!it.aiOnly) { c[0]++; if (it.ai) c[1]++; }
+    if (it.ai) c[2]++;
+  }
+}
+
+await fs.writeFile(OUT, JSON.stringify({ updated: new Date().toISOString(), keepDays: KEEP_DAYS, sources, items, alerts: alerts.slice(0, 50), monthly }));
+await fs.writeFile(STATE, JSON.stringify({ v2: !!state.v2, issued: [...issued].slice(-3000), monthly, counted: [...counted].slice(-20000) }));
 console.log(`${items.length} items kept · ${all.length} fetched · ${sources.filter(s => s.ok).length}/${sources.length} sources ok · ${toIssue.length} death alerts · ${opened} issues opened · ${digested} digest items`);
 sources.filter(s => !s.ok).forEach(s => console.log("  source failed:", s.name, s.error));
