@@ -28,6 +28,9 @@ jobs:
       - name: Build state-traced directories
         continue-on-error: true
         run: node literature-landscape/bot/build-directory.mjs
+      - name: Count works per year (growth statistics)
+        continue-on-error: true
+        run: node literature-landscape/bot/build-stats.mjs
       - name: Refresh follower counts and records
         env:
           YT_API_KEY: ${{ secrets.YT_API_KEY }}
@@ -38,13 +41,16 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           mkdir -p /tmp/out/directory
           cp literature-landscape/data/followers.json /tmp/out/
+          cp literature-landscape/data/stats.json /tmp/out/ 2>/dev/null || true
           cp -r literature-landscape/data/directory/. /tmp/out/directory/ 2>/dev/null || true
           git fetch origin main
           git reset --hard origin/main
           mkdir -p literature-landscape/data/directory
           cp /tmp/out/followers.json literature-landscape/data/
+          cp /tmp/out/stats.json literature-landscape/data/ 2>/dev/null || true
           cp -r /tmp/out/directory/. literature-landscape/data/directory/
           git add literature-landscape/data/followers.json literature-landscape/data/directory
+          git add literature-landscape/data/stats.json 2>/dev/null || true
           if git diff --cached --quiet; then echo "No changes"; exit 0; fi
-          git commit -m "Literature Landscape: weekly directory and follower refresh"
+          git commit -m "Literature Landscape: weekly directory, statistics and follower refresh"
           git push origin HEAD:main
