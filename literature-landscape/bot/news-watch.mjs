@@ -125,6 +125,8 @@ for (const x of [...(prev.items || []), ...all]) {
   }
   // keep only items relevant to the creative fields
   if (!fields.size) continue;
+  // the AI search also returns stories from other countries; keep only those about Nigeria or people on the Landscape
+  if ((x.aiOnly ?? x.aiFeed) && !matched.length && !/Nigeri|Nollywood|Afrobeat|Kannywood|Naija|Lagos|Abuja|Yoruba|Igbo|Hausa/i.test(text)) continue;
   const ai = x.ai ?? AI_RE.test(x.title + " " + (x.summary || ""));
   const aiOnly = x.aiOnly ?? !!x.aiFeed; // found only by the AI search, so it is left out of the share-of-coverage measure
   byKey.set(key, { title: x.title, link: x.link, source: x.source, date: x.date, fields: [...fields], people: matched, kinds, ...(ai ? { ai: true } : {}), ...(aiOnly ? { aiOnly: true } : {}) });
@@ -201,7 +203,8 @@ const alerts = [...toIssue, ...digest].map(t => ({ kind: t.kind, name: t.name, t
 
 // ---- AI watch: monthly tallies per field, kept for good (items themselves expire after KEEP_DAYS) ----
 // monthly[YYYY-MM][field] = [regular stories, regular stories mentioning AI, all AI stories]
-const monthly = state.monthly || {}, counted = new Set(state.counted || []);
+const fresh3 = !state.v3; // v3: recount once after the Nigeria-only filter for AI stories
+const monthly = fresh3 ? {} : (state.monthly || {}), counted = new Set(fresh3 ? [] : (state.counted || []));
 for (const it of items) {
   const k = it.link;
   if (counted.has(k)) continue;
@@ -216,6 +219,6 @@ for (const it of items) {
 }
 
 await fs.writeFile(OUT, JSON.stringify({ updated: new Date().toISOString(), keepDays: KEEP_DAYS, sources, items, alerts: alerts.slice(0, 50), monthly }));
-await fs.writeFile(STATE, JSON.stringify({ v2: !!state.v2, issued: [...issued].slice(-3000), monthly, counted: [...counted].slice(-20000) }));
+await fs.writeFile(STATE, JSON.stringify({ v2: !!state.v2, v3: true, issued: [...issued].slice(-3000), monthly, counted: [...counted].slice(-20000) }));
 console.log(`${items.length} items kept · ${all.length} fetched · ${sources.filter(s => s.ok).length}/${sources.length} sources ok · ${toIssue.length} death alerts · ${opened} issues opened · ${digested} digest items`);
 sources.filter(s => !s.ok).forEach(s => console.log("  source failed:", s.name, s.error));
