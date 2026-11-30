@@ -16,14 +16,14 @@
 :root{
   --bg:#f6f4ee;--surface:#ffffff;--surface2:#efece3;--ink:#1c2321;--muted:#5d6763;--line:#dcd7ca;
   --accent:#1e7a55;--accent2:#b5651d;--accent-ink:#fff;--focus:#1e7a55;--shadow:0 10px 30px rgba(20,30,25,.10);
-  --gold:#a8791d;--chip:#e7e3d6;
+  --gold:#a8791d;--chip:#e7e3d6;--ai-band:rgba(208,71,138,.07);
   --s-literature:#2f6fb0;--s-poetry:#8a4fb3;--s-drama:#b0445a;--s-music:#c2711c;--s-film:#2f8f7a;--s-photography:#7a6a2f;--s-comedy:#b89a12;--s-journalism:#596a7d;--s-digital:#d0478a;
   --sans:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;--serif:'Fraunces',Georgia,serif;
 }
 :root[data-theme="dark"]{
   --bg:#12171a;--surface:#1a2125;--surface2:#222a2f;--ink:#e8ece9;--muted:#9aa6a1;--line:#2e383d;
   --accent:#3fb183;--accent2:#e39550;--accent-ink:#0d1512;--focus:#5fd0a0;--shadow:0 12px 34px rgba(0,0,0,.45);
-  --gold:#e0b45a;--chip:#273035;
+  --gold:#e0b45a;--chip:#273035;--ai-band:rgba(239,127,180,.09);
   --s-literature:#6aa5e0;--s-poetry:#b98be0;--s-drama:#e07a90;--s-music:#eda25a;--s-film:#5cc4ad;--s-photography:#c9b77a;--s-comedy:#e0c64a;--s-journalism:#9fb0c3;--s-digital:#ef7fb4;
 }
 @media (prefers-color-scheme: light){:root:not([data-theme="dark"]){}}
@@ -142,6 +142,17 @@ ul.works{list-style:none;padding-left:0}ul.works li{font-size:14px;margin:0 0 5p
 .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .check{display:flex!important;gap:10px;align-items:flex-start;font-weight:400!important}
 .check input{margin-top:3px}
+.g-charts{grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
+.g-multi{grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr))}
+.card.multi{text-align:left;font:inherit;color:inherit;cursor:pointer;padding:12px}.card.multi:hover{border-color:var(--tc)}
+.card h3 .unit,.unit{font:500 12px/1 var(--sans);color:var(--muted);margin-left:4px}
+svg.chart{width:100%;height:auto;display:block;margin:8px 0 6px;overflow:visible}
+.ch-grid{stroke:var(--line);stroke-width:1;stroke-dasharray:2 3}.ch-base{stroke:var(--muted);stroke-width:1}
+.ch-ax{fill:var(--muted);font:11px var(--sans)}svg.sm .ch-ax{font-size:10px}.ch-val{fill:var(--ink);font:600 11px var(--sans)}.ch-lab{fill:var(--muted);font:600 11px var(--sans)}
+.ch-dot{stroke:var(--surface);stroke-width:2;pointer-events:none}
+.ch-tip{position:fixed;z-index:120;pointer-events:none;background:var(--ink);color:var(--bg);font:600 12px/1.35 var(--sans);padding:6px 9px;border-radius:7px;max-width:280px;box-shadow:var(--shadow)}
+ul.ins{margin:0;padding-left:20px}ul.ins li{margin:0 0 10px;max-width:78ch}
+.tblwrap{overflow-x:auto}
 .foot{border-top:1px solid var(--line);padding-top:24px;padding-bottom:40px;color:var(--muted);font-size:13px}
 .menu{position:relative}
 .menu-list{position:absolute;top:calc(100% + 6px);left:0;z-index:50;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:6px;box-shadow:var(--shadow);min-width:240px}
@@ -289,10 +300,10 @@ function paintThumbs(root) {
 
 /* ---------- tabs & routing ---------- */
 function tabList() {
-  return [{ id: "overview", name: "Overview" }, ...DATA.sectors.map(s => ({ id: s.id, name: s.name, sector: true })), { id: "infrastructure", name: "Infrastructure" }, { id: "hall", name: "Hall of Fame" }, { id: "timeline", name: "Timeline" }, { id: "contribute", name: "Contribute" }, { id: "about", name: "About & data" }];
+  return [{ id: "overview", name: "Overview" }, ...DATA.sectors.map(s => ({ id: s.id, name: s.name, sector: true })), { id: "infrastructure", name: "Infrastructure" }, { id: "growth", name: "Growth & AI" }, { id: "hall", name: "Hall of Fame" }, { id: "timeline", name: "Timeline" }, { id: "contribute", name: "Contribute" }, { id: "about", name: "About & data" }];
 }
 function renderTabs(active) {
-  $("#tabs").innerHTML = tabList().map(t => `<button class="tab" role="tab" aria-selected="${t.id === active}" data-tab="${t.id}" style="${t.sector ? sectorVar(t.id) : t.id==="hall" ? "--tc:var(--gold)" : t.id==="infrastructure" ? "--tc:var(--accent2)" : ""}">${t.sector ? '<span class="dot"></span>' : ""}${esc(t.name)}</button>`).join("");
+  $("#tabs").innerHTML = tabList().map(t => `<button class="tab" role="tab" aria-selected="${t.id === active}" data-tab="${t.id}" style="${t.sector ? sectorVar(t.id) : t.id==="hall" ? "--tc:var(--gold)" : t.id==="infrastructure" ? "--tc:var(--accent2)" : t.id==="growth" ? "--tc:var(--s-digital)" : ""}">${t.sector ? '<span class="dot"></span>' : ""}${esc(t.name)}</button>`).join("");
   $("#tabs").querySelectorAll(".tab").forEach(b => b.addEventListener("click", () => { location.hash = "#/" + b.dataset.tab; }));
   const act = $("#tabs").querySelector('[aria-selected="true"]'); if (act) act.scrollIntoView({ block: "nearest", inline: "nearest" });
 }
@@ -312,6 +323,7 @@ function route() {
     const m = $("#main");
     if (S[tab]) renderSector(m, S[tab], sub || "profiles");
     else if (tab === "infrastructure") renderInfra(m, sub);
+    else if (tab === "growth") renderGrowth(m, sub);
     else if (tab === "hall") renderHall(m, sub);
     else if (tab === "timeline") renderTimeline(m);
     else if (tab === "contribute") renderContribute(m);
@@ -356,7 +368,8 @@ function renderOverview(m) {
         <h3>${esc(s.name)}</h3><p>${esc(s.short)}</p>
         <div class="mini"><span><b data-count="${s.id}">…</b>people on record</span><span><b>${s.timeline.length}</b>milestones</span><span><b>${s.stats.length}</b>sourced statistics</span></div>
       </button>`).join("")}
-      <button class="card sector-card" style="--tc:var(--accent2)" data-go="infrastructure"><h3>Infrastructure</h3><p>Cinemas, stages, studios, publishers, labels, media houses, festivals and schools</p><div class="mini"><span><b>${DATA.infrastructure.items.length}</b>places &amp; institutions</span><span><b>${DATA.infrastructure.categories.length}</b>categories</span></div></button></div>
+      <button class="card sector-card" style="--tc:var(--accent2)" data-go="infrastructure"><h3>Infrastructure</h3><p>Cinemas, stages, studios, publishers, labels, media houses, festivals and schools</p><div class="mini"><span><b>${DATA.infrastructure.items.length}</b>places &amp; institutions</span><span><b>${DATA.infrastructure.categories.length}</b>categories</span></div></button>
+      <button class="card sector-card" style="--tc:var(--s-digital)" data-go="growth"><h3>Growth &amp; AI</h3><p>Participation and income over the years, and how the generative-AI era compares with the years before</p><div class="mini"><span><b>${(DATA.growth && DATA.growth.income.length) || 0}</b>income series</span><span><b>9</b>fields counted by year</span></div></button></div>
   </section>
   <section class="section">
     <h2>In the news</h2>
@@ -1051,6 +1064,234 @@ function renderAbout(m) {
     <li>Platforms such as Instagram, X and TikTok do not offer free public follower APIs, so those counts appear only where a dated figure exists on Wikidata. Each count shows its date and source.</li>
     <li>Box office and industry figures come from different bodies with different scopes; the notes state the scope (for example, the 2025 box office covers Nigeria, Ghana and Liberia).</li></ul></section>
   <section class="section"><h3>Cite this resource</h3><p class="note">Amool, S. H. (2026). <i>Nigeria Literature Landscape</i> [Interactive database]. https://shagbaor.com/literature-landscape/</p></section>`;
+}
+
+/* ---------- growth & AI ---------- */
+let STATS = null, statsLive = null;
+const GROWTH_ROLES = { literature: ["P50"], poetry: ["P50"], drama: ["P50", "P57"], music: ["P175", "P86", "P676"], film: ["P161", "P57", "P58", "P162", "P344", "P1040"], photography: ["P170", "P344", "P57"], comedy: ["P161", "P175", "P50", "P57"], journalism: ["P50"], digital: ["P170", "P161", "P175", "P57"] };
+const ROLE_NAME = { P50: "author", P57: "director", P175: "performer", P86: "composer", P676: "lyricist", P161: "cast member", P58: "screenwriter", P162: "producer", P344: "cinematographer", P1040: "editor", P170: "creator" };
+const METRIC = { works: ["Works released", "works"], active: ["People with a release", "people"], debuts: ["First releases (newcomers)", "people"] };
+const AI_RE_CLIENT = /(\bA\.?I\b|\bAI-|artificial intelligence|generative|ChatGPT|\bSuno\b|\bUdio\b|OpenAI.s Sora|Sora 2|Midjourney|deepfakes?|voice clon\w*|machine learning|chatbot)/;
+const isAI = it => it.ai ?? AI_RE_CLIENT.test(it.title || "");
+const pct = (a, b) => b ? Math.round((a - b) / b * 100) : null;
+const signed = n => n == null ? "—" : (n > 0 ? "+" : n < 0 ? "−" : "") + Math.abs(n) + "%";
+const nf = v => (+v).toLocaleString(undefined, { maximumFractionDigits: 2 });
+
+// counts works per year live from Wikidata (used until the weekly bot has written data/stats.json)
+async function computeStatsLive(onStep) {
+  const NOW = new Date().getFullYear(), fields = {};
+  for (const s of DATA.sectors) {
+    let people = [];
+    try { people = await getJSON("data/directory/" + s.id + ".json", { cache: "no-cache" }); } catch (e) { continue; }
+    const roles = GROWTH_ROLES[s.id] || ["P50"], path = roles.map(p => "wdt:" + p).join("|");
+    const workYear = new Map(), credits = [];
+    for (let i = 0; i < people.length; i += 200) {
+      const chunk = people.slice(i, i + 200).map(p => "wd:" + p.qid).join(" ");
+      const rows = await sparqlPost(`SELECT ?p ?w (MIN(YEAR(?d)) AS ?y) WHERE { VALUES ?p { ${chunk} } ?w ${path} ?p. { ?w wdt:P577 ?d } UNION { ?w wdt:P571 ?d } FILTER NOT EXISTS { ?w wdt:P31 wd:Q5 } } GROUP BY ?p ?w`);
+      for (const r of rows) { const y = +r.y.value; if (!(y >= 1900 && y <= NOW)) continue; const w = r.w.value.split("/").pop(); workYear.set(w, Math.min(workYear.get(w) || 9999, y)); credits.push([r.p.value.split("/").pop(), w]); }
+    }
+    const works = {}, active = {}, debuts = {}, act = new Set(), first = new Map();
+    for (const y of workYear.values()) works[y] = (works[y] || 0) + 1;
+    for (const [p, w] of credits) { const y = workYear.get(w), k = p + "|" + y; if (!act.has(k)) { act.add(k); active[y] = (active[y] || 0) + 1; } first.set(p, Math.min(first.get(p) || 9999, y)); }
+    for (const y of first.values()) debuts[y] = (debuts[y] || 0) + 1;
+    fields[s.id] = { people: people.length, withWorks: first.size, totalWorks: workYear.size, roles, works, active, debuts };
+    onStep && onStep(s);
+  }
+  return { updated: new Date().toISOString(), live: true, fields };
+}
+function loadStats(onStep) {
+  if (STATS) return Promise.resolve(STATS);
+  if (!statsLive) statsLive = getJSON("data/stats.json", { cache: "no-cache" }).catch(() => computeStatsLive(onStep)).then(s => (STATS = s));
+  return statsLive;
+}
+
+// ---- tiny SVG charts (one series per chart, shared hover tooltip) ----
+function niceMax(v) { if (v <= 0) return 1; const p = Math.pow(10, Math.floor(Math.log10(v))), n = v / p; return (n <= 1 ? 1 : n <= 2 ? 2 : n <= 2.5 ? 2.5 : n <= 5 ? 5 : 10) * p; }
+function chartSVG(pts, o = {}) {
+  // pts: [{x:year, y:value, tip:"…"}], o: {type:"bar"|"line", color, aiFrom, provFrom, h, unit, xmin, xmax, small}
+  const W = o.small ? 300 : 720, H = o.h || (o.small ? 110 : 240), L = o.small ? 30 : 46, R = 10, T = 12, B = o.small ? 18 : 26;
+  const xmin = o.xmin ?? Math.min(...pts.map(p => p.x)), xmax = o.xmax ?? Math.max(...pts.map(p => p.x));
+  const ymax = niceMax(Math.max(...pts.map(p => p.y), 0) * 1.05);
+  const n = xmax - xmin + 1, bw = (W - L - R) / n;
+  const X = x => L + (x - xmin) * bw + bw / 2, Y = y => T + (H - T - B) * (1 - y / ymax);
+  const col = o.color || "var(--accent)";
+  let g = "";
+  // AI era band and provisional band
+  if (o.aiFrom != null && o.aiFrom <= xmax) { const x0 = L + (Math.max(o.aiFrom, xmin) - xmin) * bw; g += `<rect x="${x0}" y="${T}" width="${W - R - x0}" height="${H - T - B}" fill="var(--ai-band)"/>`; if (!o.small) g += `<text x="${x0 + 6}" y="${T + 12}" class="ch-lab">Generative-AI era</text>`; }
+  if (o.provFrom != null && o.provFrom <= xmax) { const x0 = L + (Math.max(o.provFrom, xmin) - xmin) * bw; g += `<rect x="${x0}" y="${T}" width="${W - R - x0}" height="${H - T - B}" fill="url(#hatch)"/>`; }
+  // grid
+  for (let i = 0; i <= 2; i++) { const v = ymax * i / 2, y = Y(v); g += `<line x1="${L}" x2="${W - R}" y1="${y}" y2="${y}" class="ch-grid"/><text x="${L - 6}" y="${y + 4}" text-anchor="end" class="ch-ax">${fmt(Math.round(v * 100) / 100)}</text>`; }
+  // x labels
+  const step = n <= 12 ? 1 : n <= 30 ? 5 : 10;
+  for (let x = xmin; x <= xmax; x++) if (n <= 12 || x % step === 0) g += `<text x="${X(x)}" y="${H - 6}" text-anchor="middle" class="ch-ax">${o.xlab ? o.xlab(x) : o.small && n > 12 ? "’" + String(x).slice(2) : x}</text>`;
+  if (o.type === "line") {
+    const sorted = pts.slice().sort((a, b) => a.x - b.x);
+    const solid = sorted.filter(p => o.provFrom == null || p.x <= o.provFrom), prov = sorted.filter(p => o.provFrom != null && p.x >= o.provFrom);
+    const d = a => a.map((p, i) => (i ? "L" : "M") + X(p.x).toFixed(1) + " " + Y(p.y).toFixed(1)).join("");
+    g += `<path d="${d(sorted)}L${X(sorted[sorted.length - 1].x)} ${Y(0)}L${X(sorted[0].x)} ${Y(0)}Z" fill="${col}" opacity=".12"/>`;
+    if (solid.length) g += `<path d="${d(solid)}" fill="none" stroke="${col}" stroke-width="2" stroke-linejoin="round"/>`;
+    if (prov.length > 1) g += `<path d="${d(prov)}" fill="none" stroke="${col}" stroke-width="2" stroke-dasharray="4 3"/>`;
+  } else {
+    for (const p of pts) { const x = X(p.x) - Math.min(bw * .62, 46) / 2, w = Math.min(bw * .62, 46), y = Y(p.y), h = Y(0) - y; g += `<path d="M${x} ${Y(0)}V${y + 4}q0 -4 4 -4h${w - 8}q4 0 4 4V${Y(0)}Z" fill="${col}"/>`; if (!o.small && pts.length <= 12) g += `<text x="${X(p.x)}" y="${y - 5}" text-anchor="middle" class="ch-val">${nf(p.y)}</text>`; }
+  }
+  g += `<line x1="${L}" x2="${W - R}" y1="${Y(0)}" y2="${Y(0)}" class="ch-base"/>`;
+  // hover targets
+  for (const p of pts) g += `<rect x="${X(p.x) - bw / 2}" y="${T}" width="${bw}" height="${H - T - B}" fill="transparent" class="ch-hit" data-tip="${esc(p.tip || p.x + ": " + nf(p.y))}" data-cx="${X(p.x)}" data-cy="${Y(p.y)}"/>`;
+  return `<svg viewBox="0 0 ${W} ${H}" class="chart${o.small ? " sm" : ""}" role="img" aria-label="${esc(o.label || "chart")}"><defs><pattern id="hatch" width="6" height="6" patternTransform="rotate(45)" patternUnits="userSpaceOnUse"><line x1="0" y1="0" x2="0" y2="6" stroke="var(--line)" stroke-width="2"/></pattern></defs>${g}<circle r="4" class="ch-dot" style="fill:${col}" visibility="hidden"/></svg>`;
+}
+function bindCharts(root) {
+  let tip = $("#chTip"); if (!tip) { tip = document.createElement("div"); tip.id = "chTip"; tip.className = "ch-tip"; tip.hidden = true; document.body.appendChild(tip); }
+  root.querySelectorAll("svg.chart").forEach(svg => {
+    const dot = svg.querySelector(".ch-dot");
+    svg.querySelectorAll(".ch-hit").forEach(r => {
+      const show = e => { tip.textContent = r.dataset.tip; tip.hidden = false; const b = (e.touches ? e.touches[0] : e); tip.style.left = Math.min(b.clientX + 12, innerWidth - tip.offsetWidth - 8) + "px"; tip.style.top = (b.clientY - tip.offsetHeight - 10) + "px"; if (dot) { dot.setAttribute("cx", r.dataset.cx); dot.setAttribute("cy", r.dataset.cy); dot.setAttribute("visibility", "visible"); } };
+      r.addEventListener("mousemove", show); r.addEventListener("touchstart", show, { passive: true });
+      r.addEventListener("mouseleave", () => { tip.hidden = true; if (dot) dot.setAttribute("visibility", "hidden"); });
+    });
+  });
+}
+
+// ---- periods & summaries ----
+const G = () => DATA.growth || { before: [2018, 2022], after: [2023, 2025], income: [], milestones: [] };
+function avgOver(map, [a, b]) { let s = 0, n = 0; for (let y = a; y <= b; y++) { s += +(map[y] || 0); n++; } return n ? s / n : 0; }
+// records for recent years are still being added to Wikidata; flag a field when its AI-era average is far below its own pre-AI level
+function provisional(f) { const g = G(); return avgOver(f.works, g.after) < 0.6 * avgOver(f.works, g.before); }
+function monthlyAI() {
+  if (NEWS && NEWS.monthly && Object.keys(NEWS.monthly).length) return NEWS.monthly;
+  const m = {}; // fallback from the headlines currently held
+  for (const it of (NEWS && NEWS.items) || []) { const k = it.date.slice(0, 7); m[k] = m[k] || {}; for (const f of ["all", ...(it.fields || [])]) { const c = m[k][f] = m[k][f] || [0, 0, 0]; if (!it.aiOnly) { c[0]++; if (isAI(it)) c[1]++; } if (isAI(it)) c[2]++; } }
+  return m;
+}
+
+function renderGrowth(m, sub) {
+  sub = String(sub || "").split("?")[0];
+  const g = G(), aiY = 2023, fld = S[sub] ? sub : "";
+  const inc = g.income || [];
+  const ser = id => inc.find(s => s.id === id);
+  const first = s => s.points[0], last = s => s.points[s.points.length - 1];
+  const bo = ser("boxoffice"), sp = ser("spotify"), cin = ser("cinemas"), adm = ser("admissions");
+  const boPre = bo && bo.points.find(p => p.y === 2022);
+  const tiles = [];
+  if (bo && boPre) tiles.push({ label: "Cinema box office", value: signed(pct(last(bo).v, boPre.v)), year: `2022 → ${last(bo).y}`, note: `₦${nf(boPre.v)}bn → ₦${nf(last(bo).v)}bn`, src: last(bo).src });
+  if (adm) tiles.push({ label: "Cinema admissions", value: signed(pct(last(adm).v, first(adm).v)), year: `${first(adm).y} → ${last(adm).y}`, note: `${nf(first(adm).v)}m → ${nf(last(adm).v)}m tickets: prices, not crowds, drove most of the growth`, src: last(adm).src });
+  if (sp) tiles.push({ label: "Spotify payouts to Nigerian artists", value: signed(pct(last(sp).v, first(sp).v)), year: `${first(sp).y} → ${last(sp).y}`, note: `₦${nf(first(sp).v)}bn → ₦${nf(last(sp).v)}bn · in dollars $17m → $43.8m (+158%)`, src: last(sp).src });
+  if (cin) tiles.push({ label: "Cinemas operating", value: signed(pct(last(cin).v, first(cin).v)), year: `${first(cin).y} → ${last(cin).y}`, note: `${first(cin).v} → ${last(cin).v} cinemas`, src: last(cin).src });
+
+  m.innerHTML = `
+  <section>
+    <h2>Growth &amp; AI</h2>
+    <p class="sub">How participation and income in Nigeria's creative fields have changed over the years, and how the years since generative AI arrived compare with the years before. Every figure links to its source; participation is counted from the works on record for the people in each field.</p>
+    <div class="callout"><b>Before and after AI.</b> ${esc(g.aiStartNote || "")} The page compares ${g.before[0]}–${g.before[1]} with ${g.after[0]}–${g.after[1]}. It shows what changed in that time; it does not by itself show that AI caused the change.</div>
+    <div class="subtabs" id="gfields"><button class="chipbtn" aria-pressed="${!fld}" data-f="">All fields</button>${DATA.sectors.map(s => `<button class="chipbtn" aria-pressed="${fld === s.id}" data-f="${s.id}" style="${sectorVar(s.id)}"><span class="dot"></span>${esc(s.name)}</button>`).join("")}</div>
+  </section>
+  <section class="section" id="gInsights"><h2>What the data says</h2><div class="note"><span class="spin"></span>Reading the records…</div></section>
+  <section class="section">
+    <h2>Money</h2>
+    <p class="sub">Income series with a published figure for each year. The shaded area is the generative-AI era.</p>
+    ${!fld ? `<div class="grid g-stats">${tiles.map(statCard).join("")}</div>` : ""}
+    <div class="grid g-charts" id="gMoney"></div>
+    <p class="src" style="margin-top:10px">${esc(g.currencyNote || "")}</p>
+  </section>
+  <section class="section">
+    <h2>Participation</h2>
+    <p class="sub">${fld ? `Works by ${esc(S[fld].name)} people on record, by year of release.` : "Works released each year by the people on record in each field, since 1990."} Hatched years are provisional: records for the latest years are still being added.</p>
+    <div id="gPart"><div class="note"><span class="spin"></span>Counting works by year<span id="gStep"></span>…</div></div>
+  </section>
+  <section class="section">
+    <h2>Before and after generative AI</h2>
+    <p class="sub">Yearly averages for ${g.before[0]}–${g.before[1]} against ${g.after[0]}–${g.after[1]}.</p>
+    <div id="gCompare"></div>
+  </section>
+  <section class="section">
+    <h2>AI watch</h2>
+    <p class="sub">How often the news about each field mentions artificial intelligence: AI music and film tools, deepfakes, voice cloning, AI-written text. The news-watch bot adds a month every month, so this record grows from November 2026 onwards.</p>
+    <div id="gAI"></div>
+  </section>
+  <section class="section">
+    <h2>AI milestones</h2>
+    <ol class="tl">${(g.milestones || []).filter(x => !fld || !x.f.length || x.f.includes(fld)).map(x => `<li><span class="y">${esc(new Date(x.d + "T00:00:00Z").toLocaleDateString("en-GB", { month: "short", year: "numeric", timeZone: "UTC" }))}</span><p class="t">${esc(x.t)}</p><div class="src">${srcLink(x.src)}</div></li>`).join("")}</ol>
+  </section>
+  <section class="section">
+    <div class="btnrow"><button class="btn" id="gCsv" type="button">Download these statistics (CSV)</button></div>
+    <p class="src" style="margin-top:10px"><b>How this is counted.</b> Works are items on Wikidata credited to the state-traced people in a field's directory, dated by release (P577) or creation (P571); each work counts once, in its earliest year. Roles counted: ${DATA.sectors.map(s => `${esc(s.name)} — ${(GROWTH_ROLES[s.id] || []).map(r => ROLE_NAME[r]).join(", ")}`).join("; ")}. A weekly bot refreshes the counts. Gaps in Wikidata mean small fields undercount; the trend within a field is more reliable than the level.</p>
+  </section>`;
+  m.querySelectorAll("#gfields [data-f]").forEach(b => b.addEventListener("click", () => { location.hash = "#/growth" + (b.dataset.f ? "/" + b.dataset.f : ""); }));
+
+  // money charts
+  const money = inc.filter(s => !fld || s.field === fld || (s.fields || []).includes(fld));
+  $("#gMoney", m).innerHTML = money.length ? money.map(s => `<div class="card"><h3>${esc(s.label)} <span class="unit">${esc(s.unit)}</span></h3>${chartSVG(s.points.map(p => ({ x: p.y, y: p.v, tip: `${p.y}: ${nf(p.v)} ${s.unit}${p.usd ? " · " + p.usd : ""}` })), { type: "bar", color: `var(--s-${s.field})`, aiFrom: aiY, label: s.label })}<p class="n">${esc(s.note)}</p><div class="src">Sources: ${[...new Set(s.points.map(p => p.src))].map(u => srcLink(u)).join(" · ")}</div></div>`).join("") : `<p class="src">No yearly income series for ${esc(S[fld].name)} has been published yet. If you know of one (publisher sales, prize money, ticket sales), <a href="#/contribute">send it in</a>.</p>`;
+  bindCharts($("#gMoney", m));
+
+  // AI watch
+  const mon = monthlyAI(), months = Object.keys(mon).sort().slice(-18);
+  const key = fld || "all";
+  const aiRows = months.map(k => ({ k, c: (mon[k] && mon[k][key]) || [0, 0, 0] }));
+  const aiItems = ((NEWS && NEWS.items) || []).filter(it => isAI(it) && (!fld || (it.fields || []).includes(fld))).slice(0, 8);
+  $("#gAI", m).innerHTML = months.length ? `
+    <div class="grid g-charts"><div class="card"><h3>Share of stories mentioning AI <span class="unit">% per month</span></h3>${chartSVG(aiRows.map((r, i) => ({ x: i, y: r.c[0] ? Math.round(r.c[1] / r.c[0] * 1000) / 10 : 0, tip: `${r.k}: ${r.c[1]} of ${r.c[0]} stories (${r.c[0] ? (r.c[1] / r.c[0] * 100).toFixed(1) : 0}%) · ${r.c[2]} AI stories in all` })), { type: "bar", color: fld ? `var(--s-${fld})` : "var(--accent2)", xmin: 0, xmax: Math.max(aiRows.length - 1, 0), label: "AI share", xlab: i => months[i] ? new Date(months[i] + "-01T00:00:00Z").toLocaleDateString("en-GB", { month: "short", year: "2-digit", timeZone: "UTC" }) : "" })}<p class="n">Counted from headlines in the field searches only, so a dedicated AI search does not inflate the share.</p></div>
+    <div class="card"><h3>Latest AI stories${fld ? " in " + esc(S[fld].name) : ""}</h3>${aiItems.length ? newsHTML(aiItems, { fields: !fld }) : `<p class="src">No AI stories in the last ${NEWS && NEWS.keepDays || 60} days.</p>`}</div></div>` : `<p class="src">The news watch has not run yet.</p>`;
+  bindCharts($("#gAI", m));
+
+  // participation, comparison and insights need the yearly counts
+  loadStats(s => { const el = $("#gStep"); if (el) el.textContent = " · " + s.name; }).then(st => {
+    if (!m.isConnected) return;
+    const NOW = new Date().getFullYear(), F = st.fields || {};
+    const provFrom = NOW - 2;
+    const part = $("#gPart", m);
+    if (fld) {
+      const f = F[fld];
+      if (!f) { part.innerHTML = `<p class="src">No records yet.</p>`; return; }
+      const metric = (location.hash.match(/[?&]m=(\w+)/) || [])[1] || "works";
+      const pts = []; for (let y = 1960; y <= NOW; y++) pts.push({ x: y, y: +(f[metric][y] || 0), tip: `${y}: ${f[metric][y] || 0} ${METRIC[metric][1]}${y >= provFrom ? " (provisional)" : ""}` });
+      part.innerHTML = `<div class="subtabs">${Object.entries(METRIC).map(([k, [n]]) => `<button class="chipbtn" aria-pressed="${k === metric}" data-m="${k}">${n}</button>`).join("")}</div>
+        <div class="card" style="${sectorVar(fld)}"><h3>${esc(METRIC[metric][0])} · ${esc(S[fld].name)}</h3>${chartSVG(pts, { type: "line", color: `var(--s-${fld})`, aiFrom: aiY, provFrom, label: METRIC[metric][0] })}
+        <p class="n">${f.totalWorks.toLocaleString()} dated works by ${f.withWorks.toLocaleString()} of the ${f.people.toLocaleString()} people in the ${esc(S[fld].name)} directory.${f.withWorks < f.people * .5 ? " Many people in this field have no dated works on Wikidata yet, so these counts are low." : ""}</p></div>`;
+      part.querySelectorAll("[data-m]").forEach(b => b.addEventListener("click", () => { location.hash = "#/growth/" + fld + "?m=" + b.dataset.m; }));
+    } else {
+      part.innerHTML = `<div class="grid g-multi">${DATA.sectors.filter(s => F[s.id]).map(s => { const f = F[s.id], pts = []; for (let y = 1990; y <= NOW; y++) pts.push({ x: y, y: +(f.works[y] || 0), tip: `${s.name} · ${y}: ${f.works[y] || 0} works${y >= provFrom ? " (provisional)" : ""}` }); return `<button class="card multi" style="${sectorVar(s.id)}" data-go="${s.id}"><h3><span class="dot"></span>${esc(s.name)} <span class="unit">${f.totalWorks.toLocaleString()} works</span></h3>${chartSVG(pts, { type: "line", small: true, color: `var(--s-${s.id})`, aiFrom: aiY, provFrom, label: s.name })}</button>`; }).join("")}</div>`;
+      part.querySelectorAll("[data-go]").forEach(b => b.addEventListener("click", e => { if (e.target.closest(".ch-hit") && matchMedia("(hover:none)").matches) return; location.hash = "#/growth/" + b.dataset.go; }));
+    }
+    bindCharts(part);
+
+    // comparison table
+    const rows = DATA.sectors.filter(s => F[s.id] && (!fld || s.id === fld)).map(s => {
+      const f = F[s.id], r = { s, prov: provisional(f) };
+      for (const k of Object.keys(METRIC)) { r[k] = [avgOver(f[k], g.before), avgOver(f[k], g.after)]; }
+      return r;
+    });
+    const incRows = inc.filter(s => (!fld || s.field === fld || (s.fields || []).includes(fld))).map(s => {
+      const pre = s.points.filter(p => p.y >= g.before[0] && p.y <= g.before[1]), post = s.points.filter(p => p.y >= g.after[0] && p.y <= g.after[1]);
+      const a = pre.length ? pre.reduce((x, p) => x + p.v, 0) / pre.length : null, b = post.length ? post.reduce((x, p) => x + p.v, 0) / post.length : null;
+      return { s, a, b, pre, post };
+    }).filter(r => r.a != null && r.b != null);
+    const cell = (a, b, prov) => `<td>${nf(Math.round(a * 10) / 10)}</td><td>${nf(Math.round(b * 10) / 10)}${prov ? " *" : ""}</td><td><b>${signed(pct(b, a))}</b></td>`;
+    $("#gCompare", m).innerHTML = `<div class="tblwrap"><table class="tbl"><thead><tr><th>Field</th><th>Measure</th><th>${g.before[0]}–${String(g.before[1]).slice(2)}</th><th>${g.after[0]}–${String(g.after[1]).slice(2)}</th><th>Change</th></tr></thead><tbody>
+      ${incRows.map(r => `<tr><td><span class="pill" style="${sectorVar(r.s.field)}">${esc(S[r.s.field].name)}</span></td><td>${esc(r.s.label)} (${esc(r.s.unit)})${r.pre.length < 3 ? `<br><span class="src">${r.pre.map(p => p.y).join(", ")} vs ${r.post.map(p => p.y).join(", ")}</span>` : ""}</td>${cell(r.a, r.b)}</tr>`).join("")}
+      ${rows.map(r => (fld ? Object.keys(METRIC) : ["works"]).map((k, i) => `<tr><td>${i ? "" : `<span class="pill" style="${sectorVar(r.s.id)}">${esc(r.s.name)}</span>`}</td><td>${esc(METRIC[k][0])} a year</td>${cell(r[k][0], r[k][1], r.prov)}</tr>`).join("")).join("")}
+    </tbody></table></div><p class="src">Income rows compare the years published in each period, listed under the measure where fewer than three are available. * Records for this field's recent years look incomplete (the ${g.after[0]}–${g.after[1]} average is under 60% of the earlier level), so read its change as provisional until more works are recorded.</p>`;
+
+    // insights
+    const ins = [];
+    if (!fld || fld === "film") { if (bo && boPre && adm) ins.push(`Cinema takings rose ${signed(pct(last(bo).v, boPre.v))} between 2022 and ${last(bo).y} (₦${nf(boPre.v)}bn to ₦${nf(last(bo).v)}bn), but tickets sold rose only ${signed(pct(last(adm).v, first(adm).v))} from ${first(adm).y}. Higher prices, partly from inflation, explain most of the jump. In ${last(bo).y} Nollywood films took a larger share of the box office than Hollywood for the first time.`); }
+    if (!fld || fld === "music") { if (sp) ins.push(`Streaming income kept rising after AI music tools arrived in 2024: Spotify paid Nigerian artists ₦${nf(first(sp).v)}bn in ${first(sp).y} and ₦${nf(last(sp).v)}bn in ${last(sp).y}. In dollars the rise is +158%, so it is real growth, not only a weaker naira.`); }
+    const ranked = rows.map(r => ({ r, ch: pct(r.works[1], r.works[0]) })).filter(x => x.ch != null);
+    const steady = ranked.filter(x => !x.r.prov).sort((a, b) => b.ch - a.ch), prov = ranked.filter(x => x.r.prov);
+    if (steady.length) ins.push(`Fields whose records are up to date: ${steady.map(x => `${x.r.s.name} ${signed(x.ch)}`).join(", ")} in works released a year, ${g.after[0]}–${g.after[1]} against ${g.before[0]}–${g.before[1]}.`);
+    if (prov.length) ins.push(`${prov.map(x => x.r.s.name).join(", ")}: recent works are still being added to Wikidata, so the apparent fall is not yet evidence of less activity. These rows will firm up as records fill in.`);
+    const ms = Object.keys(mon).sort(), lm = ms[ms.length - 1];
+    if (lm) { const c = (mon[lm][key] || [0, 0, 0]); ins.push(`In ${new Date(lm + "-01T00:00:00Z").toLocaleDateString("en-GB", { month: "long", year: "numeric", timeZone: "UTC" })}, ${c[0] ? (c[1] / c[0] * 100).toFixed(1) : 0}% of ${fld ? S[fld].name + " " : ""}stories in the news watch mentioned AI (${c[1]} of ${c[0]}). Watch this share month by month to see how quickly AI enters the conversation.`); }
+    ins.push(`No record here yet shows how many works were made with AI. As the bots add each year, the before-and-after comparison will show whether output and income speed up, slow down or shift between fields.`);
+    $("#gInsights", m).innerHTML = `<h2>What the data says</h2><ul class="ins">${ins.map(t => `<li>${esc(t)}</li>`).join("")}</ul><p class="src">${st.live ? "Counted live from Wikidata just now." : `Works counted ${esc(new Date(st.updated).toUTCString().slice(5, 16))} by the weekly bot.`} Income figures are from the sources linked under each chart.</p>`;
+
+    // CSV
+    $("#gCsv", m).onclick = () => {
+      const out = [["field", "series", "year", "value", "unit", "source"]];
+      for (const s of inc) for (const p of s.points) out.push([s.field, s.label, p.y, p.v, s.unit, p.src]);
+      for (const s of DATA.sectors) { const f = F[s.id]; if (!f) continue; for (const k of Object.keys(METRIC)) for (const [y, v] of Object.entries(f[k])) out.push([s.id, METRIC[k][0], y, v, METRIC[k][1], "Wikidata"]); }
+      for (const [mo, o] of Object.entries(mon)) for (const [f, c] of Object.entries(o)) { out.push([f, "News stories (field searches)", mo, c[0], "stories", "news-watch bot"]); out.push([f, "News stories mentioning AI (field searches)", mo, c[1], "stories", "news-watch bot"]); }
+      download("nigeria-creative-growth-and-ai.csv", out.map(r => r.map(csvCell).join(",")).join("\n"), "text/csv");
+    };
+  }).catch(e => { const p = $("#gPart", m); if (p) p.innerHTML = `<p class="note">Could not count works just now (${esc(e.message)}). Please try again shortly.</p>`; });
 }
 
 /* ---------- boot ---------- */
