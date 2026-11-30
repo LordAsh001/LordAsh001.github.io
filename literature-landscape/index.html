@@ -497,11 +497,11 @@ function buildPool(rows, s, lived) {
   const byQ = new Map();
   rows.forEach(r => { if (/^Q\d+$/.test(r.name) || isLived(r) !== lived) return; byQ.set(r.qid, { ...r, sec: s }); });
   (s ? [s] : DATA.sectors).forEach(sec => (lived ? sec.hall : sec.profiles).forEach(p => {
-    const q = curatedQ(p), st = (q && byQ.get(q) && byQ.get(q).st) || curatedState(p);
+    const q = curatedQ(p), st = p.st || (q && byQ.get(q) && byQ.get(q).st) || curatedState(p); // a sourced state on a hand-written profile wins
     if (!st && !p.keep) return; // not traced to one of Nigeria's 36 states or the FCT
     const key = q || "c:" + sec.id + ":" + p.n;
     const e = byQ.get(key) || { qid: q, name: p.n, desc: "", b: p.b ? String(p.b) : "", d: p.d ? String(p.d) : "", img: "", sl: 0, st };
-    e.cur = { p, s: sec }; e.sec = e.sec || sec; byQ.set(key, e);
+    e.cur = { p, s: sec }; e.sec = e.sec || sec; if (p.st) e.st = p.st; byQ.set(key, e);
   }));
   return [...byQ.values()];
 }
@@ -910,7 +910,7 @@ async function openPerson(key) {
   const jobs = [];
   // state of origin by birthplace
   const paintState = st => { const el = $("#drState", body); if (!el) return; const p = cur && cur.p; if (st) el.innerHTML = " · " + esc(stateName(st)) + (p && p.st === st && p.stBasis && p.stBasis !== "birth" ? ` <span class="src">(${esc(p.stBasis)}${p.stSrc ? " · " + srcLink(p.stSrc, "source") : ""})</span>` : ""); else if (p && p.keep) el.innerHTML = ` · <span class="src">State not yet traced — ${esc(p.stBasis || "")}${p.stSrc ? " · " + srcLink(p.stSrc, "source") : ""}. <a href="#/contribute">Know their state?</a></span>`; };
-  { let st = null; for (const rows of Object.values(dirCache)) { const r = rows.find(x => x.qid === qid); if (r) { st = r.st; break; } } if (!st && cur) st = curatedState(cur.p); paintState(st);
+  { let st = cur && cur.p.st ? cur.p.st : null; if (!st) for (const rows of Object.values(dirCache)) { const r = rows.find(x => x.qid === qid); if (r) { st = r.st; break; } } if (!st && cur) st = curatedState(cur.p); paintState(st);
     if (!st && qid) sparql(`SELECT ?stLabel WHERE { wd:${qid} wdt:P19 ?pob. VALUES ?st { ${STATE_Q.map(q => "wd:" + q).join(" ")} } ?pob wdt:P131* ?st. SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } } LIMIT 1`).then(j => { const b = j.results.bindings[0]; if (b) paintState(b.stLabel.value.replace(/ State$/, "")); }).catch(() => {}); }
   // every recorded work, with years
   const ROLE_ORDER = ["Writing", "Music (performer)", "Music (composer)", "Lyrics", "Acting", "Directing", "Producing", "Screenwriting", "Cinematography", "Film editing", "Created works", "Notable works"];
