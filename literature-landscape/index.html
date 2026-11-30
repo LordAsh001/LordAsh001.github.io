@@ -45,7 +45,56 @@ h1 em{font-style:normal;color:var(--accent2)}
 .btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
 .btn.sm{padding:7px 10px;font-size:12.5px}
 .tabs{position:sticky;top:36px;z-index:40;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);margin-top:14px}
-.tabs .wrap{display:flex;gap:2px;overflow-x:auto;scrollbar-width:thin}
+.navrow{display:flex;align-items:center;gap:6px}
+.tabscroll{position:relative;flex:1 1 auto;min-width:0;display:flex}
+.tabstrip{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;scroll-behavior:smooth;flex:1 1 auto;min-width:0}
+.tabstrip::-webkit-scrollbar{display:none}
+.tabscroll::before,.tabscroll::after{content:"";position:absolute;top:0;bottom:0;width:56px;pointer-events:none;opacity:0;transition:opacity .2s;z-index:1}
+.tabscroll::before{left:0;background:linear-gradient(90deg,var(--bg),transparent)}
+.tabscroll::after{right:0;background:linear-gradient(270deg,var(--bg),transparent)}
+.tabscroll.more-l::before,.tabscroll.more-r::after{opacity:1}
+.tabarrow{position:absolute;top:50%;transform:translateY(-50%);z-index:2;display:inline-flex;align-items:center;gap:4px;font:700 12px/1 var(--sans);padding:6px 9px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer;box-shadow:var(--shadow)}
+.tabarrow[hidden]{display:none}
+.tabarrow span[aria-hidden]{font-size:17px;line-height:12px}
+.tabarrow.l{left:2px}.tabarrow.r{right:2px}
+.tabarrow:hover{border-color:var(--accent);color:var(--accent)}
+.tabarrow.pulse{animation:pulse 0.9s ease-in-out 3}
+@keyframes pulse{50%{box-shadow:0 0 0 6px color-mix(in srgb,var(--accent) 30%,transparent)}}
+.navbtn{flex:0 0 auto;white-space:nowrap;display:inline-flex;align-items:center;gap:7px;font:600 13px/1 var(--sans);padding:8px 10px;border-radius:9px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
+.navbtn:hover,.navbtn[aria-expanded="true"]{border-color:var(--accent);color:var(--accent)}
+kbd{font:600 11px/1 var(--sans);padding:3px 5px;border-radius:5px;border:1px solid var(--line);background:var(--surface2);color:var(--muted)}
+.tabpos{flex:0 0 auto;font:600 11.5px/1 var(--sans);color:var(--muted);white-space:nowrap}
+.allmenu{position:absolute;top:calc(100% + 8px);left:0;z-index:60;width:min(560px,calc(100vw - 28px));max-height:min(70vh,560px);overflow:auto;background:var(--surface);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);padding:12px}
+.am-g+.am-g{margin-top:10px;padding-top:10px;border-top:1px solid var(--line)}
+.am-h{font:700 11px/1 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:2px 6px 8px}
+.am-l{display:flex;flex-wrap:wrap;gap:4px}.am-cols{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr))}
+.am-i{display:flex;align-items:center;gap:8px;padding:9px 10px;border-radius:9px;color:var(--ink);text-decoration:none;font:600 13.5px/1.2 var(--sans)}
+.am-i .c{margin-left:auto;font-weight:500;font-size:12px;color:var(--muted)}
+.am-i:hover,.am-i:focus{background:var(--surface2);outline:none}
+.am-i[aria-current]{background:color-mix(in srgb,var(--tc,var(--accent)) 14%,transparent);box-shadow:inset 3px 0 0 var(--tc,var(--accent))}
+.am-search{margin-top:12px;width:100%;display:flex;justify-content:space-between;align-items:center;font:600 13px/1 var(--sans);padding:11px 12px;border-radius:9px;border:1px dashed var(--line);background:none;color:var(--muted);cursor:pointer}
+.am-search:hover,.am-search:focus{color:var(--accent);border-color:var(--accent)}
+.pager{display:flex;justify-content:space-between;gap:12px;padding-bottom:28px}
+.pg{display:flex;flex-direction:column;gap:6px;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:var(--surface);text-decoration:none;color:var(--ink);min-width:0;flex:0 1 48%}
+.pg.next{text-align:right;align-items:flex-end}.pg:hover{border-color:var(--tc,var(--accent))}
+.pg .k{font:600 12px/1 var(--sans);color:var(--muted)}.pg .t{font:700 16px/1.2 var(--serif);display:inline-flex;align-items:center;gap:8px}
+.totop{position:fixed;right:18px;bottom:18px;z-index:70;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--ink);font:700 18px/1 var(--sans);cursor:pointer;box-shadow:var(--shadow)}
+.totop:hover{border-color:var(--accent);color:var(--accent)}
+.searchdlg{width:min(640px,calc(100% - 24px));margin-top:9vh}
+.searchdlg::backdrop{background:rgba(10,14,12,.5);backdrop-filter:blur(2px)}
+.sbox{display:flex;align-items:center;gap:10px;padding:12px 14px;border-bottom:1px solid var(--line);color:var(--muted)}
+.sbox input{flex:1;min-width:0;border:0;background:none;color:var(--ink);font:500 16px/1.3 var(--sans);outline:none}
+.sres{max-height:min(60vh,520px);overflow:auto;padding:6px}
+.sr-h{font:700 11px/1 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:8px 10px}
+.sr{display:grid;grid-template-columns:64px 1fr;gap:2px 10px;padding:9px 10px;border-radius:9px;text-decoration:none;color:var(--ink)}
+.sr.on{background:var(--surface2);box-shadow:inset 3px 0 0 var(--tc,var(--accent))}
+.sr-k{grid-row:span 2;font:600 11px/1.6 var(--sans);color:var(--muted)}
+.sr-n{font:600 14px/1.3 var(--sans);display:inline-flex;gap:8px;align-items:center}
+.sr-d{grid-column:2;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sr-none{padding:16px;color:var(--muted);margin:0}
+.sfoot{display:flex;gap:14px;flex-wrap:wrap;padding:10px 14px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}
+@media (max-width:720px){.navbtn .lbl,.navbtn kbd,.tabpos{display:none}.navbtn{padding:8px}.sfoot{display:none}.pg .t{font-size:14px}}
+@media (hover:none){.navbtn kbd{display:none}}
 .tab{flex:0 0 auto;font:600 13.5px/1 var(--sans);padding:14px 12px 12px;border:0;background:none;color:var(--muted);cursor:pointer;border-bottom:2px solid transparent;display:inline-flex;align-items:center;gap:7px;white-space:nowrap}
 .tab:hover{color:var(--ink)}
 .tab[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--tc,var(--accent))}
@@ -193,8 +242,24 @@ ul.ins{margin:0;padding-left:20px}ul.ins li{margin:0 0 10px;max-width:78ch}
     </div>
   </header>
 </div>
-<nav class="tabs" aria-label="Sections"><div class="wrap" role="tablist" id="tabs"></div></nav>
+<nav class="tabs" aria-label="Sections"><div class="wrap navrow">
+  <div class="menu"><button class="navbtn" id="allBtn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="allMenu" title="All sections"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 4h12M2 8h12M2 12h12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span class="lbl">All sections</span></button><div class="allmenu" id="allMenu" hidden></div></div>
+  <div class="tabscroll" id="tabscroll">
+    <button class="tabarrow l" id="tabL" type="button" hidden><span aria-hidden="true">‹</span><span class="n"></span></button>
+    <div class="tabstrip" role="tablist" aria-label="Sections" id="tabs"></div>
+    <button class="tabarrow r" id="tabR" type="button" hidden><span class="n"></span><span aria-hidden="true">›</span></button>
+  </div>
+  <span class="tabpos" id="tabPos" aria-live="polite"></span>
+  <button class="navbtn" id="searchBtn" type="button" title="Search people, places and sections (press /)"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.6" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10.5 10.5L14 14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span class="lbl">Search</span><kbd>/</kbd></button>
+</div></nav>
 <main class="wrap" id="main" tabindex="-1"><p class="loading"><span class="spin"></span>Loading the landscape…</p></main>
+<nav class="wrap pager" id="pager" aria-label="Previous and next section"></nav>
+<button class="totop" id="toTop" type="button" hidden aria-label="Back to top">↑</button>
+<dialog class="dlg searchdlg" id="searchDlg" aria-label="Search the Landscape">
+  <div class="sbox"><svg width="18" height="18" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.6" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10.5 10.5L14 14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><input id="sq" type="search" placeholder="Search people, places, fields and pages" autocomplete="off" aria-controls="sres"><kbd>Esc</kbd></div>
+  <div class="sres" id="sres" role="listbox"></div>
+  <div class="sfoot"><span><kbd>↑</kbd><kbd>↓</kbd> move</span><span><kbd>Enter</kbd> open</span><span><kbd>/</kbd> or <kbd>Ctrl K</kbd> search from anywhere</span></div>
+</dialog>
 <footer class="wrap foot">
   <p><b>Nigeria Literature Landscape</b> · built and maintained by <a href="/">Shagbaor Hycent Amool</a>. Curated content CC BY 4.0; code MIT. Live data from <a href="https://www.wikidata.org">Wikidata</a> (CC0) and <a href="https://en.wikipedia.org">Wikipedia</a> (CC BY-SA). Every statistic links to its source — if one is wrong, <a href="#/contribute">tell us</a>.</p>
 </footer>
@@ -301,11 +366,6 @@ function paintThumbs(root) {
 /* ---------- tabs & routing ---------- */
 function tabList() {
   return [{ id: "overview", name: "Overview" }, ...DATA.sectors.map(s => ({ id: s.id, name: s.name, sector: true })), { id: "infrastructure", name: "Infrastructure" }, { id: "growth", name: "Growth & AI" }, { id: "hall", name: "Hall of Fame" }, { id: "timeline", name: "Timeline" }, { id: "contribute", name: "Contribute" }, { id: "about", name: "About & data" }];
-}
-function renderTabs(active) {
-  $("#tabs").innerHTML = tabList().map(t => `<button class="tab" role="tab" aria-selected="${t.id === active}" data-tab="${t.id}" style="${t.sector ? sectorVar(t.id) : t.id==="hall" ? "--tc:var(--gold)" : t.id==="infrastructure" ? "--tc:var(--accent2)" : t.id==="growth" ? "--tc:var(--s-digital)" : ""}">${t.sector ? '<span class="dot"></span>' : ""}${esc(t.name)}</button>`).join("");
-  $("#tabs").querySelectorAll(".tab").forEach(b => b.addEventListener("click", () => { location.hash = "#/" + b.dataset.tab; }));
-  const act = $("#tabs").querySelector('[aria-selected="true"]'); if (act) act.scrollIntoView({ block: "nearest", inline: "nearest" });
 }
 function parseHash() {
   let h = decodeURIComponent(location.hash.replace(/^#\/?/, ""));
@@ -1294,6 +1354,171 @@ function renderGrowth(m, sub) {
   }).catch(e => { const p = $("#gPart", m); if (p) p.innerHTML = `<p class="note">Could not count works just now (${esc(e.message)}). Please try again shortly.</p>`; });
 }
 
+/* ---------- navigation: tab strip, all-sections menu, quick search, page helpers ---------- */
+const NAV_GROUPS = [["Start", ["overview"]], ["Fields", null], ["Explore", ["infrastructure", "growth", "hall", "timeline"]], ["Take part", ["contribute", "about"]]];
+const SUB_NAMES = { profiles: "Profiles", directory: "Full directory", hall: "Hall of Fame", news: "News", timeline: "Timeline", awards: "Awards & prizes" };
+const tabColor = t => t.sector ? sectorVar(t.id) : t.id === "hall" ? "--tc:var(--gold)" : t.id === "infrastructure" ? "--tc:var(--accent2)" : t.id === "growth" ? "--tc:var(--s-digital)" : "";
+
+function renderTabs(active) {
+  const tabs = tabList();
+  $("#tabs").innerHTML = tabs.map((t, i) => `<button class="tab" role="tab" aria-selected="${t.id === active}" tabindex="${t.id === active ? 0 : -1}" data-tab="${t.id}" style="${tabColor(t)}">${t.sector ? '<span class="dot"></span>' : ""}${esc(t.name)}</button>`).join("");
+  $("#tabs").querySelectorAll(".tab").forEach(b => b.addEventListener("click", () => { location.hash = "#/" + b.dataset.tab; }));
+  const act = $("#tabs").querySelector('[aria-selected="true"]');
+  if (act) { const s = $("#tabs"); s.scrollTo({ left: act.offsetLeft - s.clientWidth / 2 + act.offsetWidth / 2, behavior: navReady ? "smooth" : "auto" }); }
+  const i = tabs.findIndex(t => t.id === active);
+  $("#tabPos").textContent = i >= 0 ? `${i + 1} of ${tabs.length}` : "";
+  setTimeout(updateTabEdges, navReady ? 350 : 0);
+  renderPager(active);
+}
+let navReady = false;
+// show arrows, fades and "N more" counts whenever sections are hidden off either edge
+function updateTabEdges() {
+  const s = $("#tabs"), wrap = $("#tabscroll"); if (!s) return;
+  const tabs = [...s.querySelectorAll(".tab")], L = s.scrollLeft, R = L + s.clientWidth;
+  const left = tabs.filter(t => t.offsetLeft < L - 4).length, right = tabs.filter(t => t.offsetLeft + t.offsetWidth > R + 4).length;
+  wrap.classList.toggle("more-l", left > 0); wrap.classList.toggle("more-r", right > 0);
+  $("#tabL").hidden = !left; $("#tabR").hidden = !right;
+  $("#tabL .n").textContent = left; $("#tabR .n").textContent = right + " more";
+  $("#tabL").setAttribute("aria-label", `Show ${left} earlier section${left === 1 ? "" : "s"}`);
+  $("#tabR").setAttribute("aria-label", `Show ${right} more section${right === 1 ? "" : "s"}`);
+}
+function initNav() {
+  const s = $("#tabs");
+  s.addEventListener("scroll", () => requestAnimationFrame(updateTabEdges), { passive: true });
+  addEventListener("resize", updateTabEdges);
+  const page = dir => s.scrollBy({ left: dir * s.clientWidth * 0.8, behavior: "smooth" });
+  $("#tabL").addEventListener("click", () => page(-1));
+  $("#tabR").addEventListener("click", () => page(1));
+  // a mouse wheel over the strip scrolls it sideways
+  s.addEventListener("wheel", e => { if (Math.abs(e.deltaY) > Math.abs(e.deltaX) && s.scrollWidth > s.clientWidth) { e.preventDefault(); s.scrollBy({ left: e.deltaY }); } }, { passive: false });
+  // arrow keys move between tabs, as in any tab list
+  s.addEventListener("keydown", e => {
+    const tabs = [...s.querySelectorAll(".tab")], i = tabs.indexOf(document.activeElement); if (i < 0) return;
+    let j = null;
+    if (e.key === "ArrowRight") j = (i + 1) % tabs.length; else if (e.key === "ArrowLeft") j = (i - 1 + tabs.length) % tabs.length;
+    else if (e.key === "Home") j = 0; else if (e.key === "End") j = tabs.length - 1;
+    if (j != null) { e.preventDefault(); tabs.forEach(t => t.tabIndex = -1); tabs[j].tabIndex = 0; tabs[j].focus(); tabs[j].scrollIntoView({ block: "nearest", inline: "nearest" }); }
+  });
+  // first visit: nudge the strip so it is clear it scrolls
+  setTimeout(() => {
+    navReady = true; updateTabEdges();
+    let seen = false; try { seen = !!sessionStorage.getItem("nll-nudge"); sessionStorage.setItem("nll-nudge", "1"); } catch (e) {}
+    if (!seen && s.scrollWidth > s.clientWidth && s.scrollLeft < 10 && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      s.scrollTo({ left: 70, behavior: "smooth" }); setTimeout(() => s.scrollTo({ left: 0, behavior: "smooth" }), 700);
+      $("#tabR").classList.add("pulse"); setTimeout(() => $("#tabR").classList.remove("pulse"), 2600);
+    }
+  }, 600);
+
+  // all-sections menu
+  const btn = $("#allBtn"), menu = $("#allMenu");
+  const close = () => { menu.hidden = true; btn.setAttribute("aria-expanded", "false"); };
+  btn.addEventListener("click", e => {
+    e.stopPropagation();
+    if (!menu.hidden) return close();
+    const { tab } = parseHash(), tl = tabList(), byId = Object.fromEntries(tl.map(t => [t.id, t]));
+    menu.innerHTML = NAV_GROUPS.map(([g, ids]) => {
+      const list = ids ? ids.map(id => byId[id]).filter(Boolean) : tl.filter(t => t.sector);
+      return `<div class="am-g"><div class="am-h">${g}</div><div class="am-l${ids ? "" : " am-cols"}">${list.map(t => `<a href="#/${t.id}" class="am-i" style="${tabColor(t)}"${t.id === tab ? ' aria-current="page"' : ""}>${t.sector ? '<span class="dot"></span>' : ""}<span>${esc(t.name)}</span>${t.sector && DIRIDX && DIRIDX.counts && DIRIDX.counts[t.id] != null ? `<span class="c">${DIRIDX.counts[t.id].toLocaleString()}</span>` : ""}</a>`).join("")}</div></div>`;
+    }).join("") + `<button class="am-search" type="button">Search everything… <kbd>/</kbd></button>`;
+    menu.hidden = false; btn.setAttribute("aria-expanded", "true");
+    menu.querySelectorAll("a").forEach(a => a.addEventListener("click", close));
+    menu.querySelector(".am-search").addEventListener("click", () => { close(); openSearch(); });
+    (menu.querySelector('[aria-current]') || menu.querySelector("a")).focus();
+  });
+  document.addEventListener("click", e => { if (!menu.hidden && !menu.contains(e.target)) close(); });
+  let menuY = 0; btn.addEventListener("click", () => { menuY = scrollY; });
+  addEventListener("scroll", () => { if (!menu.hidden && Math.abs(scrollY - menuY) > 120) close(); }, { passive: true });
+  menu.addEventListener("keydown", e => {
+    const items = [...menu.querySelectorAll("a,button")], i = items.indexOf(document.activeElement);
+    if (e.key === "Escape") { close(); btn.focus(); }
+    else if (e.key === "ArrowDown") { e.preventDefault(); items[(i + 1) % items.length].focus(); }
+    else if (e.key === "ArrowUp") { e.preventDefault(); items[(i - 1 + items.length) % items.length].focus(); }
+  });
+
+  // quick search
+  $("#searchBtn").addEventListener("click", openSearch);
+  document.addEventListener("keydown", e => {
+    const typing = /INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName) || document.activeElement.isContentEditable;
+    if ((e.key === "k" && (e.metaKey || e.ctrlKey)) || (e.key === "/" && !typing)) { e.preventDefault(); openSearch(); }
+  });
+
+  // back to top
+  const top = $("#toTop");
+  addEventListener("scroll", () => { top.hidden = scrollY < 700; }, { passive: true });
+  top.addEventListener("click", () => { scrollTo({ top: 0, behavior: "smooth" }); $("#main").focus({ preventScroll: true }); });
+}
+
+// previous / next section at the foot of every page
+function renderPager(active) {
+  const tl = tabList(), i = tl.findIndex(t => t.id === active), el = $("#pager"); if (!el) return;
+  if (i < 0) { el.innerHTML = ""; return; }
+  const p = tl[i - 1], n = tl[i + 1];
+  el.innerHTML = `${p ? `<a class="pg prev" href="#/${p.id}" style="${tabColor(p)}"><span class="k">← Previous</span><span class="t">${p.sector ? '<span class="dot"></span>' : ""}${esc(p.name)}</span></a>` : "<span></span>"}${n ? `<a class="pg next" href="#/${n.id}" style="${tabColor(n)}"><span class="k">Next →</span><span class="t">${n.sector ? '<span class="dot"></span>' : ""}${esc(n.name)}</span></a>` : "<span></span>"}`;
+}
+
+// ---- quick search across sections, people and places ----
+let searchIndex = null, dirIndexLoaded = false;
+const fold = s => String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+function buildSearchIndex() {
+  const idx = [];
+  for (const t of tabList()) idx.push({ k: "Section", n: t.name, h: "#/" + t.id, st: tabColor(t), d: t.sector ? S[t.id].short : "" });
+  for (const s of DATA.sectors) {
+    for (const [id, n] of Object.entries(SUB_NAMES)) idx.push({ k: "Page", n: `${s.name} · ${n}`, h: `#/${s.id}/${id}`, st: sectorVar(s.id) });
+    for (const p of s.profiles) idx.push({ k: "Living", n: p.n, d: `${s.name}${p.r ? " · " + p.r : ""}`, h: `#/${s.id}@` + (p.w ? "t:" + p.w : "n:" + s.id + ":" + p.n), st: sectorVar(s.id) });
+    for (const p of s.hall) idx.push({ k: "Lived", n: p.n, d: `${s.name} · Hall of Fame${p.b && p.d ? ` · ${p.b}–${p.d}` : p.d ? ` · died ${p.d}` : ""}`, h: `#/${s.id}/hall@` + (p.w ? "t:" + p.w : "n:" + s.id + ":" + p.n), st: "--tc:var(--gold)" });
+  }
+  for (const x of DATA.infrastructure.items) idx.push({ k: "Place", n: x.n, d: [x.at, (DATA.infrastructure.categories.find(c => c.id === x.c) || {}).name].filter(Boolean).join(" · "), h: "#/infrastructure/" + x.c, infra: x.n, st: "--tc:var(--accent2)" });
+  // dedupe people listed in several fields
+  const seen = new Set();
+  return idx.filter(x => { const k = x.k + "|" + x.n + "|" + x.h.split("@")[0].split("/")[1]; if (seen.has(k)) return false; seen.add(k); return true; });
+}
+async function addDirectoryToIndex(render) {
+  if (dirIndexLoaded) return; dirIndexLoaded = true;
+  const have = new Set(searchIndex.filter(x => x.k === "Living" || x.k === "Lived").map(x => fold(x.n)));
+  for (const s of DATA.sectors) {
+    try {
+      const rows = await getJSON("data/directory/" + s.id + ".json");
+      for (const r of rows) { if (have.has(fold(r.name))) continue; have.add(fold(r.name)); searchIndex.push({ k: r.d ? "Lived" : "Living", n: r.name, d: `${s.name} · ${r.desc || stateName(r.st)}`, h: `#/${s.id}/directory@q:${r.qid}`, st: r.d ? "--tc:var(--gold)" : sectorVar(s.id), dir: true }); }
+    } catch (e) {}
+  }
+  render();
+}
+function recentGet() { try { return JSON.parse(localStorage.getItem("nll-recent") || "[]"); } catch (e) { return []; } }
+function recentAdd(x) { try { const r = recentGet().filter(y => y.h !== x.h); r.unshift({ k: x.k, n: x.n, d: x.d, h: x.h, st: x.st, infra: x.infra }); localStorage.setItem("nll-recent", JSON.stringify(r.slice(0, 6))); } catch (e) {} }
+function openSearch() {
+  if (!searchIndex) searchIndex = buildSearchIndex();
+  const dlg = $("#searchDlg"), q = $("#sq"), out = $("#sres");
+  let sel = 0, results = [];
+  const go = x => { if (!x) return; recentAdd(x); dlg.close(); location.hash = x.h; if (x.infra) setTimeout(() => { const i = $("#iq"); if (i) { i.value = x.infra; i.dispatchEvent(new Event("input", { bubbles: true })); } }, 400); };
+  const render = () => {
+    const t = fold(q.value.trim());
+    if (!t) {
+      const rec = recentGet();
+      results = rec.length ? rec : searchIndex.filter(x => x.k === "Section");
+      out.innerHTML = `<div class="sr-h">${rec.length ? "Recently opened" : "Sections"}</div>` + list(results);
+    } else {
+      const words = t.split(/\s+/);
+      results = searchIndex.map(x => { const n = fold(x.n), d = fold(x.d); if (!words.every(w => n.includes(w) || d.includes(w))) return null; let sc = n.startsWith(t) ? 0 : n.includes(t) ? 1 : 2; if (x.k === "Section") sc -= 0.5; if (x.dir) sc += 0.5; return [sc, x]; }).filter(Boolean).sort((a, b) => a[0] - b[0] || a[1].n.length - b[1].n.length).slice(0, 40).map(y => y[1]);
+      out.innerHTML = results.length ? list(results) : `<p class="sr-none">Nothing matches “${esc(q.value)}”. ${dirIndexLoaded ? "" : "Still loading the full directories…"}</p>`;
+    }
+    sel = Math.min(sel, Math.max(results.length - 1, 0)); mark();
+    out.querySelectorAll("[data-i]").forEach(a => { a.addEventListener("click", e => { e.preventDefault(); go(results[+a.dataset.i]); }); a.addEventListener("mousemove", () => { sel = +a.dataset.i; mark(); }); });
+  };
+  const list = rs => rs.map((x, i) => `<a href="${esc(x.h)}" class="sr" data-i="${i}" role="option" style="${x.st || ""}"><span class="sr-k">${esc(x.k)}</span><span class="sr-n"><span class="dot"></span>${esc(x.n)}</span>${x.d ? `<span class="sr-d">${esc(x.d)}</span>` : ""}</a>`).join("");
+  const mark = () => out.querySelectorAll("[data-i]").forEach(a => { const on = +a.dataset.i === sel; a.classList.toggle("on", on); a.setAttribute("aria-selected", on); if (on) a.scrollIntoView({ block: "nearest" }); });
+  q.oninput = () => { sel = 0; render(); };
+  q.onkeydown = e => {
+    if (e.key === "ArrowDown") { e.preventDefault(); sel = Math.min(sel + 1, results.length - 1); mark(); }
+    else if (e.key === "ArrowUp") { e.preventDefault(); sel = Math.max(sel - 1, 0); mark(); }
+    else if (e.key === "Enter") { e.preventDefault(); go(results[sel]); }
+  };
+  dlg.onclick = e => { if (e.target === dlg) dlg.close(); };
+  q.value = ""; render();
+  if (!dlg.open) dlg.showModal();
+  q.focus();
+  addDirectoryToIndex(() => { if (dlg.open) render(); });
+}
+
 /* ---------- boot ---------- */
 (async function boot() {
   try {
@@ -1304,6 +1529,7 @@ function renderGrowth(m, sub) {
   const [f, c, x, n] = await Promise.all(["followers.json", "directory/curated.json", "directory/index.json", "news.json"].map(n => getJSON("data/" + n, { cache: "no-cache" }).catch(() => null)));
   FOL = f; CUR = c; DIRIDX = x; NEWS = n;
   window.addEventListener("hashchange", route);
+  initNav();
   route();
 })();
 </script>
