@@ -11,7 +11,7 @@
 <meta property="og:site_name" content="Shagbaor Hycent Amool">
 <meta property="og:url" content="https://shagbaor.com/resources/">
 <meta property="og:title" content="Resources · Shagbaor Hycent Amool · PhD Student, Environmental Engineering, UNBC">
-<meta property="og:description" content="Free, browser-based tools I build for students, educators and practitioners. No sign-up needed.">
+<meta property="og:description" content="Free, browser-based tools I build for students, educators and practitioners. No sign-up needed. Open educational resources you can reuse and adapt.">
 <meta property="og:image" content="https://shagbaor.com/images/og-card.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -21,7 +21,7 @@
 <meta property="profile:last_name" content="Amool">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Resources · Shagbaor Hycent Amool · PhD Student, Environmental Engineering, UNBC">
-<meta name="twitter:description" content="Free, browser-based tools I build for students, educators and practitioners. No sign-up needed.">
+<meta name="twitter:description" content="Free, browser-based tools I build for students, educators and practitioners. No sign-up needed. Open educational resources you can reuse and adapt.">
 <meta name="twitter:image" content="https://shagbaor.com/images/og-card.png">
 <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
 <link rel="alternate" type="application/rss+xml" title="Shagbaor Hycent Amool: updates" href="/feed.xml">
@@ -29,7 +29,7 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Shagbaor Hycent Amool", "givenName": "Shagbaor", "familyName": "Amool", "url": "https://shagbaor.com/", "image": "https://shagbaor.com/images/Ash.jpg", "email": "mailto:amool@unbc.ca", "jobTitle": "PhD student, Environmental Engineering", "affiliation": {"@type": "CollegeOrUniversity", "name": "University of Northern British Columbia"}, "memberOf": [{"@type": "Organization", "name": "Council for the Regulation of Engineering in Nigeria"}, {"@type": "Organization", "name": "Nigerian Society of Engineers"}, {"@type": "Organization", "name": "Nigerian Institution of Agricultural Engineers"}, {"@type": "Organization", "name": "Nigerian Institute of Management (Chartered)"}, {"@type": "Organization", "name": "International Association of Engineers"}], "alumniOf": [{"@type": "CollegeOrUniversity", "name": "Heriot-Watt University"}, {"@type": "CollegeOrUniversity", "name": "Joseph Sarwuan Tarka University Makurdi"}], "address": {"@type": "PostalAddress", "addressLocality": "Prince George", "addressRegion": "BC", "addressCountry": "CA"}, "knowsAbout": ["Aerobic granular sludge", "Curdlan", "Extracellular polymeric substances", "Resource recovery", "Circular economy", "Industrial symbiosis", "Life cycle assessment"], "sameAs": ["https://orcid.org/0000-0001-8460-6744", "https://www.linkedin.com/in/shagbaor/", "https://www.researchgate.net/profile/Shagbaor-Amool", "https://www.youtube.com/@viascholaris"]}</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='13' fill='%239E6C14'/%3E%3Ccircle cx='12' cy='12' r='3' fill='%23F6F5EE' opacity='.5'/%3E%3C/svg%3E">
 <title>Resources · Shagbaor Hycent Amool · PhD Student, Environmental Engineering, UNBC</title>
-<meta name="description" content="Free, browser-based tools I build for students, educators and practitioners. No sign-up needed.">
+<meta name="description" content="Free, browser-based tools I build for students, educators and practitioners. No sign-up needed. Open educational resources you can reuse and adapt.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&family=Hanken+Grotesk:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
@@ -1088,6 +1088,7 @@ window.initSim=function(){
         (i.text?'<div class="md">'+md(i.text)+'</div>':'')+
         (arr(i.numbers).length?'<div class="nums">'+arr(i.numbers).map(function(n){return '<div><b>'+esc(n.value)+'</b><span>'+esc(n.label)+'</span></div>';}).join('')+'</div>':'')+
         (i.classroom?'<p class="class-use"><b>In class:</b> '+inline(i.classroom)+'</p>':'')+
+        (!/^\/(lara|market-atlas)\//.test(i.url||'')?'<p class="res-doi">Open licence: <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener" title="Free to reuse and adapt with credit">CC BY 4.0</a> · <a href="/reuse.html">Reuse or adapt</a></p>':'')+
         (i.doi?'<p class="res-doi">Cite with DOI <a href="https://doi.org/'+esc(i.doi)+'" target="_blank" rel="noopener" title="Archived on Zenodo; this DOI always points to the latest version">'+esc(i.doi)+'</a></p>':'')+
         '<div class="res-foot">'+sdgs(i.sdgs)+(u?'<a class="open-link" '+u+'>'+esc(i.link_label||'Open tool')+' <span aria-hidden="true">→</span></a>':'')+'</div>'+
       '</article>';
@@ -1290,7 +1291,7 @@ window.initSim=function(){
       h+=pager('contact')+'</section>';
     }
     var footIcons=socialLinks(contact);
-    h+='<footer class="mono"><span>'+esc(site.footer)+'</span>'+(footIcons.length?'<span class="socials socials-xs" aria-label="Profiles">'+footIcons.map(socBtn).join('')+'</span>':'')+(site.last_revised?'<span>Last revised '+esc(site.last_revised)+' · <a href="/contact/#updates">Email updates</a> · <a href="/feed.xml" type="application/rss+xml">RSS</a></span>':'')+'</footer>';
+    h+='<footer class="mono"><span>'+esc(site.footer)+'</span>'+(footIcons.length?'<span class="socials socials-xs" aria-label="Profiles">'+footIcons.map(socBtn).join('')+'</span>':'')+(site.last_revised?'<span>Last revised '+esc(site.last_revised)+' · <a href="/contact/#updates">Email updates</a> · <a href="/feed.xml" type="application/rss+xml">RSS</a> · <a href="/reuse.html">Open licences</a></span>':'')+'</footer>';
     document.getElementById('top').innerHTML=h;
 
     wire(paths, reader);

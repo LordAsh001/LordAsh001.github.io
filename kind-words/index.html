@@ -1087,6 +1087,7 @@ window.initSim=function(){
         (i.text?'<div class="md">'+md(i.text)+'</div>':'')+
         (arr(i.numbers).length?'<div class="nums">'+arr(i.numbers).map(function(n){return '<div><b>'+esc(n.value)+'</b><span>'+esc(n.label)+'</span></div>';}).join('')+'</div>':'')+
         (i.classroom?'<p class="class-use"><b>In class:</b> '+inline(i.classroom)+'</p>':'')+
+        (!/^\/(lara|market-atlas)\//.test(i.url||'')?'<p class="res-doi">Open licence: <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener" title="Free to reuse and adapt with credit">CC BY 4.0</a> · <a href="/reuse.html">Reuse or adapt</a></p>':'')+
         (i.doi?'<p class="res-doi">Cite with DOI <a href="https://doi.org/'+esc(i.doi)+'" target="_blank" rel="noopener" title="Archived on Zenodo; this DOI always points to the latest version">'+esc(i.doi)+'</a></p>':'')+
         '<div class="res-foot">'+sdgs(i.sdgs)+(u?'<a class="open-link" '+u+'>'+esc(i.link_label||'Open tool')+' <span aria-hidden="true">→</span></a>':'')+'</div>'+
       '</article>';
@@ -1289,7 +1290,7 @@ window.initSim=function(){
       h+=pager('contact')+'</section>';
     }
     var footIcons=socialLinks(contact);
-    h+='<footer class="mono"><span>'+esc(site.footer)+'</span>'+(footIcons.length?'<span class="socials socials-xs" aria-label="Profiles">'+footIcons.map(socBtn).join('')+'</span>':'')+(site.last_revised?'<span>Last revised '+esc(site.last_revised)+' · <a href="/contact/#updates">Email updates</a> · <a href="/feed.xml" type="application/rss+xml">RSS</a></span>':'')+'</footer>';
+    h+='<footer class="mono"><span>'+esc(site.footer)+'</span>'+(footIcons.length?'<span class="socials socials-xs" aria-label="Profiles">'+footIcons.map(socBtn).join('')+'</span>':'')+(site.last_revised?'<span>Last revised '+esc(site.last_revised)+' · <a href="/contact/#updates">Email updates</a> · <a href="/feed.xml" type="application/rss+xml">RSS</a> · <a href="/reuse.html">Open licences</a></span>':'')+'</footer>';
     document.getElementById('top').innerHTML=h;
 
     wire(paths, reader);
