@@ -73,6 +73,7 @@ def jsonld_for(sid, s, c):
                 "operatingSystem": "Any (web browser)",
                 "isAccessibleForFree": True,
                 "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+                **({} if url.strip("/").split("/")[0] in ("lara", "market-atlas") else {"license": "https://creativecommons.org/licenses/by/4.0/"}),
                 "author": person,
                 "url": (SITE + url) if url.startswith("/") else url,
             }
