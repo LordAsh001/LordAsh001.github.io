@@ -717,7 +717,7 @@
       "id": "resources",
       "show": true,
       "numbered": true,
-      "subtitle": "Free, browser-based tools I build for students, educators and practitioners. No sign-up needed.",
+      "subtitle": "Free, browser-based tools I build for students, educators and practitioners. No sign-up needed. Open educational resources you can reuse and adapt.",
       "lede": "Learning sticks when you *do* the thing, so I turn methods into tools you can try.",
       "body": "",
       "items": [
@@ -1323,7 +1323,7 @@
           "doi": "10.5281/zenodo.24096899"
         }
       ],
-      "note": "Using one of these in a course or workshop? I'd love to hear how it went: [amool@unbc.ca](mailto:amool@unbc.ca). Free to use for teaching and learning."
+      "note": "Free to use, adapt and share: teaching content and data under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), code under MIT. The [reuse guide](/reuse.html) has the source and a credit line for each tool. Using one in a course or workshop? I'd love to hear how it went: [amool@unbc.ca](mailto:amool@unbc.ca)."
     },
     {
       "type": "projects",

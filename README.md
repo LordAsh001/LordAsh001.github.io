@@ -67,3 +67,16 @@ Leave a blank line between paragraphs.
 - **Kind words**: a testimonials section, switched off until you add real quotes (ask colleagues, students or event hosts for permission first).
 - **Speaker & press kit** (under Contact): short, medium and long bios with copy buttons, and a headshot download.
 - **Light/dark switch** in the top bar.
+
+## Licence and reuse
+
+- **Code:** MIT License, see [`LICENSE`](LICENSE).
+- **Teaching content and compiled data of the free tools:** CC BY 4.0, see [`LICENSE-CONTENT.md`](LICENSE-CONTENT.md).
+- **Not covered:** LARA, the Nigeria Market Atlas, third-party data and images, personal material and other people's submissions.
+
+To adapt a tool, download this repository (green **Code** button → **Download ZIP**), then serve the
+folder from its root, for example `python3 -m http.server 8000`, and open `http://localhost:8000/[tool path]`.
+The tools use root-relative paths such as `/assets/…`, so they must be served from the repository root.
+Remove the GoatCounter analytics line from a page if you host your own copy.
+A step-by-step guide, with how to credit each tool, is at https://shagbaor.com/reuse.html
+
