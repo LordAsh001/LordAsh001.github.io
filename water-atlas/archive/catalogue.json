@@ -173,10 +173,10 @@
    "source": "GloFAS, Copernicus Emergency Management Service",
    "licence": "Copernicus licence; free with attribution",
    "update": "Daily",
-   "rows": 2145,
+   "rows": 2186,
    "first": "2026-10-10",
-   "last": "2026-11-30",
-   "bytes": 303277,
+   "last": "2026-12-01",
+   "bytes": 309060,
    "fields": [
     {
      "name": "date",
@@ -458,10 +458,10 @@
    "source": "Nigerian Meteorological Agency (NiMet) Weather API",
    "licence": "Credit NiMet",
    "update": "Daily",
-   "rows": 6600,
+   "rows": 6765,
    "first": "2026-10-10",
-   "last": "2026-11-30",
-   "bytes": 518399,
+   "last": "2026-12-01",
+   "bytes": 530180,
    "fields": [
     {
      "name": "issued",
@@ -561,8 +561,37 @@
     "snapshots/2026-11/wpdx.json.gz"
    ],
    "bytes": 1462553
+  },
+  {
+   "month": "2026-12",
+   "files": [
+    "snapshots/2026-12/aqueduct.json.gz",
+    "snapshots/2026-12/aquifers.json.gz",
+    "snapshots/2026-12/atlas.json.gz",
+    "snapshots/2026-12/bgs_groundwater_nigeria.json.gz",
+    "snapshots/2026-12/conflicts.json.gz",
+    "snapshots/2026-12/curated.json.gz",
+    "snapshots/2026-12/fao_dams.json.gz",
+    "snapshots/2026-12/flood_health.json.gz",
+    "snapshots/2026-12/flood_lga.json.gz",
+    "snapshots/2026-12/floodhistory.json.gz",
+    "snapshots/2026-12/floodwatch.json.gz",
+    "snapshots/2026-12/gauges.json.gz",
+    "snapshots/2026-12/groundwater.json.gz",
+    "snapshots/2026-12/health.json.gz",
+    "snapshots/2026-12/ndcd_water.json.gz",
+    "snapshots/2026-12/oilspills.json.gz",
+    "snapshots/2026-12/reports.json.gz",
+    "snapshots/2026-12/riparian.json.gz",
+    "snapshots/2026-12/riparian_reaches.json.gz",
+    "snapshots/2026-12/roads.json.gz",
+    "snapshots/2026-12/srp.json.gz",
+    "snapshots/2026-12/waterpoints.json.gz",
+    "snapshots/2026-12/wpdx.json.gz"
+   ],
+   "bytes": 2043537
   }
  ],
  "citation": "Amool, S. H. (2026). Nigeria Water Resources Atlas: data archive [Data set]. https://shagbaor.com/water-atlas/archive/",
- "generated": "2026-11-30T17:10Z"
+ "generated": "2026-12-01T07:09Z"
 }
