@@ -4,6 +4,9 @@
    and as a permanent line in the page footer, both linking to /terms.html.
 2. Photo credits on the Nigeria Literature Landscape: the photographer and licence of
    each Wikimedia photo are fetched from Wikimedia Commons and shown under the photo.
+3. Open licence: on the open tools, a machine-readable licence link in the page head, a
+   licence line in the footer and a "Reuse this tool" entry in the tools menu.
+   Content and data CC BY 4.0, code MIT; see /reuse.html. LARA and the Market Atlas are excluded.
 
 To change a tool's wording, edit NOTES below. */
 (function () {
@@ -96,8 +99,36 @@ function creditImg(img) {
 }
 function scanPhotos(root) { (root.querySelectorAll ? root : document).querySelectorAll("img").forEach(function (im) { if (/wikimedia\.org/.test(im.src)) creditImg(im); }); }
 
+
+/* ---------- open licence (see /reuse.html and /LICENSE-CONTENT.md) ---------- */
+var CCBY = "https://creativecommons.org/licenses/by/4.0/";
+var OPEN = /\/(tea-studio|eia-studio|symbiosis|laureate|forest-atlas|water-atlas|energy-atlas|health-atlas|peoples-atlas|waste-atlas|literature-landscape|diaspora-atlas|history-atlas|1stpaper)\/|\/(sustainatable|citadel)\.html/;
+var isOpen = OPEN.test(path);
+function mountLicence() {
+  if (!isOpen) return;
+  if (!document.querySelector('link[rel="license"]')) {
+    var l = document.createElement("link"); l.rel = "license"; l.href = CCBY; document.head.appendChild(l);
+  }
+  var text = 'Open educational resource: content and data <a rel="license" href="' + CCBY + '">CC BY 4.0</a>, code <a href="https://github.com/LordAsh001/LordAsh001.github.io/blob/main/LICENSE">MIT</a>. <a href="/reuse.html">Reuse or adapt this tool</a>.';
+  var f = document.querySelector("footer");
+  if (f && !f.querySelector(".lg-lic")) {
+    var fp = document.createElement("span"); fp.className = "lg-foot lg-lic"; fp.setAttribute("dir", "ltr"); fp.innerHTML = text; f.appendChild(fp);
+  }
+  /* the tools menu exists on every tool, including the map tools that have no footer */
+  var tries = 0;
+  (function addToMenu() {
+    var m = document.querySelector(".sb-menu");
+    if (!m) { if (++tries < 40) setTimeout(addToMenu, 150); return; }
+    if (m.querySelector(".lg-reuse")) return;
+    var a = document.createElement("a"); a.className = "lg-reuse"; a.href = "/reuse.html";
+    a.innerHTML = "<b>Reuse this tool</b><i>Free to adapt: content CC BY 4.0, code MIT</i>";
+    m.appendChild(a);
+  })();
+}
+
 function start() {
   mountNotice();
+  mountLicence();
   if (/\/literature-landscape\//.test(path)) {
     scanPhotos(document);
     new MutationObserver(function (ms) { ms.forEach(function (m) { m.addedNodes.forEach(function (n) { if (n.nodeType === 1) { if (n.tagName === "IMG") { if (/wikimedia\.org/.test(n.src)) creditImg(n); } else scanPhotos(n); } }); }); })
