@@ -169,9 +169,13 @@ h3.ch{font-size:15px;margin:0 0 10px}
         <option value="wind">Wind resource (qualitative)</option>
         <option value="disco">Distribution company (DisCo)</option>
         <option value="reg">Electricity market regulator</option>
+        <option value="avail">Grid capacity available (NERC)</option>
         <option value="zone">Geopolitical zone</option>
       </select>
       <div class="legend" id="legend"></div>
+      <h3>Colour plants by</h3>
+      <select id="plantMode" aria-label="Colour plants by"><option value="cat">Technology</option><option value="avail">Capacity available (NERC)</option><option value="gen">Power delivered (NERC)</option></select>
+      <div class="legend" id="plantLegend"></div>
       <p class="status-key">Marker size ∝ capacity. Hollow markers = proposed, under construction or stalled. Locations are approximate.</p>
       <div class="card" id="stateCard"></div>
     </aside>
@@ -236,6 +240,14 @@ h3.ch{font-size:15px;margin:0 0 10px}
     <div class="card"><h3 class="ch">Latest NERC publications <span class="auto">auto-updated daily</span></h3><ul class="feed" id="nercFeed"><li class="note">Updates appear here once the data bots are running on the website.</li></ul><p class="note">New factsheets and reports are listed automatically; figures from them are checked by hand before entering the charts.</p></div>
     <div class="card"><h3 class="ch">News radar — unverified <span class="auto">auto-updated every 6 h</span></h3><ul class="feed" id="newsFeed"><li class="note">Updates appear here once the data bots are running on the website.</li></ul><p class="note">Headlines mentioning a grid collapse or disturbance, collected automatically from the GDELT news index. Not verified — confirmed events are added to the timeline below.</p></div>
   </div>
+  <h2>Capacity vs delivery</h2>
+  <p class="note prose">A plant's nameplate is not what reaches the grid. For each of the 28 grid-connected plants, NERC reports the capacity it could offer on average (available capacity) and the power it actually generated (average hourly generation, in MWh/h, which equals average MW).</p>
+  <div class="grid two">
+    <div class="card"><h3 class="ch">From nameplate to delivered power</h3><div class="bars" id="cvdBars"></div><p class="note" id="cvdNote"></p></div>
+    <div class="card"><h3 class="ch">Available share of installed capacity, by plant</h3><div class="toolbar" style="margin:0 0 8px"><select id="paQ" aria-label="Quarter"></select></div><div class="bars" id="paBars"></div><p class="note">Bar = average available capacity ÷ installed capacity. Green above 80%, amber 50-80%, red below 50%. Source: NERC quarterly reports, Table 1.</p></div>
+  </div>
+  <div class="tablewrap" style="margin-top:14px"><table class="pot"><thead><tr><th>NERC plant</th><th>Installed (MW)</th><th>Available (MW)</th><th>Available share</th><th>Delivered (MW average)</th><th>Delivered share</th><th>Change in availability</th></tr></thead><tbody id="paBody"></tbody></table></div>
+  <p class="note" id="paFoot"></p>
   <h2>National grid collapses per year</h2>
   <div class="card"><div id="chCollapse" class="chart"></div><div class="lg" id="lgCollapse"></div>
     <p class="note">2010–2018: TCN System Operator records (via ICIR); 2019–2020: combined counts (ThisDay/TCN; no total/partial split); 2021 onward: NERC Annual Report 2025; 2026 is year to date. Sources disagree — hover a bar for notes. Cumulative: 206 collapses 2010–2019 (TCN data via ICIR); 222 to June 2022 (ThisDay).</p></div>
@@ -639,6 +651,7 @@ const POT=[
  ["Uranium & nuclear","Occurrences reported in the north-east and middle belt","Bauchi, Adamawa, Taraba, Plateau, Cross River","30 kW research reactor (NIRR-1, Zaria); NPP sites proposed"],
 ];
 const SOURCES=[
+ ["NERC quarterly report 2026 Q2: plant availability (Table 1) and average hourly generation (Table 2)","https://nerc.gov.ng/wp-content/uploads/2026/09/2026_Q2_Report.pdf"],
  ["NUPRC — oil and gas reserves as at 1 January 2026 (Nairametrics report)","https://nairametrics.com/2026/04/02/nuprc-declares-37-billion-barrels-oil-215tcf-gas-reserves-as-of-january-2026/"],
  ["Our World in Data — electricity production by source, Nigeria (Ember & Energy Institute)","https://ourworldindata.org/grapher/electricity-production-by-source?country=~NGA"],
  ["World Bank WDI API — access, clean cooking, consumption per capita, T&D losses, renewable share","https://data.worldbank.org/country/nigeria"],
@@ -684,6 +697,45 @@ const SECURITY_FIGURES=[
  ['86.8 m','people without electricity — world\'s largest deficit','Tracking SDG7, 2025'],
 ];
 
+// ===================== CAPACITY VS DELIVERY (NERC quarterly reports) =====================
+// rows: [NERC plant name, atlas site id (null = not on the map), installed MW,
+//        [average available MW: 2025 Q4, 2026 Q1, 2026 Q2], [average hourly generation MWh/h: 2026 Q1, 2026 Q2]]
+// Plant names as printed by NERC; matched to atlas sites by name, location and capacity.
+const PLANT_AVAIL = {
+ source:"NERC quarterly reports: 2026 Q1 (Tables 1-2) and 2026 Q2 (Tables 1-2)",
+ urls:["https://nerc.gov.ng/wp-content/uploads/2026/07/2026_Q1-Report.pdf","https://nerc.gov.ng/wp-content/uploads/2026/09/2026_Q2_Report.pdf"],
+ quarters:["2025 Q4","2026 Q1","2026 Q2"], genQuarters:["2026 Q1","2026 Q2"],
+ total:{installed:13625, avail:[5400.38,4457.96,4454.17], gen:[4112.72,4022.40]},
+ rows:[
+ ["Ihovbor_2 (Azura-Edo IPP)","G02",461,[441.68,453.95,459.40],[419.74,419.48]],
+ ["Ikeja_1",null,110,[110.00,107.48,108.97],[81.46,90.26]],
+ ["Jebba_1","H02",578,[538.42,417.78,400.50],[400.09,363.32]],
+ ["Kainji_1","H01",760,[572.70,539.37,429.25],[528.02,409.44]],
+ ["Okpai_1","G07",480,[277.06,265.10,261.84],[237.28,219.85]],
+ ["Dadin-Kowa_1","H05",40,[33.50,17.00,20.24],[17.05,19.25]],
+ ["Shiroro_1","H03",600,[382.58,297.08,290.91],[269.58,270.61]],
+ ["Zungeru_1","H04",700,[700.00,314.42,328.52],[280.68,314.02]],
+ ["Igbafo_1",null,45,[19.24,16.92,21.11],[10.29,14.84]],
+ ["Afam_2 (Afam VI)","G08",650,[135.72,206.27,294.23],[184.29,291.27]],
+ ["Delta_1 (Transcorp Ughelli)","G06",900,[435.76,375.68,401.03],[343.44,365.29]],
+ ["Omotosho_1","G13",335,[89.91,84.11,143.76],[79.78,135.18]],
+ ["Olorunsogo_1","G14",335,[89.67,83.14,136.53],[83.08,136.33]],
+ ["Egbin_1","G01",1320,[631.11,540.96,521.44],[518.01,470.94]],
+ ["Geregu_2","G12",435,[106.34,115.68,102.64],[98.26,81.46]],
+ ["Odukpani_1 (Calabar NIPP)","G10",625,[142.39,141.41,128.25],[133.23,119.47]],
+ ["Omoku_1","G16",150,[33.76,30.27,30.50],[27.89,28.44]],
+ ["Ihovbor_1 (Ihovbor NIPP)","G03",500,[34.44,65.50,81.68],[54.25,61.37]],
+ ["Omotosho_2","G13",500,[41.11,30.73,81.38],[26.98,58.68]],
+ ["Trans Amadi_1","G17",100,[5.41,8.41,15.21],[9.95,21.55]],
+ ["Ibom power_1","G11",190,[4.11,5.08,24.03],[5.15,11.85]],
+ ["Olorunsogo_2","G14",750,[64.00,113.80,83.02],[103.94,53.85]],
+ ["Rivers_1","G18",180,[54.89,3.68,12.35],[2.04,8.88]],
+ ["Alaoji_1","G09",500,[0.00,0.00,23.20],[null,14.32]],
+ ["Sapele_2 (Sapele NIPP)","G05",500,[99.92,52.24,16.80],[42.86,3.46]],
+ ["Afam_1 (Afam IV-V)","G08",726,[110.68,71.91,20.91],[58.42,25.72]],
+ ["Sapele Steam_1","G04",720,[20.74,19.26,14.03],[14.59,11.17]],
+ ["Geregu_1","G12",435,[225.24,80.72,2.44],[82.38,2.11]]
+ ]};
 const UPDATED = "11 October 2026";
 </script>
 <script>
@@ -738,6 +790,7 @@ const zoneCol={"North West":"#8dd3c7","North East":"#bebada","North Central":"#f
 function fillFor(name){
   const s=STATES[name]; const mode=document.getElementById('choro').value; if(!s||mode==='none') return null;
   if(mode==='solar') return solarCol[s.solar]; if(mode==='wind') return windCol(s.wind);
+  if(mode==='avail'){ const t=stateAvail()[name]; return t?paCol(t.pct):null; }
   if(mode==='disco') return discoCol[s.disco]; if(mode==='reg') return regCol(s.reg); if(mode==='zone') return zoneCol[s.zone];
 }
 function styleFor(f){
@@ -760,11 +813,21 @@ function legend(){
   if(mode==='disco') rows=Object.entries(discoCol).map(([k,c])=>[c,k+' — '+DISCOS[k]]);
   if(mode==='reg') rows=[['#0f7a4a','State regulator (oversight transferred)'],['#8fd0a9','Transfer ordered / in progress'],['#c9cfd6','NERC']];
   if(mode==='zone') rows=Object.entries(zoneCol).map(([k,c])=>[c,k]);
+  if(mode==='avail') rows=[['#1a9850','Above 80% of grid capacity available'],['#e0a100','50-80%'],['#d73027','Below 50%'],['transparent','No plants reporting to NERC']];
   el.innerHTML=rows.map(([c,t])=>`<div class="row"><span class="box" style="background:${c}"></span>${esc(t)}</div>`).join('');
 }
 document.getElementById('choro').onchange=()=>{restyle();legend();};
 legend();
 
+// ---------- Capacity vs delivery (NERC plant data) ----------
+const PA_LAST=PLANT_AVAIL.quarters.length-1, PG_LAST=PLANT_AVAIL.genQuarters.length-1;
+const PA_BY_SITE=(function(){const o={};PLANT_AVAIL.rows.forEach(function(r){if(!r[1])return;const s=o[r[1]]||(o[r[1]]={inst:0,avail:PLANT_AVAIL.quarters.map(function(){return 0}),gen:PLANT_AVAIL.genQuarters.map(function(){return 0}),units:[]});s.inst+=r[2];r[3].forEach(function(v,i){s.avail[i]+=v||0});r[4].forEach(function(v,i){s.gen[i]+=v||0});s.units.push(r[0]);});return o;})();
+const paCol=function(p){return p>80?'#1a9850':p>=50?'#e0a100':'#d73027'};
+const mw=function(v){return Math.round(v).toLocaleString('en-GB')};
+function availHTML(id){const s=PA_BY_SITE[id]; if(!s) return ''; const q=PLANT_AVAIL.quarters[PA_LAST], gq=PLANT_AVAIL.genQuarters[PG_LAST]; const av=s.avail[PA_LAST], gen=s.gen[PG_LAST], pa=av/s.inst*100;
+ return '<div class="kv" style="margin-top:6px;padding-top:6px;border-top:1px solid var(--line)"><dt>NERC installed</dt><dd>'+mw(s.inst)+' MW</dd><dt>Available, '+q+'</dt><dd><b style="color:'+paCol(pa)+'">'+mw(av)+' MW ('+pa.toFixed(0)+'%)</b></dd><dt>Delivered, '+gq+'</dt><dd>'+mw(gen)+' MW average ('+(gen/s.inst*100).toFixed(0)+'%)</dd></div><div class="note" style="font-size:11.5px">NERC units: '+esc(s.units.join(', '))+'</div>';}
+function stateAvail(){ if(stateAvail.c) return stateAvail.c; const o={}; Object.keys(PA_BY_SITE).forEach(function(id){const s=PA_BY_SITE[id]; const a=ASSETS.find(function(x){return x.id===id}); if(!a) return; const st=a.state.split('/')[0].trim(); const t=o[st]||(o[st]={inst:0,av:0,gen:0}); t.inst+=s.inst; t.av+=s.avail[PA_LAST]; t.gen+=s.gen[PG_LAST];}); Object.keys(o).forEach(function(k){o[k].pct=o[k].av/o[k].inst*100}); return stateAvail.c=o; }
+function stateAvailRow(name){const t=stateAvail()[name]; return t?'<dt>Grid plants</dt><dd>'+mw(t.inst)+' MW installed · '+mw(t.av)+' MW available ('+t.pct.toFixed(0)+'%) · '+mw(t.gen)+' MW delivered ('+PLANT_AVAIL.quarters[PA_LAST]+', NERC)</dd>':'';}
 // Asset markers
 const groups={}; const markerById={};
 function radius(a){
@@ -776,8 +839,8 @@ function radius(a){
 ASSETS.forEach(a=>{
   const c=CATS[a.cat].color; const prop=isProposed(a);
   const m=L.circleMarker([a.lat,a.lon],{radius:radius(a),color:prop?c:'#ffffff',weight:prop?2.5:1.5,fillColor:c,fillOpacity:prop?.12:.85,dashArray:prop?'3 3':null});
-  m.bindPopup(`<div class="pop"><h5>${esc(a.name)}</h5><span class="pill">${esc(CATS[a.cat].label)}</span><span class="pill">${esc(a.status)}</span><div class="kv" style="margin-top:6px"><dt>Capacity</dt><dd>${esc(capStr(a))}</dd><dt>State</dt><dd>${esc(a.state)}</dd></div><p style="margin:6px 0 0">${esc(a.notes)}</p></div>`);
-  m._prop=prop;
+  m.bindPopup(`<div class="pop"><h5>${esc(a.name)}</h5><span class="pill">${esc(CATS[a.cat].label)}</span><span class="pill">${esc(a.status)}</span><div class="kv" style="margin-top:6px"><dt>Capacity</dt><dd>${esc(capStr(a))}</dd><dt>State</dt><dd>${esc(a.state)}</dd></div>${availHTML(a.id)}<p style="margin:6px 0 0">${esc(a.notes)}</p></div>`);
+  m._prop=prop; m._asset=a;
   (groups[a.cat]=groups[a.cat]||L.layerGroup()).addLayer(m); markerById[a.id]=m;
 });
 Object.entries(CATS).forEach(([k,c])=>{
@@ -792,6 +855,16 @@ document.getElementById('propToggle').onchange=e=>{
   const show=e.target.checked;
   Object.values(groups).forEach(g=>g.eachLayer(m=>{ if(m._prop){ if(show) m.setStyle({opacity:1,fillOpacity:.12}); else m.setStyle({opacity:0,fillOpacity:0}); m.options.interactive=show; }}));
 };
+// Colour plants by NERC availability / delivery
+function plantStyle(m){ const a=m._asset, mode=document.getElementById('plantMode').value, c=CATS[a.cat].color;
+  if(mode==='cat') return {fillColor:c,color:m._prop?c:'#ffffff',fillOpacity:m._prop?.12:.85,opacity:1};
+  const s=PA_BY_SITE[a.id]; if(!s) return {fillColor:'#9aa0a6',color:'#9aa0a6',fillOpacity:.15,opacity:.45};
+  const p=(mode==='avail'?s.avail[PA_LAST]:s.gen[PG_LAST])/s.inst*100; return {fillColor:paCol(p),color:'#ffffff',fillOpacity:.92,opacity:1}; }
+function plantLegend(){ const mode=document.getElementById('plantMode').value, el=document.getElementById('plantLegend');
+  if(mode==='cat'){el.innerHTML='';return;}
+  const q=mode==='avail'?PLANT_AVAIL.quarters[PA_LAST]:PLANT_AVAIL.genQuarters[PG_LAST];
+  el.innerHTML=[['#1a9850','Above 80% of installed capacity'],['#e0a100','50-80%'],['#d73027','Below 50%'],['#9aa0a6','No NERC figures (not one of the 28 grid plants)']].map(function(x){return '<div class="row"><span class="box" style="background:'+x[0]+';border-radius:50%"></span>'+x[1]+'</div>'}).join('')+'<div class="note" style="margin-top:4px">'+(mode==='avail'?'Average available':'Average delivered')+' capacity ÷ installed, '+q+'. Source: NERC.</div>'; }
+document.getElementById('plantMode').onchange=function(){ const showProp=document.getElementById('propToggle').checked; Object.values(groups).forEach(function(g){g.eachLayer(function(m){ if(m._asset && !(m._prop && !showProp)) m.setStyle(plantStyle(m)); })}); plantLegend(); try{window.SiteTrack&&window.SiteTrack('plants/'+this.value,'Coloured plants by '+this.value)}catch(e){} };
 // Pipelines
 const pipeGroup=L.layerGroup().addTo(map);
 PIPELINES.forEach(p=>{
@@ -808,7 +881,7 @@ function showState(name){
   const s=STATES[name]; if(!s) return; const el=document.getElementById('stateCard'); const as=stateAssets(name);
   el.style.display='block';
   el.innerHTML=`<h4>${esc(name)}</h4><div class="note" style="margin-bottom:6px">${esc(s.zone)}</div>
-  <dl class="kv"><dt>Solar GHI</dt><dd>${esc(s.solar)} kWh/m²/day (indicative)</dd><dt>Wind</dt><dd>${esc(s.wind)}</dd><dt>DisCo</dt><dd>${esc(DISCOS[s.disco]||s.disco)}</dd><dt>Regulator</dt><dd>${esc(s.reg)}</dd></dl>
+  <dl class="kv"><dt>Solar GHI</dt><dd>${esc(s.solar)} kWh/m²/day (indicative)</dd><dt>Wind</dt><dd>${esc(s.wind)}</dd><dt>DisCo</dt><dd>${esc(DISCOS[s.disco]||s.disco)}</dd><dt>Regulator</dt><dd>${esc(s.reg)}</dd>${stateAvailRow(name)}</dl>
   <div style="margin-top:8px;font-size:13px;font-weight:600">Energy resources</div><ul class="tight">${s.res.map(r=>`<li>${esc(r)}</li>`).join('')}</ul>
   ${as.length?`<div style="margin-top:8px;font-size:13px;font-weight:600">Mapped assets (${as.length})</div><ul class="tight">${as.map(a=>`<li><a href="#" data-id="${a.id}">${esc(a.name)}</a> — ${esc(capStr(a))}</li>`).join('')}</ul>`:''}`;
   el.querySelectorAll('a[data-id]').forEach(x=>x.onclick=ev=>{ev.preventDefault();focusAsset(x.dataset.id)});
@@ -948,6 +1021,25 @@ const colS=[{name:'Total collapse',color:C.red,values:COLLAPSES.map(c=>c[1])},{n
 chart('chCollapse',{x:cy,series:colS,stacked:true,bars:true,decimals:0,wide:true,notes:COLLAPSES.map(c=>COLLAPSE_SRC[c[4]][0]+(c[5]?'. '+c[5]:''))}); legendHTML('lgCollapse',colS);
 document.getElementById('eventBody').innerHTML=EVENTS.slice().reverse().map(e=>`<tr><td style="white-space:nowrap">${dfmt(e[0])}</td><td><span class="pill t-${e[1].toLowerCase()}">${esc(e[1])}</span></td><td>${esc(e[2]||'—')}</td><td><a href="${e[3]}" target="_blank" rel="noopener">${esc(new URL(e[3]).hostname.replace('www.',''))}</a></td></tr>`).join('');
 
+// ---------- Capacity vs delivery charts ----------
+(function(){
+ const P=PLANT_AVAIL, q=P.quarters[PA_LAST], gq=P.genQuarters[PG_LAST];
+ const mapped=ASSETS.filter(function(a){return a.unit==='MW'&&a.cap!=null&&!isProposed(a)&&a.cat!=='nuclear'}).reduce(function(s,a){return s+a.cap},0);
+ bars('cvdBars',[['Nameplate mapped in this atlas',mapped,'#8a929a'],['Installed, NERC grid plants',P.total.installed,'#6b7770'],['Average available, '+q,P.total.avail[PA_LAST],'#e0a100'],['Record peak (TCN, Mar 2025)',5801.84,'#2b7bd6'],['Average delivered, '+gq,P.total.gen[PG_LAST],'#0f7a4a']],' MW');
+ document.getElementById('cvdNote').textContent='In '+gq+' the grid delivered on average '+mw(P.total.gen[PG_LAST])+' MW: '+(P.total.gen[PG_LAST]/P.total.installed*100).toFixed(0)+'% of NERC\'s installed grid capacity and '+(P.total.gen[PG_LAST]/mapped*100).toFixed(0)+'% of the nameplate mapped in this atlas. The mapped nameplate includes plants outside NERC\'s 28-plant list and uses developers\' figures, so it is higher than NERC\'s total.';
+ const sel=document.getElementById('paQ'); P.quarters.forEach(function(x,i){sel.insertAdjacentHTML('beforeend','<option value="'+i+'"'+(i===PA_LAST?' selected':'')+'>'+x+'</option>')});
+ const draw=function(){const i=+sel.value; const rows=P.rows.map(function(r){return [r[0],r[3][i]/r[2]*100]}).sort(function(a,b){return b[1]-a[1]});
+  document.getElementById('paBars').innerHTML=rows.map(function(x){return '<div class="bar"><span title="'+esc(x[0])+'">'+esc(x[0].replace(/ \(.*\)$/,''))+'</span><div class="track"><div class="fill" style="width:'+Math.max(x[1],0.5)+'%;background:'+paCol(x[1])+'"></div></div><span class="val">'+x[1].toFixed(0)+'%</span></div>'}).join('');};
+ sel.onchange=draw; draw();
+ const siteName=function(id){const a=ASSETS.find(function(x){return x.id===id});return a?a.name:''};
+ const pct=function(v,d){return (v/d*100).toFixed(0)+'%'};
+ const chg=function(d){return (d>=0?'+':'')+mw(d)+' MW'};
+ document.getElementById('paBody').innerHTML=P.rows.slice().sort(function(a,b){return b[3][PA_LAST]/b[2]-a[3][PA_LAST]/a[2]}).map(function(r){const av=r[3][PA_LAST], g=r[4][PG_LAST], d=av-r[3][PA_LAST-1];
+   return '<tr><td><b>'+esc(r[0])+'</b><div class="note">'+(r[1]?'<a href="#" data-id="'+r[1]+'">'+esc(siteName(r[1]))+'</a>':'Not on the map')+'</div></td><td>'+mw(r[2])+'</td><td>'+mw(av)+'</td><td><b style="color:'+paCol(av/r[2]*100)+'">'+pct(av,r[2])+'</b></td><td>'+(g==null?'—':mw(g))+'</td><td>'+(g==null?'—':pct(g,r[2]))+'</td><td>'+chg(d)+'</td></tr>';}).join('')
+  +'<tr><td><b>All 28 grid plants</b></td><td><b>'+mw(P.total.installed)+'</b></td><td><b>'+mw(P.total.avail[PA_LAST])+'</b></td><td><b>'+pct(P.total.avail[PA_LAST],P.total.installed)+'</b></td><td><b>'+mw(P.total.gen[PG_LAST])+'</b></td><td><b>'+pct(P.total.gen[PG_LAST],P.total.installed)+'</b></td><td>'+chg(P.total.avail[PA_LAST]-P.total.avail[PA_LAST-1])+'</td></tr>';
+ document.querySelectorAll('#paBody a[data-id]').forEach(function(x){x.onclick=function(e){e.preventDefault();document.querySelector('[data-view="map"]').click();setTimeout(function(){focusAsset(x.dataset.id)},80);}});
+ document.getElementById('paFoot').innerHTML='Availability and generation for '+q+'; change compares with '+P.quarters[PA_LAST-1]+'. Plant names as printed by NERC; links show the matching site on the map. Sources: <a href="'+P.urls[0]+'" target="_blank" rel="noopener">NERC 2026 Q1 report</a>, <a href="'+P.urls[1]+'" target="_blank" rel="noopener">NERC 2026 Q2 report</a>.';
+})();
 // ---------- Security & indices ----------
 const gasShare=()=>{const y=Math.max(...Object.keys(GEN).map(Number));const g=GEN[y];return [y,(g[0]/(g[0]+g[1]+g[2]+g[3])*100).toFixed(1)];};
 
