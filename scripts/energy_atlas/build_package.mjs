@@ -54,6 +54,9 @@ const WDI_DEFAULT = { access: ["EG.ELC.ACCS.ZS", "Access to electricity (% of po
 add("csv/world_bank_indicators.csv", csv(["indicator_code", "indicator", "year", "value"],
   Object.entries(ctx.WDI).flatMap(([k, vals]) => Object.entries(vals).map(([y, v]) => [...(WDI_CODES[k] || WDI_DEFAULT[k] || [k, k]), y, v]))));
 add("csv/nerc_quarterly.csv", csv(["quarter", "avg_available_generation_mw", "energy_generated_gwh", "atcc_loss_pct", "collection_efficiency_pct"], ctx.NERCQ));
+if (ctx.PLANT_AVAIL) { const P = ctx.PLANT_AVAIL; const site = (id) => (ctx.ASSETS_RAW.find((a) => a[0] === id) || [])[1] || "";
+  add("csv/plant_capacity_vs_delivery.csv", csv(["nerc_plant", "atlas_site_id", "atlas_site", "installed_mw", ...P.quarters.map((q) => "avg_available_mw_" + q.replace(" ", "_")), ...P.genQuarters.map((q) => "avg_generation_mw_" + q.replace(" ", "_")), "source"],
+    [...P.rows.map((r) => [r[0], r[1] || "", r[1] ? site(r[1]) : "", r[2], ...r[3], ...r[4], P.source]), ["All 28 grid plants (NERC total)", "", "", P.total.installed, ...P.total.avail, ...P.total.gen, P.source]])); }
 add("csv/disco_atcc_losses_2026q1.csv", csv(["disco", "atcc_actual_pct", "myto_target_pct"], ctx.DISCO_ATCC));
 add("csv/grid_collapses_per_year.csv", csv(["year", "total", "partial", "combined_no_split", "source", "source_url", "note"],
   ctx.COLLAPSES.map((c) => [c[0], c[1], c[2], c[3], ctx.COLLAPSE_SRC[c[4]][0], ctx.COLLAPSE_SRC[c[4]][1], (c[0] === 2026 ? "Year to date. " : "") + (c[5] || "")])));
@@ -82,7 +85,7 @@ add("json/all_data.json", JSON.stringify({ title: "Nigeria Energy Atlas — all 
   sites: assets, pipelines: ctx.PIPELINES, state_profiles: ctx.STATES, discos: ctx.DISCOS, resource_potential: ctx.POT, generation_twh: ctx.GEN, world_bank: ctx.WDI,
   nerc_quarterly: ctx.NERCQ, disco_atcc_2026q1: ctx.DISCO_ATCC, grid_collapses: ctx.COLLAPSES, grid_collapse_sources: ctx.COLLAPSE_SRC, grid_events: ctx.EVENTS,
   petrol_import_share: ctx.PETROL, indices: ctx.INDICES, rise: ctx.RISE, wef_nexus_index: ctx.NEXUS, projects: ctx.PROJECTS, headline_figures: { overview: ctx.STATS, grid: ctx.GRID_FIGURES, security: ctx.SECURITY_FIGURES },
-  nerc_publications: docs?.documents || [], grid_news_unverified: news?.items || [], sources: ctx.SOURCES }, null, 1));
+  nerc_publications: docs?.documents || [], grid_news_unverified: news?.items || [], sources: ctx.SOURCES, plant_capacity_vs_delivery: ctx.PLANT_AVAIL || null }, null, 1));
 
 const fileList = Object.keys(files).sort();
 add("README.md", `# Nigeria Energy Atlas — data package
@@ -101,6 +104,7 @@ CSV files are UTF-8 (with BOM, so they open correctly in Excel). Coordinates are
 - **nigeria_states_geoboundaries.geojson** — state boundaries from geoBoundaries (Nigeria ADM1, 2022; source GRID3), simplified for web display.
 - **generation_by_source_twh.csv** — grid electricity generation by source (Our World in Data, from Ember and the Energy Institute).
 - **world_bank_indicators.csv** — access to electricity (national/urban/rural), clean cooking, electricity use per person, renewable share and T&D losses (World Bank WDI API).
+- **plant_capacity_vs_delivery.csv** — for each of NERC's 28 grid plants: installed capacity, average available capacity and average generation (MWh/h = average MW) by quarter, from NERC quarterly reports. Shows the gap between nameplate and delivered power.
 - **nerc_quarterly.csv, disco_atcc_losses_2026q1.csv** — NERC quarterly reports.
 - **grid_collapses_per_year.csv, grid_events.csv** — national grid collapse record; each row names its source. Sources disagree; NERC is used from 2021.
 - **energy_indices.csv, rise_scores.csv, wef_nexus_index.csv** — index results with sources.
