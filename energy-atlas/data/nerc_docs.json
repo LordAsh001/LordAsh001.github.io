@@ -1,7 +1,67 @@
 {
  "source": "Nigerian Electricity Regulatory Commission (nerc.gov.ng)",
- "checked": "2026-12-02T04:21:00+00:00",
+ "checked": "2026-12-03T08:57:46+00:00",
  "documents": [
+  {
+   "url": "https://nerc.gov.ng/wp-content/uploads/2026/12/YEDC_HOLDCO_YSS_December_2026_132.pdf",
+   "title": "YEDC HOLDCO YSS December 2026 132",
+   "category": "Order",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "url": "https://nerc.gov.ng/wp-content/uploads/2026/12/PHED_HOLDCO_YSS_December_2026_131.pdf",
+   "title": "PHED HOLDCO YSS December 2026 131",
+   "category": "Order",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "url": "https://nerc.gov.ng/wp-content/uploads/2026/12/KEDCO_HOLDCO_YSS_December_2026_130.pdf",
+   "title": "KEDCO HOLDCO YSS December 2026 130",
+   "category": "Order",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "url": "https://nerc.gov.ng/wp-content/uploads/2026/12/KAEDC_HOLDCO_YSS_December_2026_129.pdf",
+   "title": "KAEDC HOLDCO YSS December 2026 129",
+   "category": "Order",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "url": "https://nerc.gov.ng/wp-content/uploads/2026/12/JED_HOLDCO_YSS_December_2026_128.pdf",
+   "title": "JED HOLDCO YSS December 2026 128",
+   "category": "Order",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "url": "https://nerc.gov.ng/wp-content/uploads/2026/12/IBEDC_HOLDCO_YSS_December_2026_126-1.pdf",
+   "title": "IBEDC HOLDCO YSS December 2026 126 1",
+   "category": "Order",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "url": "https://nerc.gov.ng/wp-content/uploads/2026/12/EKEDP_HOLDCO_YSS_December_2026_125.pdf",
+   "title": "EKEDP HOLDCO YSS December 2026 125",
+   "category": "Order",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "url": "https://nerc.gov.ng/wp-content/uploads/2026/12/EEDC_HOLDCO_YSS_December_2026_124.pdf",
+   "title": "EEDC HOLDCO YSS December 2026 124",
+   "category": "Order",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "url": "https://nerc.gov.ng/wp-content/uploads/2026/12/BEDC_HOLDCO_YSS_December_2026_123.pdf",
+   "title": "BEDC HOLDCO YSS December 2026 123",
+   "category": "Order",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "url": "https://nerc.gov.ng/wp-content/uploads/2026/12/AEDC_HOLDCO_YSS_December_2026_122.pdf",
+   "title": "AEDC HOLDCO YSS December 2026 122",
+   "category": "Order",
+   "first_seen": "2026-12-03"
+  },
   {
    "url": "https://nerc.gov.ng/wp-content/uploads/2026/12/YEDC_HOLDCO_YSS_October_2026_109-1.pdf",
    "title": "YEDC HOLDCO YSS October 2026 109 1",
