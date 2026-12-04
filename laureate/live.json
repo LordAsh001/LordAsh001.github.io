@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "sources": [
   {
    "source": "Opportunities for Africans",
@@ -9,7 +9,7 @@
   {
    "source": "Opportunity Desk",
    "ok": true,
-   "items": 6
+   "items": 5
   },
   {
    "source": "Opportunities Corners",
@@ -18,8 +18,8 @@
   },
   {
    "source": "Scholarship Region",
-   "ok": true,
-   "items": 9
+   "ok": false,
+   "error": "not well-formed (invalid token): line 1, column 119"
   },
   {
    "source": "Opportunities for Youth",
@@ -65,6 +65,122 @@
    "ids": [],
    "summary": "Young people passionate about climate action, environmental sustainability, Indigenous rights, international cooperation, and youth participation in policymaking have an exciting opportunity to engag…",
    "seen": "2026-12-03"
+  },
+  {
+   "title": "The American University of Beirut (AUB) Mastercard Foundation Scholars Program 2027/2028 for Master’s and PhD study (Fully Funded)",
+   "link": "https://www.opportunitiesforafricans.com/the-american-university-of-beirut-aub-mastercard-foundation-scholars-program-2027-2028/",
+   "date": "2026-12-03",
+   "source": "Opportunities for Africans",
+   "official": false,
+   "ids": [
+    "mastercard"
+   ],
+   "summary": "Application Deadline: Online Graduate Scholarship: May 17, 2027.On-Campus Graduate Scholarships: March 15, 2027. Applications are now open for the 2027/2028 American University of Beirut (AUB) Master…",
+   "seen": "2026-12-04"
+  },
+  {
+   "title": "U.S. Department of State Global Undergraduate Exchange Program 2027/2028 (Global UGRAD) for Study in the United States (Fully Funded)",
+   "link": "https://www.opportunitiesforafricans.com/u-s-department-of-state-global-undergraduate-exchange-program-2027-2028-global-ugrad/",
+   "date": "2026-12-03",
+   "source": "Opportunities for Africans",
+   "official": false,
+   "ids": [],
+   "summary": "Application Deadline: January 11, 2027 at 11:59 PM EST Applications are now open for the 2027/2028 U.S. Department of State Global Undergraduate Exchange Program. A program of the U.S. Department… Th…",
+   "seen": "2026-12-04"
+  },
+  {
+   "title": "NLNG Undergraduate Scholarship Award 2026/2027 for young Nigerian students",
+   "link": "https://www.opportunitiesforafricans.com/nlng-undergraduate-scholarship-award-2026-2027-for-young-nigerian-students/",
+   "date": "2026-12-03",
+   "source": "Opportunities for Africans",
+   "official": false,
+   "ids": [
+    "nlng"
+   ],
+   "summary": "Application Deadline: December 31, 2026 (11:59 PM WAT) Applications are now open for the 2026/2027 NLNG Undergraduate Scholarship Award. NLNG invites applications from eligible first-year undergradua…",
+   "seen": "2026-12-04"
+  },
+  {
+   "title": "100 Global Scholarships, Grants, Fellowships, Travel & More Closing Soon – December 3, 2026",
+   "link": "https://opportunitydesk.org/2026/12/03/100-global-scholarships-grants-fellowships-travel-more-closing-soon-december-3-2026/",
+   "date": "2026-12-03",
+   "source": "Opportunity Desk",
+   "official": false,
+   "ids": [],
+   "summary": "1. OD Impact Challenge 2026 for Young Changemakers (Win cash prizes & more)The OD Impact Challenge 2026 for Young Changemakers (Win cash prizes & more) recognises outstanding achievement, innovation …",
+   "seen": "2026-12-04"
+  },
+  {
+   "title": "AWS re/Start Cloud Programme 2027 (Fully-funded)",
+   "link": "https://opportunitydesk.org/2026/12/03/aws-re-start-cloud-programme-2027/",
+   "date": "2026-12-03",
+   "source": "Opportunity Desk",
+   "official": false,
+   "ids": [],
+   "summary": "Deadline: December 31, 2026 Applications are open for the AWS re/Start Cloud Programme 2027. The AWS re/Start is a free, 12-week, full time skills development program that prepares unemployed or unde…",
+   "seen": "2026-12-04"
+  },
+  {
+   "title": "JSPS–UNU Postdoctoral Fellowship Programme 2027 (Funded)",
+   "link": "https://opportunitydesk.org/2026/12/03/jsps-unu-postdoctoral-fellowship-programme-2027/",
+   "date": "2026-12-03",
+   "source": "Opportunity Desk",
+   "official": false,
+   "ids": [],
+   "summary": "Deadline: January 31, 2027 Applications are open for the JSPS–UNU Postdoctoral Fellowship Programme 2027. UNU offers postdoctoral fellowships to provide young scholars and policymakers, especially fr…",
+   "seen": "2026-12-04"
+  },
+  {
+   "title": "World Press Institute (WPI) Fellowships 2027 (Funded)",
+   "link": "https://opportunitydesk.org/2026/12/03/world-press-institute-fellowships-2027/",
+   "date": "2026-12-03",
+   "source": "Opportunity Desk",
+   "official": false,
+   "ids": [],
+   "summary": "Deadline: February 15, 2027 Applications are open for the World Press Institute (WPI) Fellowships 2027. Each year, hundreds of professional journalists from around the world apply for up to 10 WPI fe…",
+   "seen": "2026-12-04"
+  },
+  {
+   "title": "SVRI Early Career Research Fellowships 2027 (Funded)",
+   "link": "https://opportunitydesk.org/2026/12/03/svri-early-career-research-fellowships-2027-funded/",
+   "date": "2026-12-03",
+   "source": "Opportunity Desk",
+   "official": false,
+   "ids": [],
+   "summary": "Deadline: January 15, 2027 Applications are open for the SVRI Early Career Research Fellowships 2027. Too often, research on violence against women and violence against children in low- and middle-in…",
+   "seen": "2026-12-04"
+  },
+  {
+   "title": "Commonwealth Shared Scholarship 2027 in UK (Fully Funded)",
+   "link": "https://opportunitiescorners.com/commonwealth-shared-scholarship-2027/",
+   "date": "2026-12-03",
+   "source": "Opportunities Corners",
+   "official": false,
+   "ids": [
+    "csc-masters"
+   ],
+   "summary": "Study in the UK on a Fully Funded Scholarship. Applications for the Commonwealth Shared Scholarship 2027/28 are open. The Commonwealth Shared Scholarship is jointly funded by the Commonwealth Scholar…",
+   "seen": "2026-12-04"
+  },
+  {
+   "title": "Fully Funded Ghent University Doctoral Scholarships 2027 for Global South Students in Belgium: 48-Month PhD Funding Opportunity",
+   "link": "https://opportunitiesforyouth.org/2026/12/03/fully-funded-ghent-university-doctoral-scholarships-2027-for-global-south-students-in-belgium-48-month-phd-funding-opportunity/",
+   "date": "2026-12-03",
+   "source": "Opportunities for Youth",
+   "official": false,
+   "ids": [],
+   "summary": "Ghent University in Belgium is inviting applications for its prestigious Special Research Fund (BOF) Doctoral Scholarships for Candidates from the Global South 2027. This competitive funding opportun…",
+   "seen": "2026-12-04"
+  },
+  {
+   "title": "Washington Center for Equitable Growth Announces $30,000 Research Grants for Early Career Scholars – Apply by January 25, 2027",
+   "link": "https://opportunitiesforyouth.org/2026/12/03/washington-center-for-equitable-growth-announces-30000-research-grants-for-early-career-scholars-apply-by-january-25-2027/",
+   "date": "2026-12-03",
+   "source": "Opportunities for Youth",
+   "official": false,
+   "ids": [],
+   "summary": "The Washington Center for Equitable Growth has announced its 2027 Early Career Research Grants, inviting eligible early career scholars at universities across the United States to apply for funding o…",
+   "seen": "2026-12-04"
   },
   {
    "title": "The Beit Trust Postgraduate Scholarships 2027/2028 for study in South Africa & the United Kingdom (Fully Funded)",
@@ -1583,120 +1699,6 @@
    "ids": [],
    "summary": "The SHE WINS Rapid Response Fund (RRF) is a grant opportunity designed to provide financial support to eligible applicants in selected countries. The fund offers an opportunity for individuals and or…",
    "seen": "2026-11-20"
-  },
-  {
-   "title": "Erasmus+ UK 2026: Over £400 Million in Funding for International Study, Training, Youth and Sports Opportunities Across 30+ Countries",
-   "link": "https://opportunitiesforyouth.org/2026/11/20/erasmus-uk-2026-over-400-million-in-funding-for-international-study-training-youth-and-sports-opportunities-across-30-countries/",
-   "date": "2026-11-20",
-   "source": "Opportunities for Youth",
-   "official": false,
-   "ids": [],
-   "summary": "The Erasmus+ Programme is opening new opportunities for organisations and participants across the United Kingdom to gain international experience, develop professional skills, participate in educatio…",
-   "seen": "2026-11-20"
-  },
-  {
-   "title": "VBC Summer School 2027 in Vienna, Austria: Fully Funded 9-Week and 3-Month Research Programs for Bachelor’s and Master’s Students",
-   "link": "https://opportunitiesforyouth.org/2026/11/20/vbc-summer-school-2027-in-vienna-austria-fully-funded-9-week-and-3-month-research-programs-for-bachelors-and-masters-students/",
-   "date": "2026-11-20",
-   "source": "Opportunities for Youth",
-   "official": false,
-   "ids": [],
-   "summary": "The Vienna BioCenter (VBC) Summer School 2027 is now accepting applications from Bachelor’s and Master’s students interested in gaining hands-on research experience in a leading European life-science…",
-   "seen": "2026-11-20"
-  },
-  {
-   "title": "The University of Cambridge Mastercard Foundation Scholars Programme 2027/2028 for young Africans (Fully Funded)",
-   "link": "https://www.opportunitiesforafricans.com/the-university-of-cambridge-mastercard-foundation-scholars-programme-2027-2028/",
-   "date": "2026-11-20",
-   "source": "Opportunities for Africans",
-   "official": false,
-   "ids": [
-    "mastercard"
-   ],
-   "summary": "Application Deadline: Varies by Course Applications are now open for the 2027/2028 University of Cambridge Mastercard Foundation Scholars Programme. The Mastercard Foundation Scholars Program at the …",
-   "seen": "2026-11-21"
-  },
-  {
-   "title": "The PPS Foundation’s Bursary Programme 2027 for young South African students.",
-   "link": "https://www.opportunitiesforafricans.com/the-pps-foundations-bursary-programme-2027-for-young-south-african-students/",
-   "date": "2026-11-20",
-   "source": "Opportunities for Africans",
-   "official": false,
-   "ids": [],
-   "summary": "Application Deadline: 20 December 2026 Applications are now open for the 2027 PPS Foundation’s Bursary Programme. The PPS Foundation is proud to announce the opening of applications for the 2027… The…",
-   "seen": "2026-11-21"
-  },
-  {
-   "title": "NIVEA CONNECT Gen Z Research Grant Program 2026 (up to €30,000)",
-   "link": "https://opportunitydesk.org/2026/11/20/nivea-connect-gen-z-research-grant-program-2026/",
-   "date": "2026-11-20",
-   "source": "Opportunity Desk",
-   "official": false,
-   "ids": [],
-   "summary": "Deadline: December 11, 2026 Applications are open for the NIVEA CONNECT Gen Z Research Grant Program 2026. NIVEA CONNECT invites researchers worldwide to propose innovative, early-stage studies that …",
-   "seen": "2026-11-21"
-  },
-  {
-   "title": "Funza Lushaka Bursary Scheme 2027 for Students in South Africa",
-   "link": "https://opportunitydesk.org/2026/11/20/funza-lushaka-bursary-scheme-2027/",
-   "date": "2026-11-20",
-   "source": "Opportunity Desk",
-   "official": false,
-   "ids": [],
-   "summary": "Deadline: January 31, 2027 Applications are open for the Funza Lushaka Bursary Scheme 2027. Do you dream of making a real difference in classrooms across South Africa? The Funza Lushaka Bursary Progr…",
-   "seen": "2026-11-21"
-  },
-  {
-   "title": "6 Joint Master’s Programmes in Europe That Let You Study in Multiple Countries (2027)",
-   "link": "https://www.scholarshipregion.com/joint-masters-programmes-in-europe/",
-   "date": "2026-11-20",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [
-    "erasmus"
-   ],
-   "summary": "The growing appeal of international joint master’s programmes is reflected in the reach of the European Union’s Erasmus Mundus initiative. Between 2004 and 2023, almost 50,000 students participated i…",
-   "seen": "2026-11-21"
-  },
-  {
-   "title": "2027 King Fahd University Scholarship in Saudi Arabia (KFUPM) | Fully Funded",
-   "link": "https://www.scholarshipregion.com/king-fahd-university-scholarship/",
-   "date": "2026-11-20",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "The King Fahd University of Petroleum & Minerals (KFUPM) is welcoming applications for fully funded Bachelor’s, Master’s, and PhD programs available at the university. The King Fahd University Schola…",
-   "seen": "2026-11-21"
-  },
-  {
-   "title": "Asia House Fellowship 2027/2028: Apply for a Fully Funded 12-Month Research Fellowship with a £24,000 Stipend",
-   "link": "https://opportunitiesforyouth.org/2026/11/20/asia-house-fellowship-2027-2028-apply-for-a-fully-funded-12-month-research-fellowship-with-a-24000-stipend/",
-   "date": "2026-11-20",
-   "source": "Opportunities for Youth",
-   "official": false,
-   "ids": [],
-   "summary": "Applications are now open for the Asia House Fellowship 2027/2028, an exciting opportunity for early-career professionals and researchers interested in international affairs, geopolitics, economics, …",
-   "seen": "2026-11-21"
-  },
-  {
-   "title": "Clements-Archer National Security Policy Postdoctoral Fellowship 2027–2029: Earn an $80,000 Stipend Through a Fully Funded Two-Year Policy Fellowship in Washington, D.C.",
-   "link": "https://opportunitiesforyouth.org/2026/11/20/clements-archer-national-security-policy-postdoctoral-fellowship-2027-2029-earn-an-80000-stipend-through-a-fully-funded-two-year-policy-fellowship-in-washington-d-c/",
-   "date": "2026-11-20",
-   "source": "Opportunities for Youth",
-   "official": false,
-   "ids": [],
-   "summary": "Recent doctoral graduates of The University of Texas at Austin who are interested in national security, public policy and federal government decision-making have an opportunity to apply for the Cleme…",
-   "seen": "2026-11-21"
-  },
-  {
-   "title": "Malek Sghiri Scholarship 2027 to Study Arabic in Tunisia",
-   "link": "https://opportunitydesk.org/2026/11/19/malek-sghiri-scholarship-2027/",
-   "date": "2026-11-19",
-   "source": "Opportunity Desk",
-   "official": false,
-   "ids": [],
-   "summary": "Deadline: March 15, 2027 Applications are open for the Malek Sghiri Scholarship 2027 to Study Arabic in Tunisia. The scholarship supports students, professionals and career changers who want to study…",
-   "seen": "2026-11-19"
   }
  ]
 }
