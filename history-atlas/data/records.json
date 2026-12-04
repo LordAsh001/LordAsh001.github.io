@@ -2321,6 +2321,20 @@
    ],
    "sources_agree": 2,
    "bot": "2026-11-11"
+  },
+  "Kebbi|Birnin Kebbi": {
+   "created": "1991-08-27",
+   "parent": null,
+   "parent_source": null,
+   "parent_status": null,
+   "note": "Added by the update bot: two independent sources agree. Also: en.wikipedia.org",
+   "source": "http://www.kebbistate.gov.ng/about-kebbi-state",
+   "source_type": "official",
+   "status": "documented",
+   "quote": "1960 and following the state creation, the area was first, part of the North-western",
+   "conflicts": [],
+   "sources_agree": 2,
+   "bot": "2026-12-04"
   }
  },
  "chairs": {
@@ -8851,5 +8865,5 @@
    }
   ]
  },
- "updated": "2026-11-11"
+ "updated": "2026-12-04"
 }
