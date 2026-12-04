@@ -2,12 +2,12 @@
  "source": "World Bank World Development Indicators API",
  "source_url": "https://data.worldbank.org/country/nigeria",
  "licence": "CC BY 4.0",
- "checked": "2026-10-12T01:53:29+00:00",
+ "checked": "2026-12-04T06:44:15+00:00",
  "series": {
   "access": {
    "indicator": "EG.ELC.ACCS.ZS",
    "label": "Access to electricity (% of population)",
-   "wb_last_updated": "2026-10-08",
+   "wb_last_updated": "2026-11-11",
    "values": {
     "1990": 27.3,
     "1991": 35.23,
@@ -49,7 +49,7 @@
   "urban": {
    "indicator": "EG.ELC.ACCS.UR.ZS",
    "label": "Access to electricity, urban (%)",
-   "wb_last_updated": "2026-10-08",
+   "wb_last_updated": "2026-11-11",
    "values": {
     "1990": 82.4,
     "1991": 83.78,
@@ -91,7 +91,7 @@
   "rural": {
    "indicator": "EG.ELC.ACCS.RU.ZS",
    "label": "Access to electricity, rural (%)",
-   "wb_last_updated": "2026-10-08",
+   "wb_last_updated": "2026-11-11",
    "values": {
     "1990": 4.04,
     "1991": 14.25,
@@ -133,7 +133,7 @@
   "cooking": {
    "indicator": "EG.CFT.ACCS.ZS",
    "label": "Access to clean fuels and technologies for cooking (%)",
-   "wb_last_updated": "2026-10-08",
+   "wb_last_updated": "2026-11-11",
    "values": {
     "2000": 1.0,
     "2001": 1.0,
@@ -165,7 +165,7 @@
   "kwhpc": {
    "indicator": "EG.USE.ELEC.KH.PC",
    "label": "Electric power consumption (kWh per capita)",
-   "wb_last_updated": "2026-10-08",
+   "wb_last_updated": "2026-11-11",
    "values": {
     "1990": 110.9,
     "1991": 112.92,
@@ -207,7 +207,7 @@
   "renshare": {
    "indicator": "EG.FEC.RNEW.ZS",
    "label": "Renewable energy consumption (% of final energy)",
-   "wb_last_updated": "2026-10-08",
+   "wb_last_updated": "2026-11-11",
    "values": {
     "1990": 87.8,
     "1991": 86.5,
@@ -246,7 +246,7 @@
   "tdloss": {
    "indicator": "EG.ELC.LOSS.ZS",
    "label": "Transmission & distribution losses (% of output)",
-   "wb_last_updated": "2026-10-08",
+   "wb_last_updated": "2026-11-11",
    "values": {
     "1990": 20.0,
     "1991": 19.87,
