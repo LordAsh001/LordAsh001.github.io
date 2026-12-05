@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "sources": [
   {
    "source": "Opportunities for Africans",
@@ -9,22 +9,22 @@
   {
    "source": "Opportunity Desk",
    "ok": true,
-   "items": 5
+   "items": 4
   },
   {
    "source": "Opportunities Corners",
    "ok": true,
-   "items": 6
+   "items": 5
   },
   {
    "source": "Scholarship Region",
-   "ok": false,
-   "error": "not well-formed (invalid token): line 1, column 119"
+   "ok": true,
+   "items": 7
   },
   {
    "source": "Opportunities for Youth",
    "ok": true,
-   "items": 3
+   "items": 6
   },
   {
    "source": "Commonwealth Scholarship Commission",
@@ -39,7 +39,7 @@
   {
    "source": "Schwarzman Scholars",
    "ok": true,
-   "items": 3
+   "items": 2
   },
   {
    "source": "Federal Ministry of Education, Nigeria",
@@ -56,6 +56,292 @@
   }
  ],
  "items": [
+  {
+   "title": "The Professional Provident Society (PPS) Pioneer Scholarship 2027 for young South Africans.",
+   "link": "https://www.opportunitiesforafricans.com/the-professional-provident-society-pps-pioneer-scholarship-2027-for-young-south-africans/",
+   "date": "2026-12-05",
+   "source": "Opportunities for Africans",
+   "official": false,
+   "ids": [],
+   "summary": "Application Deadline: 5 January 2027 Applications are now open for the 2027 Professional Provident Society (PPS) Pioneer Scholarship. Now in its third year, the PPS Pioneer Scholarship continues to c…",
+   "seen": "2026-12-05"
+  },
+  {
+   "title": "Humboldt Residency Program 2027 in Germany (Fully Funded)",
+   "link": "https://opportunitiescorners.com/humboldt-residency-program-2027/",
+   "date": "2026-12-05",
+   "source": "Opportunities Corners",
+   "official": false,
+   "ids": [],
+   "summary": "Applications are now open for the fully funded Humboldt Residency Program 2027 in Germany, an international and interdisciplinary residency organised by the Alexander von Humboldt Foundation. The pro…",
+   "seen": "2026-12-05"
+  },
+  {
+   "title": "List of Summer Programs in Japan for 2027 (Fully Funded)",
+   "link": "https://opportunitiescorners.com/list-of-summer-programs-in-japan-2027/",
+   "date": "2026-12-05",
+   "source": "Opportunities Corners",
+   "official": false,
+   "ids": [],
+   "summary": "Whether you are looking for a Summer Internship or Summer Camps, or are thinking of being a Part of a Program that can change your life. Japan has everything to offer. I have prepared a List of Summe…",
+   "seen": "2026-12-05"
+  },
+  {
+   "title": "European Solidarity Corps: Volunteering, Local Projects and Humanitarian Aid (Fully-funded)",
+   "link": "https://opportunitiesforyouth.org/2026/12/05/european-solidarity-corps-volunteering-local-projects-and-humanitarian-aid-fully-funded/",
+   "date": "2026-12-05",
+   "source": "Opportunities for Youth",
+   "official": false,
+   "ids": [],
+   "summary": "Are you aged 18 to 30 and looking for a meaningful way to support communities in Europe or beyond? The European Solidarity Corps (ESC) helps young people take part in projects that benefit communitie…",
+   "seen": "2026-12-05"
+  },
+  {
+   "title": "Call for applications (fully funded): African Migration & Health Policy Dialogue and Training Workshop, Addis Ababa, March 2027",
+   "link": "https://opportunitiesforyouth.org/2026/12/05/call-for-applications-fully-funded-african-migration-health-policy-dialogue-and-training-workshop-addis-ababa-march-2027/",
+   "date": "2026-12-05",
+   "source": "Opportunities for Youth",
+   "official": false,
+   "ids": [],
+   "summary": "Application deadline: 30 December 2026. Late applications will not be considered. Early career researchers working on migration and health in Africa are invited to apply for a five-day, in-person wor…",
+   "seen": "2026-12-05"
+  },
+  {
+   "title": "Study in Europe with 23 Fully Funded Scholarships: Erasmus Mundus GLOBED Master’s in Education Policies for Global Development 2027–2029",
+   "link": "https://opportunitiesforyouth.org/2026/12/05/study-in-europe-with-23-fully-funded-scholarships-erasmus-mundus-globed-masters-in-education-policies-for-global-development-2027-2029/",
+   "date": "2026-12-05",
+   "source": "Opportunities for Youth",
+   "official": false,
+   "ids": [
+    "erasmus"
+   ],
+   "summary": "Are you passionate about education, international development, social justice and creating meaningful change through global education policies? The Erasmus Mundus Joint Master in Education Policies f…",
+   "seen": "2026-12-05"
+  },
+  {
+   "title": "RE:ANIMA - European Master in Animation",
+   "link": "http://www.reanima.eu/",
+   "date": "2026-12-04",
+   "source": "Erasmus Mundus catalogue (EACEA)",
+   "official": true,
+   "ids": [],
+   "summary": "ReAnima - Project overview https://erasmus-plus.ec.europa.eu/projects/search/details/101325714",
+   "seen": "2026-12-05"
+  },
+  {
+   "title": "Techniques, Patrimoine, Territoires de l'Industrie : Histoire, Valorisation, Didactique",
+   "link": "https://www.tpti.eu/en/",
+   "date": "2026-12-04",
+   "source": "Erasmus Mundus catalogue (EACEA)",
+   "official": true,
+   "ids": [],
+   "summary": "TPTI - Project overview https://erasmus-plus.ec.europa.eu/projects/search/details/101325641",
+   "seen": "2026-12-05"
+  },
+  {
+   "title": "Euroculture: European Politics, Culture and Society in a Global Context",
+   "link": "http://www.euroculturemaster.eu/",
+   "date": "2026-12-04",
+   "source": "Erasmus Mundus catalogue (EACEA)",
+   "official": true,
+   "ids": [],
+   "summary": "Euroculture - Project overview https://erasmus-plus.ec.europa.eu/projects/search/details/101325565",
+   "seen": "2026-12-05"
+  },
+  {
+   "title": "EMJMD in Medical Image Analysis",
+   "link": "https://maiamaster.org/",
+   "date": "2026-12-04",
+   "source": "Erasmus Mundus catalogue (EACEA)",
+   "official": true,
+   "ids": [],
+   "summary": "MAIA - Project overview https://erasmus-plus.ec.europa.eu/projects/search/details/101325441",
+   "seen": "2026-12-05"
+  },
+  {
+   "title": "Waves, Acoustics, Vibrations, Engineering and Sound+",
+   "link": "https://master-waves.eu/",
+   "date": "2026-12-04",
+   "source": "Erasmus Mundus catalogue (EACEA)",
+   "official": true,
+   "ids": [],
+   "summary": "WAVES_Plus - Project overview https://erasmus-plus.ec.europa.eu/projects/search/details/101325260",
+   "seen": "2026-12-05"
+  },
+  {
+   "title": "Managing Art and Cultural Heritage in Global Markets",
+   "link": "https://www.gla.ac.uk/postgraduate/erasmusmundus/magma/",
+   "date": "2026-12-04",
+   "source": "Erasmus Mundus catalogue (EACEA)",
+   "official": true,
+   "ids": [],
+   "summary": "MAGMa - project overview https://erasmus-plus.ec.europa.eu/projects/search/details/101081731",
+   "seen": "2026-12-05"
+  },
+  {
+   "title": "Cyberspace, Behaviour, and e-Therapy",
+   "link": "http://www.cyber-t.eu/",
+   "date": "2026-12-04",
+   "source": "Erasmus Mundus catalogue (EACEA)",
+   "official": true,
+   "ids": [],
+   "summary": "CYBER - Project overview https://erasmus-plus.ec.europa.eu/projects/search/details/101324944",
+   "seen": "2026-12-05"
+  },
+  {
+   "title": "Joint European Master Programme in Advanced Materials Science and Engineering",
+   "link": "https://www.eusmat.net/international-studies/master/amase/",
+   "date": "2026-12-04",
+   "source": "Erasmus Mundus catalogue (EACEA)",
+   "official": true,
+   "ids": [],
+   "summary": "AMASE - Project overview https://erasmus-plus.ec.europa.eu/projects/search/details/101324024",
+   "seen": "2026-12-05"
+  },
+  {
+   "title": "DW Akademie International Media Studies (IMS) Programme 2027 for media professionals to study in Germany (Scholarships Available)",
+   "link": "https://www.opportunitiesforafricans.com/dw-akademie-international-media-studies-ims-programme-2027-for-media-professionals/",
+   "date": "2026-12-04",
+   "source": "Opportunities for Africans",
+   "official": false,
+   "ids": [],
+   "summary": "Application Deadline: February 15, 2027. Applications are now open for the 2027 DW Akademie International Media Studies (IMS) Programme. The full-time, four-semester program offers an unparalleled mi…",
+   "seen": "2026-12-05"
+  },
+  {
+   "title": "The Nordic Africa Institute Claude Ake Visiting Chair Scholarship 2027 for African Researchers.",
+   "link": "https://www.opportunitiesforafricans.com/the-nordic-africa-institute-claude-ake-visiting-chair-scholarship-2027-for-african-researchers/",
+   "date": "2026-12-04",
+   "source": "Opportunities for Africans",
+   "official": false,
+   "ids": [],
+   "summary": "Application Deadline: 1 February 2027 Applications are now open for the 2027 Nordic Africa Institute Claude Ake Visiting Chair Scholarship. The Claude Ake Visiting Chair is designed for social scient…",
+   "seen": "2026-12-05"
+  },
+  {
+   "title": "Istanbul Photo Awards 2027 ($6,000 prize)",
+   "link": "https://opportunitydesk.org/2026/12/04/istanbul-photo-awards-2027/",
+   "date": "2026-12-04",
+   "source": "Opportunity Desk",
+   "official": false,
+   "ids": [],
+   "summary": "Deadline: January 28, 2027 Applications for the Istanbul Photo Awards 2027 are now open. The Istanbul Photo Awards is an international news photography contest organized by Anadolu Ajansı, global new…",
+   "seen": "2026-12-05"
+  },
+  {
+   "title": "NLNG Undergraduate Scholarship Scheme (UGSS) 2026/2027",
+   "link": "https://opportunitydesk.org/2026/12/04/nlng-undergraduate-scholarship-scheme-2026-2027/",
+   "date": "2026-12-04",
+   "source": "Opportunity Desk",
+   "official": false,
+   "ids": [
+    "nlng"
+   ],
+   "summary": "Deadline: December 31, 2026 Applications are open for the NLNG Undergraduate Scholarship Scheme (UGSS) 2026/2027. In keeping with its commitment to fostering education and human capital development, …",
+   "seen": "2026-12-05"
+  },
+  {
+   "title": "Cornell Tech Digital Life Initiative Postdoc Fellowship 2027-2028",
+   "link": "https://opportunitydesk.org/2026/12/04/cornell-tech-digital-life-initiative-postdoc-fellowship-2027-2028/",
+   "date": "2026-12-04",
+   "source": "Opportunity Desk",
+   "official": false,
+   "ids": [],
+   "summary": "Deadline: Unspecified Applications are open for the Cornell Tech Digital Life Initiative Postdoc Fellowship 2027-2028. The Digital Life Initiative (DLI) is pleased to invite applications for its 2027…",
+   "seen": "2026-12-05"
+  },
+  {
+   "title": "Bayer Foundation Women Entrepreneurs Award 2027 (€25,000 prize)",
+   "link": "https://opportunitydesk.org/2026/12/04/bayer-foundation-women-entrepreneurs-award-2027/",
+   "date": "2026-12-04",
+   "source": "Opportunity Desk",
+   "official": false,
+   "ids": [],
+   "summary": "Deadline: January 25, 2027 Applications are open for the Bayer Foundation Women Entrepreneurs Award 2027. The Bayer Foundation Women Entrepreneurs Award, powered by Impact Hub, is looking for women e…",
+   "seen": "2026-12-05"
+  },
+  {
+   "title": "KTH Scholarship in Sweden 2027 (Study in Sweden)",
+   "link": "https://opportunitiescorners.com/kth-scholarship-in-sweden-2027/",
+   "date": "2026-12-04",
+   "source": "Opportunities Corners",
+   "official": false,
+   "ids": [
+    "kth"
+   ],
+   "summary": "It’s time to study in Sweden and experience the Swedish way of life! Applications are now open for the KTH Scholarship 2027 in Sweden for international students who wish to pursue a Master’s degree. …",
+   "seen": "2026-12-05"
+  },
+  {
+   "title": "Qatar University Graduate Scholarships for International Students 2027 | Fully Funded",
+   "link": "https://www.scholarshipregion.com/qatar-university-graduate-scholarship/",
+   "date": "2026-12-04",
+   "source": "Scholarship Region",
+   "official": false,
+   "ids": [],
+   "summary": "Qatar University in Doha is inviting applications for its Graduate Scholarships for Master’s and PhD students starting in Fall 2027. The Full Graduate Scholarship covers a full tuition waiver plus fi…",
+   "seen": "2026-12-05"
+  },
+  {
+   "title": "Dalhousie Masters Research Scholarship in Canada 2027 | How To Apply",
+   "link": "https://www.scholarshipregion.com/dalhousie-masters-research-scholarship/",
+   "date": "2026-12-04",
+   "source": "Scholarship Region",
+   "official": false,
+   "ids": [],
+   "summary": "The Dalhousie Master’s Research Scholarship is one of Dalhousie’s international student scholarship awards and bursaries. The scholarship awards a $20,000-per-year fund for thesis-based master’s prog…",
+   "seen": "2026-12-05"
+  },
+  {
+   "title": "2027 United States Global Undergraduate Exchange Program (Global UGRAD) | Fully Funded",
+   "link": "https://www.scholarshipregion.com/global-undergraduate-exchange-program/",
+   "date": "2026-12-04",
+   "source": "Scholarship Region",
+   "official": false,
+   "ids": [],
+   "summary": "The Global Undergraduate Exchange Program (Global UGRAD) brings future leaders to the United States to experience U.S. higher education, gain critical professional skills, and explore new cultures an…",
+   "seen": "2026-12-05"
+  },
+  {
+   "title": "Queen’s University Scholarships in Canada 2027 (Guaranteed Funding) | How To Apply",
+   "link": "https://www.scholarshipregion.com/queens-university-scholarship/",
+   "date": "2026-12-04",
+   "source": "Scholarship Region",
+   "official": false,
+   "ids": [],
+   "summary": "Queen’s University in Canada is welcoming applications for funded research Master’s (MASc), PhD and postdoctoral positions at Smith Engineering for 2027 entry. Through the Queen’s University Scholars…",
+   "seen": "2026-12-05"
+  },
+  {
+   "title": "American University of Beirut (AUB) Mastercard Online Graduate Scholarship For Africans | Fully Funded",
+   "link": "https://www.scholarshipregion.com/aub-mastercard-online-graduate-scholarship/",
+   "date": "2026-12-04",
+   "source": "Scholarship Region",
+   "official": false,
+   "ids": [],
+   "summary": "The American University of Beirut (AUB) in Lebanon has called for applications for online master’s degree scholarships for Fall 2027–28. The AUB Mastercard Online Graduate Scholarship covers full tui…",
+   "seen": "2026-12-05"
+  },
+  {
+   "title": "American University of Beirut AUB Mastercard Scholarship 2027 | Fully Funded",
+   "link": "https://www.scholarshipregion.com/aub-mastercard-scholarship/",
+   "date": "2026-12-04",
+   "source": "Scholarship Region",
+   "official": false,
+   "ids": [],
+   "summary": "The American University of Beirut is pleased to announce the commencement of applications for the 2027/28 AUB Mastercard Scholarship. The American University of Beirut Mastercard Scholarship aims to …",
+   "seen": "2026-12-05"
+  },
+  {
+   "title": "OHCHR Minorities Fellowship Programme 2027: Fully Funded United Nations Fellowship Opportunity for Minority Human Rights Defenders Worldwide",
+   "link": "https://opportunitiesforyouth.org/2026/12/04/ohchr-minorities-fellowship-programme-2027-fully-funded-united-nations-fellowship-opportunity-for-minority-human-rights-defenders-worldwide/",
+   "date": "2026-12-04",
+   "source": "Opportunities for Youth",
+   "official": false,
+   "ids": [],
+   "summary": "The Office of the United Nations High Commissioner for Human Rights (OHCHR) is inviting applications from qualified individuals belonging to national, ethnic, religious, and linguistic minority commu…",
+   "seen": "2026-12-05"
+  },
   {
    "title": "Arctic Youth Dialogue 2027 in Iceland: Fully Funded Opportunity for Young People Aged 18–35 to Shape the Future of the Arctic",
    "link": "https://opportunitiesforyouth.org/2026/12/03/arctic-youth-dialogue-2027-in-iceland-fully-funded-opportunity-for-young-people-aged-18-35-to-shape-the-future-of-the-arctic/",
@@ -181,6 +467,16 @@
    "ids": [],
    "summary": "The Washington Center for Equitable Growth has announced its 2027 Early Career Research Grants, inviting eligible early career scholars at universities across the United States to apply for funding o…",
    "seen": "2026-12-04"
+  },
+  {
+   "title": "University of Pisa Scholarship 2027 | Fully Funded",
+   "link": "https://www.scholarshipregion.com/university-of-pisa-scholarship/",
+   "date": "2026-12-03",
+   "source": "Scholarship Region",
+   "official": false,
+   "ids": [],
+   "summary": "The University of Pisa in Italy is accepting applications for the 2027/28 Master of Science in Exploration and Applied Geophysics from international students. Admitted students can apply for the full…",
+   "seen": "2026-12-05"
   },
   {
    "title": "The Beit Trust Postgraduate Scholarships 2027/2028 for study in South Africa & the United Kingdom (Fully Funded)",
@@ -1399,306 +1695,6 @@
    "ids": [],
    "summary": "The Skoll Scholarship 2027–2028 at the University of Oxford offers an exciting funding opportunity for experienced social entrepreneurs and impact-driven professionals seeking to pursue a Master of B…",
    "seen": "2026-11-23"
-  },
-  {
-   "title": "ACS Public Policy Fellowships 2027: Fully Funded Science Policy Fellowship Opportunities in the United States – Apply by January 5, 2027",
-   "link": "https://opportunitiesforyouth.org/2026/11/23/acs-public-policy-fellowships-2027-fully-funded-science-policy-fellowship-opportunities-in-the-united-states-apply-by-january-5-2027/",
-   "date": "2026-11-23",
-   "source": "Opportunities for Youth",
-   "official": false,
-   "ids": [],
-   "summary": "The American Chemical Society (ACS) is inviting applications for its 2027 Public Policy Fellowships and WISE Summer Internship Program, offering scientists, engineers, graduate degree holders, and un…",
-   "seen": "2026-11-23"
-  },
-  {
-   "title": "Yale Council on African Studies Visiting African Scholars Fellowship 2027-2028",
-   "link": "https://opportunitydesk.org/2026/11/23/yale-council-on-african-studies-visiting-african-scholars-fellowship-2027-2028/",
-   "date": "2026-11-23",
-   "source": "Opportunity Desk",
-   "official": false,
-   "ids": [],
-   "summary": "Deadline: December 31, 2026 Applications are open for the Yale Council on African Studies Visiting African Scholars Fellowship 2027-2028. The Council on African Studies at the Whitney and Betty MacMi…",
-   "seen": "2026-11-24"
-  },
-  {
-   "title": "Tor Community Fellowship 2027 (stipend available)",
-   "link": "https://opportunitydesk.org/2026/11/23/tor-community-fellowship-2027/",
-   "date": "2026-11-23",
-   "source": "Opportunity Desk",
-   "official": false,
-   "ids": [],
-   "summary": "Deadline: December 17, 2026 Applications are open for the Tor Community Fellowship 2027. For its first year, they are accepting 4 human rights defenders, journalists, technologists, and researchers. …",
-   "seen": "2026-11-24"
-  },
-  {
-   "title": "US Government Fulbright Teaching Excellence and Achievement (TEA) Program 2027/28 | Fully Funded",
-   "link": "https://www.scholarshipregion.com/us-government-fulbright-teaching-excellence-program/",
-   "date": "2026-11-23",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [
-    "fulbright"
-   ],
-   "summary": "The United States Department of Education annually offers the Fulbright Teaching Excellence and Achievement Program to educators from within and outside the US. The Fulbright Teaching Excellence and …",
-   "seen": "2026-11-24"
-  },
-  {
-   "title": "University of Birmingham Wolfson Postgraduate Scholarships in the UK 2027 | Fully Funded",
-   "link": "https://www.scholarshipregion.com/wolfson-postgraduate-scholarship/",
-   "date": "2026-11-23",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "The University of Birmingham is welcoming applications for its fully funded Wolfson Postgraduate Scholarships for domestic and international students. The Birmingham Wolfson Scholarship is worth £38,…",
-   "seen": "2026-11-24"
-  },
-  {
-   "title": "2026 JSPS–UNU Postdoctoral Fellowship in Japan: Fully Funded 24-Month Research Opportunity for International Scholars",
-   "link": "https://opportunitiesforyouth.org/2026/11/21/2026-jsps-unu-postdoctoral-fellowship-in-japan-fully-funded-24-month-research-opportunity-for-international-scholars/",
-   "date": "2026-11-21",
-   "source": "Opportunities for Youth",
-   "official": false,
-   "ids": [],
-   "summary": "The 2026 JSPS–UNU Postdoctoral Fellowship Programme offers an international research opportunity for outstanding early-career researchers seeking to advance their academic careers while contributing …",
-   "seen": "2026-11-21"
-  },
-  {
-   "title": "Clements-Archer National Security Policy Postdoctoral Fellowship 2027-2028 ($80,000 stipend)",
-   "link": "https://opportunitydesk.org/2026/11/21/clements-archer-national-security-policy-postdoctoral-fellowship-2027-2028/",
-   "date": "2026-11-21",
-   "source": "Opportunity Desk",
-   "official": false,
-   "ids": [],
-   "summary": "Deadline: January 15, 2027 Applications are open for the Clements-Archer National Security Policy Postdoctoral Fellowship 2027-2028. Through a partnership between the Clements Center for National Sec…",
-   "seen": "2026-11-22"
-  },
-  {
-   "title": "Asia House Fellowship 2027/2028 (£24,000 stipend)",
-   "link": "https://opportunitydesk.org/2026/11/21/asia-house-fellowship-2027-2028/",
-   "date": "2026-11-21",
-   "source": "Opportunity Desk",
-   "official": false,
-   "ids": [],
-   "summary": "Deadline: January 31, 2027 Applications are open for the Asia House Fellowship 2027/2028. The Asia House Fellowship aims to develop the next generation of business and policy leaders. Now in its sixt…",
-   "seen": "2026-11-22"
-  },
-  {
-   "title": "Dataphyte Foundation Infra-Watch Media Fellowship 2027",
-   "link": "https://opportunitydesk.org/2026/11/21/dataphyte-foundation-infra-watch-media-fellowship-2027/",
-   "date": "2026-11-21",
-   "source": "Opportunity Desk",
-   "official": false,
-   "ids": [],
-   "summary": "Deadline: November 27, 2026 Applications are open for the Dataphyte Foundation Infra-Watch Media Fellowship 2027. Dataphyte Foundation, in partnership with the Center for International Private Enterp…",
-   "seen": "2026-11-22"
-  },
-  {
-   "title": "Nanomedicine for Drug Delivery",
-   "link": "http://master-nanomed.eu/",
-   "date": "2026-11-20",
-   "source": "Erasmus Mundus catalogue (EACEA)",
-   "official": true,
-   "ids": [],
-   "summary": "NANOMED - Project overview https://erasmus-plus.ec.europa.eu/projects/search/details/619764-EPP-1-…",
-   "seen": "2026-11-20"
-  },
-  {
-   "title": "Erasmus Mundus Master’s Degree in Women’s and Gender Studies",
-   "link": "https://gemmaerasmusmundus.eu/",
-   "date": "2026-11-20",
-   "source": "Erasmus Mundus catalogue (EACEA)",
-   "official": true,
-   "ids": [
-    "erasmus"
-   ],
-   "summary": "GEMMA - Project overview https://erasmus-plus.ec.europa.eu/projects/search/details/610564-EPP-1-…",
-   "seen": "2026-11-20"
-  },
-  {
-   "title": "Infectious Diseases and One Health",
-   "link": "http://infectious-diseases-one-health.eu/",
-   "date": "2026-11-20",
-   "source": "Erasmus Mundus catalogue (EACEA)",
-   "official": true,
-   "ids": [],
-   "summary": "IDOH+ - Project overview https://erasmus-plus.ec.europa.eu/projects/search/details/610556-EPP-1-…",
-   "seen": "2026-11-20"
-  },
-  {
-   "title": "JAPAN-EUROPE MASTER ON ADVANCED ROBOTICS",
-   "link": "https://jemaro.ec-nantes.fr/",
-   "date": "2026-11-20",
-   "source": "Erasmus Mundus catalogue (EACEA)",
-   "official": true,
-   "ids": [],
-   "summary": "JEMARO - Project overview https://erasmus-plus.ec.europa.eu/projects/search/details/612972-EPP-1-…",
-   "seen": "2026-11-20"
-  },
-  {
-   "title": "International Master of Science in Rural Development",
-   "link": "http://www.imrd.ugent.be/",
-   "date": "2026-11-20",
-   "source": "Erasmus Mundus catalogue (EACEA)",
-   "official": true,
-   "ids": [],
-   "summary": "IMRD - Project overview https://erasmus-plus.ec.europa.eu/projects/search/details/610590-EPP-1-…",
-   "seen": "2026-11-20"
-  },
-  {
-   "title": "European Master in Building Information Modelling",
-   "link": "https://bimaplus.org/",
-   "date": "2026-11-20",
-   "source": "Erasmus Mundus catalogue (EACEA)",
-   "official": true,
-   "ids": [],
-   "summary": "BIM A+ - project overview https://erasmus-plus.ec.europa.eu/projects/search/details/599172-EPP-1-…",
-   "seen": "2026-11-20"
-  },
-  {
-   "title": "Cultures Littéraires Européennes - CLE",
-   "link": "https://www.cle.unibo.it/",
-   "date": "2026-11-20",
-   "source": "Erasmus Mundus catalogue (EACEA)",
-   "official": true,
-   "ids": [],
-   "summary": "CLE - project overview https://erasmus-plus.ec.europa.eu/projects/search/details/599186-EPP-1-…",
-   "seen": "2026-11-20"
-  },
-  {
-   "title": "Erasmus Mundus Joint Master Degree in Tropical Biodiversity and Ecosystems",
-   "link": "https://www.tropimundo.eu/",
-   "date": "2026-11-20",
-   "source": "Erasmus Mundus catalogue (EACEA)",
-   "official": true,
-   "ids": [
-    "erasmus"
-   ],
-   "summary": "TROPIMUNDO -Project overview https://erasmus-plus.ec.europa.eu/projects/search/details/610581-EPP-1-…",
-   "seen": "2026-11-20"
-  },
-  {
-   "title": "Mediterranean Forestry and Natural Resources Management",
-   "link": "https://www.medfor.eu/",
-   "date": "2026-11-20",
-   "source": "Erasmus Mundus catalogue (EACEA)",
-   "official": true,
-   "ids": [],
-   "summary": "MEDfOR - Project overview https://erasmus-plus.ec.europa.eu/projects/search/details/619801-EPP-1-…",
-   "seen": "2026-11-21"
-  },
-  {
-   "title": "Erasmus Mundus Joint Master in Economics of Globalisation and European Integration",
-   "link": "https://www.master-egei.eu/",
-   "date": "2026-11-20",
-   "source": "Erasmus Mundus catalogue (EACEA)",
-   "official": true,
-   "ids": [
-    "erasmus"
-   ],
-   "summary": "EGEI - Project overview https://erasmus-plus.ec.europa.eu/projects/search/details/101325276",
-   "seen": "2026-11-24"
-  },
-  {
-   "title": "Master in Nuclear Decommissioning and Environmental Remediation",
-   "link": "https://www.up.pt/minder/web/",
-   "date": "2026-11-20",
-   "source": "Erasmus Mundus catalogue (EACEA)",
-   "official": true,
-   "ids": [],
-   "summary": "MINDER - Project overview https://erasmus-plus.ec.europa.eu/projects/search/details/101325571",
-   "seen": "2026-11-27"
-  },
-  {
-   "title": "Celebrating Commonwealth Alumni in The Gambia",
-   "link": "https://cscuk.fcdo.gov.uk/celebrating-commonwealth-alumni-in-the-gambia/",
-   "date": "2026-11-20",
-   "source": "Commonwealth Scholarship Commission",
-   "official": true,
-   "ids": [],
-   "summary": "On 05 November, Commonwealth Alumni in The Gambia came together for the inaugural Commonwealth Alumni Reception. The event aimed to strengthen engagement among Commonwealth Alumni, foster professiona…",
-   "seen": "2026-12-03"
-  },
-  {
-   "title": "Oxford Saïd Future Leaders Scholarships 2027",
-   "link": "https://opportunitydesk.org/2026/11/20/oxford-said-future-leaders-scholarships-2027/",
-   "date": "2026-11-20",
-   "source": "Opportunity Desk",
-   "official": false,
-   "ids": [],
-   "summary": "Deadline: On Rolling Basis Applications are open for the Oxford Saïd Future Leaders Scholarships 2027. The Oxford Saïd Future Leaders Scholarships are prestigious awards to honour the achievements an…",
-   "seen": "2026-11-20"
-  },
-  {
-   "title": "Mississippi State University Presidential Endowed Scholarship in USA 2027 | Fully Funded",
-   "link": "https://www.scholarshipregion.com/mississippi-presidential-endowed-scholarship/",
-   "date": "2026-11-20",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "",
-   "seen": "2026-11-20"
-  },
-  {
-   "title": "Healthy Futures Mastercard Scholarship at the University of Cape Town (UCT) For Africans 2027 | Fully Funded",
-   "link": "https://www.scholarshipregion.com/healthy-futures-mastercard-scholarship/",
-   "date": "2026-11-20",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "The Bertha Centre for Social Innovation and Entrepreneurship and the Faculty of Health Sciences at the University of Cape Town invite applications for the Healthy Futures Mastercard Scholarship 2027.…",
-   "seen": "2026-11-20"
-  },
-  {
-   "title": "EDISS Scholarships in Finland, Spain, Italy, Sweden 2027 (Fully Funded)",
-   "link": "https://www.scholarshipregion.com/ediss-scholarships/",
-   "date": "2026-11-20",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [
-    "erasmus"
-   ],
-   "summary": "The Erasmus Mundus EDISS Scholarship consists of a monthly grant of 1400€ per month and a participation costs waiver for the entire duration of the EDISS programme. All students completing the EDISS …",
-   "seen": "2026-11-20"
-  },
-  {
-   "title": "Oxford Saïd Future Leaders Scholarships in UK | £40,000 Grant",
-   "link": "https://www.scholarshipregion.com/oxford-said-future-leaders-scholarship/",
-   "date": "2026-11-20",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "The Saïd Business School at the University of Oxford annually offers the Future Leaders Scholarship to prospective graduate students. The Oxford Saïd Future Leaders Scholarship offers a range of awar…",
-   "seen": "2026-11-20"
-  },
-  {
-   "title": "Up to 6 Fully Funded PhD Positions in Economics at the University of Gothenburg, Sweden – 2027",
-   "link": "https://opportunitiesforyouth.org/2026/11/20/up-to-6-fully-funded-phd-positions-in-economics-at-the-university-of-gothenburg-sweden-2027/",
-   "date": "2026-11-20",
-   "source": "Opportunities for Youth",
-   "official": false,
-   "ids": [],
-   "summary": "The University of Gothenburg in Sweden is inviting applications for up to six fully funded PhD positions in Economics for its September 2027 intake. These doctoral positions offer an excellent opport…",
-   "seen": "2026-11-20"
-  },
-  {
-   "title": "Rockefeller Foundation Big Bets Fellowship 2027 in the United States | Applications Open for Community Leaders and Social Impact Innovators",
-   "link": "https://opportunitiesforyouth.org/2026/11/20/rockefeller-foundation-big-bets-fellowship-2027-in-the-united-states-applications-open-for-community-leaders-and-social-impact-innovators/",
-   "date": "2026-11-20",
-   "source": "Opportunities for Youth",
-   "official": false,
-   "ids": [],
-   "summary": "The Rockefeller Foundation Big Bets Fellowship 2027 in the United States is now accepting applications from experienced leaders, entrepreneurs, community innovators, and professionals working to expa…",
-   "seen": "2026-11-20"
-  },
-  {
-   "title": "SHE WINS Rapid Response Fund (RRF): Small Grants for Women-Led Initiatives in 70+ Eligible Countries",
-   "link": "https://opportunitiesforyouth.org/2026/11/20/she-wins-rapid-response-fund-rrf-small-grants-for-women-led-initiatives-in-70-eligible-countries/",
-   "date": "2026-11-20",
-   "source": "Opportunities for Youth",
-   "official": false,
-   "ids": [],
-   "summary": "The SHE WINS Rapid Response Fund (RRF) is a grant opportunity designed to provide financial support to eligible applicants in selected countries. The fund offers an opportunity for individuals and or…",
-   "seen": "2026-11-20"
   }
  ]
 }
