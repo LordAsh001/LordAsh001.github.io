@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "sources": [
   {
    "source": "Opportunities for Africans",
@@ -14,7 +14,7 @@
   {
    "source": "Opportunities Corners",
    "ok": true,
-   "items": 5
+   "items": 4
   },
   {
    "source": "Scholarship Region",
@@ -56,6 +56,16 @@
   }
  ],
  "items": [
+  {
+   "title": "Fully Funded University of Oxford DPhil Studentship in Public Policy 2027: Research Organisational Learning and Adult Social Care Improvement",
+   "link": "https://opportunitiesforyouth.org/2026/12/06/fully-funded-university-of-oxford-dphil-studentship-in-public-policy-2027-research-organisational-learning-and-adult-social-care-improvement/",
+   "date": "2026-12-06",
+   "source": "Opportunities for Youth",
+   "official": false,
+   "ids": [],
+   "summary": "Introduction Are you a postgraduate researcher with a strong quantitative research background and a passion for public policy, organisational learning, public administration, social policy, and evide…",
+   "seen": "2026-12-06"
+  },
   {
    "title": "The Professional Provident Society (PPS) Pioneer Scholarship 2027 for young South Africans.",
    "link": "https://www.opportunitiesforafricans.com/the-professional-provident-society-pps-pioneer-scholarship-2027-for-young-south-africans/",
@@ -1684,16 +1694,6 @@
    "official": false,
    "ids": [],
    "summary": "The Sanofi Foundation Climate Action and Youth Resilience Grant 2026 presents an important funding opportunity for eligible youth-led organisations, community-based organisations, and non-governmenta…",
-   "seen": "2026-11-23"
-  },
-  {
-   "title": "Skoll Scholarship 2027–2028 at the University of Oxford: MBA Scholarship for Social Entrepreneurs, Innovators and Global Changemakers",
-   "link": "https://opportunitiesforyouth.org/2026/11/23/the-skoll-scholarship-empowering-social-entrepreneurs-to-lead-change-at-oxford/",
-   "date": "2026-11-23",
-   "source": "Opportunities for Youth",
-   "official": false,
-   "ids": [],
-   "summary": "The Skoll Scholarship 2027–2028 at the University of Oxford offers an exciting funding opportunity for experienced social entrepreneurs and impact-driven professionals seeking to pursue a Master of B…",
    "seen": "2026-11-23"
   }
  ]
