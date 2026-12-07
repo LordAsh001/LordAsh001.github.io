@@ -173,10 +173,10 @@
    "source": "GloFAS, Copernicus Emergency Management Service",
    "licence": "Copernicus licence; free with attribution",
    "update": "Daily",
-   "rows": 2391,
+   "rows": 2432,
    "first": "2026-10-10",
-   "last": "2026-12-06",
-   "bytes": 337937,
+   "last": "2026-12-07",
+   "bytes": 343706,
    "fields": [
     {
      "name": "date",
@@ -458,10 +458,10 @@
    "source": "Nigerian Meteorological Agency (NiMet) Weather API",
    "licence": "Credit NiMet",
    "update": "Daily",
-   "rows": 7590,
+   "rows": 7755,
    "first": "2026-10-10",
-   "last": "2026-12-06",
-   "bytes": 594095,
+   "last": "2026-12-07",
+   "bytes": 607031,
    "fields": [
     {
      "name": "issued",
@@ -593,5 +593,5 @@
   }
  ],
  "citation": "Amool, S. H. (2026). Nigeria Water Resources Atlas: data archive [Data set]. https://shagbaor.com/water-atlas/archive/",
- "generated": "2026-12-06T13:47Z"
+ "generated": "2026-12-07T03:42Z"
 }
