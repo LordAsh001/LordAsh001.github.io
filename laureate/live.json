@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "sources": [
   {
    "source": "Opportunities for Africans",
@@ -14,7 +14,7 @@
   {
    "source": "Opportunities Corners",
    "ok": true,
-   "items": 4
+   "items": 5
   },
   {
    "source": "Scholarship Region",
@@ -23,13 +23,13 @@
   },
   {
    "source": "Opportunities for Youth",
-   "ok": true,
-   "items": 5
+   "ok": false,
+   "error": "HTTP Error 403: Forbidden"
   },
   {
    "source": "Commonwealth Scholarship Commission",
    "ok": true,
-   "items": 3
+   "items": 4
   },
   {
    "source": "Erasmus Mundus catalogue (EACEA)",
@@ -56,6 +56,116 @@
   }
  ],
  "items": [
+  {
+   "title": "EU-CONEXUS Joint Master Programme in Marine Biotechnology: Learning Community",
+   "link": "https://www.eu-conexus.eu/en/marine-biotechnology/",
+   "date": "2026-12-08",
+   "source": "Erasmus Mundus catalogue (EACEA)",
+   "official": true,
+   "ids": [],
+   "summary": "JMPMB Community - Project overview https://erasmus-plus.ec.europa.eu/projects/search/details/101325655",
+   "seen": "2026-12-08"
+  },
+  {
+   "title": "IWMF Alicia C. Shepard Legacy Fellowship 2027 (up to $3,500)",
+   "link": "https://opportunitydesk.org/2026/12/08/iwmf-alicia-c-shepard-legacy-fellowship-2027/",
+   "date": "2026-12-08",
+   "source": "Opportunity Desk",
+   "official": false,
+   "ids": [],
+   "summary": "Deadline: January 11, 2027 Applications are open for the IWMF Alicia C. Shepard Legacy Fellowship 2027. Alicia “Lisa” Cobb Shepard believed in asking difficult questions, taking chances, and helping …",
+   "seen": "2026-12-08"
+  },
+  {
+   "title": "University of Nottingham Developing Solutions Masters Scholarship 2027-2028",
+   "link": "https://opportunitydesk.org/2026/12/08/university-of-nottingham-developing-solutions-masters-scholarship-2027-2028/",
+   "date": "2026-12-08",
+   "source": "Opportunity Desk",
+   "official": false,
+   "ids": [],
+   "summary": "Deadline: April 14, 2027 Applications are open for the University of Nottingham Developing Solutions Masters Scholarship 2027-2028. Developing Solutions is University of Nottingham’s flagship master’…",
+   "seen": "2026-12-08"
+  },
+  {
+   "title": "International Dialogue on Peace and Leadership 2027 Switzerland (Fully Funded)",
+   "link": "https://opportunitiescorners.com/international-dialogue-on-peace-and-leadership-2027-switzerland/",
+   "date": "2026-12-08",
+   "source": "Opportunities Corners",
+   "official": false,
+   "ids": [],
+   "summary": "Applications are now open for the Fully Funded International Dialogue on Peace and Leadership Switzerland 2027, an international gathering bringing together emerging leaders, diplomats, policymakers,…",
+   "seen": "2026-12-08"
+  },
+  {
+   "title": "Islamic Development Bank IsDB Scholarship 2027 (Fully Funded)",
+   "link": "https://opportunitiescorners.com/islamic-development-bank-isdb-scholarship-2027/",
+   "date": "2026-12-08",
+   "source": "Opportunities Corners",
+   "official": false,
+   "ids": [],
+   "summary": "The applications are now open for the Islamic Development Bank (IsDB) Scholarship 2027. It is fully funded and one of the largest scholarship programs to pursue a Bachelor’s, Master’s, PhD, or Postdo…",
+   "seen": "2026-12-08"
+  },
+  {
+   "title": "CoRE-MH Migration and Health Workshop 2027 for Young Africans | Apply Now",
+   "link": "https://www.scholarshipregion.com/core-mh-migration-and-health-workshop/",
+   "date": "2026-12-08",
+   "source": "Scholarship Region",
+   "official": false,
+   "ids": [],
+   "summary": "Applications are now open for the CoRE-MH Migration and Health Workshop 2027, a fully funded five-day training and policy dialogue in Addis Ababa, Ethiopia. The workshop brings together around 20 you…",
+   "seen": "2026-12-08"
+  },
+  {
+   "title": "2027 University College Dublin UCD Global Excellence Scholarships | How To Apply",
+   "link": "https://www.scholarshipregion.com/ucd-global-excellence-scholarship/",
+   "date": "2026-12-08",
+   "source": "Scholarship Region",
+   "official": false,
+   "ids": [],
+   "summary": "The UCD Global Excellence Scholarships are annually offered by the University College Dublin to international students who have an interest in pursuing a degree program at UCD. The University College…",
+   "seen": "2026-12-08"
+  },
+  {
+   "title": "China Student Visa Requirements for Africans (2027)",
+   "link": "https://www.scholarshipregion.com/china-student-visa/",
+   "date": "2026-12-08",
+   "source": "Scholarship Region",
+   "official": false,
+   "ids": [],
+   "summary": "China is an increasingly popular study destination, offering international students diverse academic programmes, affordable education and scholarship opportunities. According to China’s Ministry of E…",
+   "seen": "2026-12-08"
+  },
+  {
+   "title": "British Council GREAT Scholarship 2027 | Step-by-Step Process",
+   "link": "https://www.scholarshipregion.com/great-scholarship/",
+   "date": "2026-12-08",
+   "source": "Scholarship Region",
+   "official": false,
+   "ids": [],
+   "summary": "British Council GREAT Scholarships offer students from 18 countries the opportunity to pursue their dream courses in the United Kingdom. In the 2027-28 academic year, over 150 scholarships are offere…",
+   "seen": "2026-12-08"
+  },
+  {
+   "title": "IsDB Scholarship Program 2027 (Islamic Development Bank) | Fully Funded",
+   "link": "https://www.scholarshipregion.com/isdb-scholarship-program/",
+   "date": "2026-12-08",
+   "source": "Scholarship Region",
+   "official": false,
+   "ids": [],
+   "summary": "The Islamic Development Bank is pleased to announce the commencement of the 2027-28 IsDB Scholarship Program for interested and qualified international students in member countries worldwide. The IsD…",
+   "seen": "2026-12-08"
+  },
+  {
+   "title": "OpenAI Foundation Fellowship 2027 (Nigeria and Beyond) | How To Apply",
+   "link": "https://www.scholarshipregion.com/openai-foundation-fellowship/",
+   "date": "2026-12-08",
+   "source": "Scholarship Region",
+   "official": false,
+   "ids": [],
+   "summary": "Applications are now open for the OpenAI Foundation Fellowship 2027, a paid two-year placement for software engineers who want to use AI to serve communities. Fellows work full-time inside nonprofits…",
+   "seen": "2026-12-08"
+  },
   {
    "title": "Erasmus Mundus Master of Science in HVDC and Converter-based Power Systems Engineering",
    "link": "https://www.dcmaps.eu/",
@@ -241,6 +351,16 @@
    "ids": [],
    "summary": "The Emmett Institute on Climate Change and the Environment at UCLA School of Law is accepting applications for the UCLA Emmett/Frankel Fellowship in Environmental Law and Policy for 2027-2029. The fu…",
    "seen": "2026-12-07"
+  },
+  {
+   "title": "The University of Nottingham Developing Solutions Master’s Scholarships 2027/2028 for Study in the United Kingdom. (50% or 100% Tuition fee scholarships).",
+   "link": "https://www.opportunitiesforafricans.com/the-university-of-nottingham-developing-solutions-masters-scholarships-2027-2028/",
+   "date": "2026-12-07",
+   "source": "Opportunities for Africans",
+   "official": false,
+   "ids": [],
+   "summary": "Application Deadline: 14 April 2027 Applications are now open for the 2027/2028 University of Nottingham Developing Solutions Master’s Scholarships. Developing Solutions is our flagship master’s scho…",
+   "seen": "2026-12-08"
   },
   {
    "title": "Fully Funded University of Oxford DPhil Studentship in Public Policy 2027: Research Organisational Learning and Adult Social Care Improvement",
@@ -1575,130 +1695,6 @@
    "ids": [],
    "summary": "The Africa–EU Space Partnership Programme (AESPP) has announced the second cohort of its Business Innovation Programme (BIP), an exciting business development and innovation opportunity designed to s…",
    "seen": "2026-11-25"
-  },
-  {
-   "title": "Ghent University Doctoral Scholarships 2027 for Candidates from the Global South to Study in Belgium (Funded)",
-   "link": "https://www.opportunitiesforafricans.com/ghent-university-doctoral-scholarships-2027-for-candidates-from-the-global-south/",
-   "date": "2026-11-25",
-   "source": "Opportunities for Africans",
-   "official": false,
-   "ids": [],
-   "summary": "Application Deadline: Applications are now open for the 2027 Ghent University Doctoral Scholarships. With support from its “Special Research Fund” (BOF) Ghent University grants annually 15 PhD “sandw…",
-   "seen": "2026-11-26"
-  },
-  {
-   "title": "10 Global Scholarship Opportunities Currently Open – November 25, 2026",
-   "link": "https://opportunitydesk.org/2026/11/25/10-global-scholarship-opportunities-currently-open-november-25-2026/",
-   "date": "2026-11-25",
-   "source": "Opportunity Desk",
-   "official": false,
-   "ids": [],
-   "summary": "1. ANSO-CAS-TWAS/UNESCO PhD Scholarship 2026-2027 (Funded)The ANSO-CAS-TWAS/UNESCO PhD Scholarship supports outstanding students from developing countries to pursue full-time doctoral study at the Un…",
-   "seen": "2026-11-26"
-  },
-  {
-   "title": "Iso Lomso Fellowships 2028 (Funded)",
-   "link": "https://opportunitydesk.org/2026/11/25/iso-lomso-fellowships-2028/",
-   "date": "2026-11-25",
-   "source": "Opportunity Desk",
-   "official": false,
-   "ids": [],
-   "summary": "Deadline: February 15, 2027 Applications are open for the Iso Lomso Fellowships 2028. The Iso Lomso Fellowships provide a three-year affiliation with STIAS. The aim is to facilitate and support emerg…",
-   "seen": "2026-11-26"
-  },
-  {
-   "title": "The World Academy of Science Scholarship 2027 (ANSO-CAS-TWAS/UNESCO) for Developing Countries | Fully Funded",
-   "link": "https://www.scholarshipregion.com/world-academy-of-science-scholarship/",
-   "date": "2026-11-25",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "The World Academy of Science Scholarship will provide full tuition coverage, ¥7000 Monthly Stipends, and campus accommodation for international students from developing countries to study in China. T…",
-   "seen": "2026-11-26"
-  },
-  {
-   "title": "Hansen Leadership Institute Scholarship (HLI) in USA 2027 | Fully Funded",
-   "link": "https://www.scholarshipregion.com/hansen-leadership-institute-hli/",
-   "date": "2026-11-25",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "The Hansen Leadership Institute Scholarship (HLI) is a transformative opportunity for young global leaders to collaborate, learn, and grow in an environment dedicated to leadership development and pe…",
-   "seen": "2026-11-26"
-  },
-  {
-   "title": "ANSO-CAS-TWAS/UNESCO PhD Scholarship 2026-2027 (Funded)",
-   "link": "https://opportunitydesk.org/2026/11/24/anso-cas-twas-unesco-phd-scholarship-2026-2027/",
-   "date": "2026-11-24",
-   "source": "Opportunity Desk",
-   "official": false,
-   "ids": [],
-   "summary": "Deadline: February 28, 2027 Applications are open for the ANSO-CAS-TWAS/UNESCO PhD Scholarship 2026-2027. The ANSO-CAS Scholarship (formerly the ANSO Scholarship for Young Talents) was launched in 20…",
-   "seen": "2026-11-24"
-  },
-  {
-   "title": "Robertson Foundation Global Governance Leadership Lab 2027 (Fully-funded)",
-   "link": "https://opportunitydesk.org/2026/11/24/robertson-foundation-global-governance-leadership-lab-2027/",
-   "date": "2026-11-24",
-   "source": "Opportunity Desk",
-   "official": false,
-   "ids": [],
-   "summary": "Deadline: January 8, 2027 Applications are open for the Robertson Foundation Global Governance Leadership Lab 2027. The Lab is a fully funded, 16-week virtual leadership experience that brings togeth…",
-   "seen": "2026-11-24"
-  },
-  {
-   "title": "VBC Summer School 2027 in Austria (Fully Funded)",
-   "link": "https://opportunitiescorners.com/vbc-summer-school-2027-in-austria/",
-   "date": "2026-11-24",
-   "source": "Opportunities Corners",
-   "official": false,
-   "ids": [],
-   "summary": "One of Austria’s best summer schools for international students, the VBC Summer School 2027 is now accepting applications. VBC stands for the Vienna BioCenter and offers a nine-week summer research p…",
-   "seen": "2026-11-24"
-  },
-  {
-   "title": "REPLAY Scholarships 2027 (Erasmus Mundus) in Europe | Fully Funded",
-   "link": "https://www.scholarshipregion.com/replay-scholarship-erasmus-mundus/",
-   "date": "2026-11-24",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [
-    "erasmus"
-   ],
-   "summary": "The European Commission is pleased to welcome applications from all interested and qualified candidates for the 2027 Erasmus Mundus REPLAY Scholarships. The REPLAY Erasmus Mundus Scholarships will co…",
-   "seen": "2026-11-24"
-  },
-  {
-   "title": "Queen Mary University Scholarship in UK 2027 | Fully Funded",
-   "link": "https://www.scholarshipregion.com/queen-mary-university-scholarship/",
-   "date": "2026-11-24",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "The Queen Mary University Scholarship is an exceptional opportunity for academically gifted individuals to pursue cutting-edge research as graduate students in the United Kingdom (UK). The Queen Mary…",
-   "seen": "2026-11-24"
-  },
-  {
-   "title": "University of Science and Technology Beijing (USTB) Scholarship 2027 | Fully Funded",
-   "link": "https://www.scholarshipregion.com/university-of-science-and-technology-beijing-ustb-scholarship/",
-   "date": "2026-11-24",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [
-    "csc-china"
-   ],
-   "summary": "The University of Science and Technology Beijing (USTB) has announced the call for applications for the 2027 Chinese Government Scholarship. The University of Science and Technology Beijing (USTB) Sc…",
-   "seen": "2026-11-24"
-  },
-  {
-   "title": "Mastercard Innovation and Technology Scholarship 2027 (Online Graduate Certificate) | Fully Funded",
-   "link": "https://www.scholarshipregion.com/mastercard-innovation-and-technology-scholarship/",
-   "date": "2026-11-24",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "The Mastercard Innovation and Technology Scholarship is a fully funded opportunity for applicants to pursue Online master’s degrees at Arizona State University while living in Kigali, Rwanda. The ASU…",
-   "seen": "2026-11-24"
   }
  ]
 }
