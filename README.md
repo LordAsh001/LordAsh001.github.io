@@ -72,7 +72,7 @@ Leave a blank line between paragraphs.
 
 - **Code:** MIT License, see [`LICENSE`](LICENSE).
 - **Teaching content and compiled data of the free tools:** CC BY 4.0, see [`LICENSE-CONTENT.md`](LICENSE-CONTENT.md).
-- **Not covered:** LARA, the Nigeria Market Atlas, third-party data and images, personal material and other people's submissions.
+- **Not covered:** third-party data and images, personal material and other people's submissions.
 
 To adapt a tool, download this repository (green **Code** button → **Download ZIP**), then serve the
 folder from its root, for example `python3 -m http.server 8000`, and open `http://localhost:8000/[tool path]`.

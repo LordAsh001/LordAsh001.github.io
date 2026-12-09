@@ -17,6 +17,7 @@ https://creativecommons.org/licenses/by/4.0/
 This covers the lesson text, guides, explanations, questions, diagrams, default values
 and compiled data of:
 
+- LARA · Legal Access to Research for Africa (`/lara/`)
 - Techno-Economic Studio (`/tea-studio/`)
 - EIA Studio (`/eia-studio/`)
 - Symbiosis Workbench (`/symbiosis/`)
@@ -26,6 +27,7 @@ and compiled data of:
 - 1stPaper (`/1stpaper/`)
 - Nigeria Forest Reserves Atlas (`/forest-atlas/`)
 - Nigeria Water Resources Atlas (`/water-atlas/`)
+- Nigeria Market Atlas (`/market-atlas/`)
 - Nigeria Energy Atlas (`/energy-atlas/`)
 - Nigeria Health Atlas (`/health-atlas/`)
 - Nigeria Peoples & Cultures Atlas (`/peoples-atlas/`)
@@ -47,8 +49,6 @@ source folders, is at https://shagbaor.com/reuse.html
 
 ## 3. Not covered by these licences
 
-- **LARA** (`/lara/`) and the **Nigeria Market Atlas** (`/market-atlas/`): independent projects.
-  All rights reserved.
 - **Third-party material**, which keeps its own licence: map data (© OpenStreetMap contributors, ODbL),
   Wikidata (CC0), Wikipedia text (CC BY-SA 4.0), satellite imagery and data from the providers named
   in each tool, and photos from Wikimedia Commons (licence shown with each photo).
