@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="license" href="https://creativecommons.org/licenses/by/4.0/">
 <meta name="description" content="Interactive map of Nigerian produce markets, market days, prices, storage and weighbridges, with a multi-stop road trip planner, fuel price tracker and an export cost calculator.">
 <link rel="canonical" href="https://shagbaor.com/market-atlas/">
 <meta property="og:title" content="Nigeria Market Atlas">
@@ -44,6 +45,9 @@ body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:1
 button,input,select,textarea{font:inherit;color:inherit}
 :focus-visible{outline:2px solid var(--indigo);outline-offset:2px}
 .app{display:grid;grid-template-rows:auto auto 1fr;height:100%}
+.ma-foot{font-size:12px;color:var(--muted);padding:12px 20px 16px;border-top:1px solid var(--line);background:var(--bg)}
+.ma-foot p{margin:4px 0}.ma-foot a{color:inherit}
+.ma-foot .lg-foot{display:block;margin:4px 0;font-size:12px}
 header.top{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:10px 16px;background:var(--panel);border-bottom:1px solid var(--line)}
 .brand{display:flex;flex-direction:column;min-width:0}
 .brand h1{font-family:var(--f-display);font-size:19px;font-weight:700;margin:0;letter-spacing:-.01em}
@@ -258,6 +262,11 @@ td:first-child{font-family:var(--f-body)}
     </div>
   </div>
 </div>
+<footer class="ma-foot">
+  <p class="lg-foot lg-lic">Open educational resource: content and data <a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, code <a href="https://github.com/LordAsh001/LordAsh001.github.io/blob/main/LICENSE">MIT</a>. <a href="/reuse.html">Reuse or adapt this tool</a>.</p>
+  <p>Cite this atlas: Amool, S. H. (2026). <i>Nigeria Market Atlas: An interactive map of Nigerian produce markets, market days, prices, storage and logistics</i> [Software and dataset]. Zenodo. <a href="https://doi.org/10.5281/zenodo.23294215">https://doi.org/10.5281/zenodo.23294215</a></p>
+  <p>© 2026 Shagbaor Hycent Amool · Prices are indicative and dated to their source; third-party price data keep their own terms.</p>
+</footer>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
 <script>
