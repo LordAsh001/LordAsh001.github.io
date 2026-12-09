@@ -614,17 +614,17 @@
           "extra_label": "Open the tool"
         },
         {
-          "text": "doi:10.5281/zenodo.24047973",
+          "text": "doi:10.5281/zenodo.24151005",
           "link_label": "View on Zenodo",
           "hidden": false,
           "category": "Software",
           "label": "Software · Zenodo · 2026",
           "title": "Nigeria Health Atlas",
-          "url": "https://doi.org/10.5281/zenodo.24047973",
+          "url": "https://doi.org/10.5281/zenodo.24151005",
           "authors": "**Amool, S. H.**",
           "plain": "A map of all 70,235 health facilities in Nigeria showing how far people live from a hospital. It uses this to work out where ambulance stations should go so that most Nigerians can be reached quickly.",
           "takeaway": "",
-          "cite": "Amool, S. H. (2026). Nigeria Health Atlas [Software]. Zenodo. https://doi.org/10.5281/zenodo.24047973",
+          "cite": "Amool, S. H. (2026). Nigeria Health Atlas: An interactive map and open dataset of Nigeria's health facilities, access to referral hospitals and ambulance-station planning (Version 1.1) [Software and dataset]. Zenodo. https://doi.org/10.5281/zenodo.24151005",
           "extra_url": "/health-atlas/",
           "extra_label": "Open the tool"
         },
@@ -686,6 +686,21 @@
           "takeaway": "",
           "cite": "Amool, S. H. (2026). Nigeria History Atlas [Software]. Zenodo. https://doi.org/10.5281/zenodo.24096899",
           "extra_url": "/history-atlas/",
+          "extra_label": "Open the tool"
+        },
+        {
+          "text": "doi:10.5281/zenodo.24993121",
+          "link_label": "View on Zenodo",
+          "hidden": false,
+          "category": "Software",
+          "label": "Software · Zenodo · 2026",
+          "title": "Nigeria Diaspora Atlas",
+          "url": "https://doi.org/10.5281/zenodo.24993121",
+          "authors": "**Amool, S. H.**",
+          "plain": "A map of where people born in Nigeria live today, country by country, using each host country's newest official figures or the UN estimate. It also lists Nigeria's embassies and consulates, shows students abroad and money sent home, and explains common consular tasks.",
+          "takeaway": "",
+          "cite": "Amool, S. H. (2026). Nigeria Diaspora Atlas: An interactive map and open dataset of Nigerians abroad, Nigeria's missions and consular help (Version 1.0) [Software and dataset]. Zenodo. https://doi.org/10.5281/zenodo.24993121",
+          "extra_url": "/diaspora-atlas/",
           "extra_label": "Open the tool"
         },
         {
@@ -867,7 +882,7 @@
             }
           ],
           "classroom": "open a lesson by asking students to find where their discipline fits.",
-          "doi": ""
+          "doi": "10.5281/zenodo.22957644"
         },
         {
           "name": "Laureate Lab",
@@ -1284,7 +1299,7 @@
             }
           ],
           "classroom": "give each group a host country, compare its Nigerian population, students and remittances, and explain what draws Nigerians there and what support they can find.",
-          "doi": ""
+          "doi": "10.5281/zenodo.24993121"
         },
         {
           "name": "Nigeria History Atlas",
