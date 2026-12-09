@@ -1088,7 +1088,7 @@ window.initSim=function(){
         (i.text?'<div class="md">'+md(i.text)+'</div>':'')+
         (arr(i.numbers).length?'<div class="nums">'+arr(i.numbers).map(function(n){return '<div><b>'+esc(n.value)+'</b><span>'+esc(n.label)+'</span></div>';}).join('')+'</div>':'')+
         (i.classroom?'<p class="class-use"><b>In class:</b> '+inline(i.classroom)+'</p>':'')+
-        (!/^\/(lara|market-atlas)\//.test(i.url||'')?'<p class="res-doi">Open licence: <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener" title="Free to reuse and adapt with credit">CC BY 4.0</a> · <a href="/reuse.html">Reuse or adapt</a></p>':'')+
+        (i.url?'<p class="res-doi">Open licence: <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener" title="Free to reuse and adapt with credit">CC BY 4.0</a> · <a href="/reuse.html">Reuse or adapt</a></p>':'')+
         (i.doi?'<p class="res-doi">Cite with DOI <a href="https://doi.org/'+esc(i.doi)+'" target="_blank" rel="noopener" title="Archived on Zenodo; this DOI always points to the latest version">'+esc(i.doi)+'</a></p>':'')+
         '<div class="res-foot">'+sdgs(i.sdgs)+(u?'<a class="open-link" '+u+'>'+esc(i.link_label||'Open tool')+' <span aria-hidden="true">→</span></a>':'')+'</div>'+
       '</article>';
