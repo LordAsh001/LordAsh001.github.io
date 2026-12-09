@@ -6,7 +6,7 @@
    each Wikimedia photo are fetched from Wikimedia Commons and shown under the photo.
 3. Open licence: on the open tools, a machine-readable licence link in the page head, a
    licence line in the footer and a "Reuse this tool" entry in the tools menu.
-   Content and data CC BY 4.0, code MIT; see /reuse.html. LARA and the Market Atlas are excluded.
+   Content and data CC BY 4.0, code MIT; see /reuse.html.
 
 To change a tool's wording, edit NOTES below. */
 (function () {
@@ -102,7 +102,7 @@ function scanPhotos(root) { (root.querySelectorAll ? root : document).querySelec
 
 /* ---------- open licence (see /reuse.html and /LICENSE-CONTENT.md) ---------- */
 var CCBY = "https://creativecommons.org/licenses/by/4.0/";
-var OPEN = /\/(tea-studio|eia-studio|symbiosis|laureate|forest-atlas|water-atlas|energy-atlas|health-atlas|peoples-atlas|waste-atlas|literature-landscape|diaspora-atlas|history-atlas|1stpaper)\/|\/(sustainatable|citadel)\.html/;
+var OPEN = /\/(lara|market-atlas|tea-studio|eia-studio|symbiosis|laureate|forest-atlas|water-atlas|energy-atlas|health-atlas|peoples-atlas|waste-atlas|literature-landscape|diaspora-atlas|history-atlas|1stpaper)\/|\/(sustainatable|citadel)\.html/;
 var isOpen = OPEN.test(path);
 function mountLicence() {
   if (!isOpen) return;
