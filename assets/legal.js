@@ -38,6 +38,7 @@ var css = ".lg-bar{position:fixed;left:50%;bottom:12px;transform:translateX(-50%
   "background:#1d2524;color:#eef3f1;border-radius:12px;padding:12px 14px;box-shadow:0 12px 32px rgba(0,0,0,.28);font:13.5px/1.45 system-ui,-apple-system,'Segoe UI',sans-serif}" +
   ".lg-bar p{margin:0;flex:1;color:inherit}.lg-bar a{color:#9fe3c9}" +
   ".lg-bar button{flex:none;font:600 13px/1 system-ui,sans-serif;background:#9fe3c9;color:#10201b;border:0;border-radius:8px;padding:9px 14px;cursor:pointer}" +
+  ".lg-licfoot{display:block;clear:both;padding:14px 16px 18px;font:12.5px/1.45 system-ui,-apple-system,'Segoe UI',sans-serif;opacity:.85}.lg-licfoot .lg-foot{margin:0}" +
   ".lg-foot{display:block;width:100%;margin:8px 0 0;font-size:12.5px;line-height:1.45}.lg-foot a{color:inherit}" +
   ".lg-credit{margin:6px 0 0;font-size:12px;line-height:1.4;opacity:.8}.lg-credit a{color:inherit}";
 
@@ -113,6 +114,11 @@ function mountLicence() {
   var f = document.querySelector("footer");
   if (f && !f.querySelector(".lg-lic")) {
     var fp = document.createElement("span"); fp.className = "lg-foot lg-lic"; fp.setAttribute("dir", "ltr"); fp.innerHTML = text; f.appendChild(fp);
+  } else if (!f && !document.querySelector(".lg-licfoot")) {
+    /* tools without a footer (most map atlases): add a small licence footer at the end of the page */
+    var lf = document.createElement("footer"); lf.className = "lg-licfoot"; lf.setAttribute("dir", "ltr");
+    lf.innerHTML = '<span class="lg-foot lg-lic">' + text + (note ? ' <a href="' + TERMS + '">Terms and disclaimers</a>.' : '') + "</span>";
+    document.body.appendChild(lf);
   }
   /* the tools menu exists on every tool, including the map tools that have no footer */
   var tries = 0;
