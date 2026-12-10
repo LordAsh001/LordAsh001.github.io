@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "sources": [
   {
    "source": "Opportunities for Africans",
@@ -9,7 +9,7 @@
   {
    "source": "Opportunity Desk",
    "ok": true,
-   "items": 3
+   "items": 6
   },
   {
    "source": "Opportunities Corners",
@@ -19,17 +19,17 @@
   {
    "source": "Scholarship Region",
    "ok": true,
-   "items": 8
+   "items": 9
   },
   {
    "source": "Opportunities for Youth",
-   "ok": false,
-   "error": "HTTP Error 403: Forbidden"
+   "ok": true,
+   "items": 6
   },
   {
    "source": "Commonwealth Scholarship Commission",
    "ok": true,
-   "items": 4
+   "items": 5
   },
   {
    "source": "Erasmus Mundus catalogue (EACEA)",
@@ -56,6 +56,218 @@
   }
  ],
  "items": [
+  {
+   "title": "Celebrating the impact of Commonwealth Alumni in Nigeria",
+   "link": "https://cscuk.fcdo.gov.uk/celebrating-the-impact-of-commonwealth-alumni-in-nigeria/",
+   "date": "2026-12-10",
+   "source": "Commonwealth Scholarship Commission",
+   "official": true,
+   "ids": [],
+   "summary": "UK alumni in Nigeria came together at the British High Commissioner’s Residence in Abuja on 03 December to renew professional ties and celebrate the contributions of UK scholarship and fellowship alu…",
+   "seen": "2026-12-10"
+  },
+  {
+   "title": "European Master's in Sexology",
+   "link": "https://www.emsex.eu/",
+   "date": "2026-12-10",
+   "source": "Erasmus Mundus catalogue (EACEA)",
+   "official": true,
+   "ids": [],
+   "summary": "EMSEX - Project overview https://erasmus-plus.ec.europa.eu/projects/search/details/101325621",
+   "seen": "2026-12-10"
+  },
+  {
+   "title": "10 Scholarship Opportunities Currently Open – December 10, 2026",
+   "link": "https://opportunitydesk.org/2026/12/10/10-scholarship-opportunities-currently-open-december-10-2026/",
+   "date": "2026-12-10",
+   "source": "Opportunity Desk",
+   "official": false,
+   "ids": [],
+   "summary": "1. University of Nottingham Developing Solutions Masters Scholarship 2027-2028The University of Nottingham Developing Solutions Masters Scholarship supports international students from Africa, India …",
+   "seen": "2026-12-10"
+  },
+  {
+   "title": "CJF Indigenous Health Journalism Fellowship 2027 ($100,000 stipend)",
+   "link": "https://opportunitydesk.org/2026/12/10/cjf-indigenous-health-journalism-fellowship-2027/",
+   "date": "2026-12-10",
+   "source": "Opportunity Desk",
+   "official": false,
+   "ids": [],
+   "summary": "Deadline: January 22, 2027 Applications are open for the CJF Indigenous Health Journalism Fellowship 2027. The CJF Indigenous Health Journalism Fellowship, in partnership with CMA, is aimed at foster…",
+   "seen": "2026-12-10"
+  },
+  {
+   "title": "CJF Black Journalism Fellowships 2027 (up to $35,000)",
+   "link": "https://opportunitydesk.org/2026/12/10/cjf-black-journalism-fellowships-2027/",
+   "date": "2026-12-10",
+   "source": "Opportunity Desk",
+   "official": false,
+   "ids": [],
+   "summary": "Deadline: January 22, 2027 Applications are invited for the Canadian Journalism Foundation (CJF) Black Journalism Fellowships 2027. The fellowships aim to amplify Black voices, improve coverage of Bl…",
+   "seen": "2026-12-10"
+  },
+  {
+   "title": "Allbritton Journalism Institute (AJI) Fellowship 2027-2029 (up to $60,000)",
+   "link": "https://opportunitydesk.org/2026/12/10/aji-fellowship-2027-2029/",
+   "date": "2026-12-10",
+   "source": "Opportunity Desk",
+   "official": false,
+   "ids": [],
+   "summary": "Deadline: January 31, 2027 Applications are open for the Allbritton Journalism Institute (AJI) Fellowship 2027-2029. Every September, AJI welcomes a cohort of early-career reporters to D.C. for a two…",
+   "seen": "2026-12-10"
+  },
+  {
+   "title": "Data & Society New Futures Fellowship 2027 ($10,000 stipend)",
+   "link": "https://opportunitydesk.org/2026/12/10/data-society-new-futures-fellowship-2027/",
+   "date": "2026-12-10",
+   "source": "Opportunity Desk",
+   "official": false,
+   "ids": [],
+   "summary": "Deadline: January 15, 2027 Applications are open for the Data & Society New Futures Fellowship 2027. Data & Society is seeking up to six (6) part-time Fellows who will advance bold policy ideas throu…",
+   "seen": "2026-12-10"
+  },
+  {
+   "title": "American Innovation Project (AIP) Policy Innovation Fellowship 2027-2028 (Funded)",
+   "link": "https://opportunitydesk.org/2026/12/10/aip-policy-innovation-fellowship-2027-2028/",
+   "date": "2026-12-10",
+   "source": "Opportunity Desk",
+   "official": false,
+   "ids": [],
+   "summary": "Deadline: January 8, 2027 Applications are open for the American Innovation Project (AIP) Policy Innovation Fellowship 2027-2028. The fellowship equips tomorrow’s Hill staff with hands-on education a…",
+   "seen": "2026-12-10"
+  },
+  {
+   "title": "Nexus Youth Exchange 2027 in Italy | Fully Funded",
+   "link": "https://opportunitiescorners.com/nexus-youth-exchange-2027/",
+   "date": "2026-12-10",
+   "source": "Opportunities Corners",
+   "official": false,
+   "ids": [],
+   "summary": "Applications are open for the Nexus Youth Exchange 2027 (NYE 2027), an international youth exchange and leadership program taking place in Milan, Italy, from 10 to 13 December 2027. Organized by the …",
+   "seen": "2026-12-10"
+  },
+  {
+   "title": "Youth Empowerment Fellowship Türkiye 2027 (Fully Funded)",
+   "link": "https://opportunitiescorners.com/yef-turkiye-2027/",
+   "date": "2026-12-10",
+   "source": "Opportunities Corners",
+   "official": false,
+   "ids": [],
+   "summary": "Applications are now open for the Youth Empowerment Fellowship Türkiye 2027, an international youth gathering hosted by Global Youth Network (GYN) and UNU Global Health. The four-day fellowship will …",
+   "seen": "2026-12-10"
+  },
+  {
+   "title": "University College Dublin Empower Scholarships in Ireland 2027 | Step-by-Step Process",
+   "link": "https://www.scholarshipregion.com/ucd-empower-phd-scholarships/",
+   "date": "2026-12-10",
+   "source": "Scholarship Region",
+   "official": false,
+   "ids": [],
+   "summary": "Applications are open for the University College Dublin Empower Scholarships 2027 (UCD Empower PhD Scholarships), a four-year funded PhD award at University College Dublin (UCD), Ireland’s largest un…",
+   "seen": "2026-12-10"
+  },
+  {
+   "title": "2027 Hainan University Chinese Government Scholarships | Fully Funded",
+   "link": "https://www.scholarshipregion.com/hainan-university-chinese-government-scholarship/",
+   "date": "2026-12-10",
+   "source": "Scholarship Region",
+   "official": false,
+   "ids": [
+    "csc-china"
+   ],
+   "summary": "Hainan University in China welcomes outstanding students and scholars from all over the world to apply for the China Link program to carry out research exchanges. The Hainan University Chinese Govern…",
+   "seen": "2026-12-10"
+  },
+  {
+   "title": "MRS Oil Nigeria Scholarship For Undergraduates 2026 | Fully Funded",
+   "link": "https://www.scholarshipregion.com/mrs-oil-nigeria-scholarship/",
+   "date": "2026-12-10",
+   "source": "Scholarship Region",
+   "official": false,
+   "ids": [],
+   "summary": "MRS Oil Nigeria Scholarship seeks to assist its employees and shareholders in achieving the highest levels of educational excellence for their children by granting them full scholarships. The scholar…",
+   "seen": "2026-12-10"
+  },
+  {
+   "title": "MBZUAI Masters and PhD Scholarships in UAE 2027 | Fully Funded",
+   "link": "https://www.scholarshipregion.com/mbzuai-masters-and-phd-scholarship/",
+   "date": "2026-12-10",
+   "source": "Scholarship Region",
+   "official": false,
+   "ids": [],
+   "summary": "The Department of Biology and Life Sciences offers fully funded Master’s and PhD opportunities to international and domestic students for an opportunity to study in the USA. The fully funded MBZUAI S…",
+   "seen": "2026-12-10"
+  },
+  {
+   "title": "University of Oxford Ertegun Graduate Scholarship in UK 2027 | Fully Funded",
+   "link": "https://www.scholarshipregion.com/university-of-oxford-ertegun-graduate-scholarship/",
+   "date": "2026-12-10",
+   "source": "Scholarship Region",
+   "official": false,
+   "ids": [],
+   "summary": "The University of Oxford is welcoming applications for the Ertegun Graduate Scholarship for a fully funded postgraduate opportunity in the Humanities. The Oxford Ertegun Graduate Scholarship covers t…",
+   "seen": "2026-12-10"
+  },
+  {
+   "title": "FCDO Senior Research Fellowships 2027: Two Opportunities for Associate Professors in Hybrid Threats and Technology Geopolitics",
+   "link": "https://opportunitiesforyouth.org/2026/12/10/fcdo-senior-research-fellowships-2027-two-opportunities-for-associate-professors-in-hybrid-threats-and-technology-geopolitics/",
+   "date": "2026-12-10",
+   "source": "Opportunities for Youth",
+   "official": false,
+   "ids": [],
+   "summary": "Introduction Are you an experienced academic researcher working in international security, geopolitical affairs, emerging technologies, or global threats? The Foreign, Commonwealth & Development Offi…",
+   "seen": "2026-12-10"
+  },
+  {
+   "title": "ITF 2027 Young Researcher Award: Win €5,000 for Outstanding Transport Research and Attend the International Transport Forum Summit in Germany",
+   "link": "https://opportunitiesforyouth.org/2026/12/10/itf-2027-young-researcher-award-win-e5000-for-outstanding-transport-research-and-attend-the-international-transport-forum-summit-in-germany/",
+   "date": "2026-12-10",
+   "source": "Opportunities for Youth",
+   "official": false,
+   "ids": [],
+   "summary": "Are you a young researcher passionate about transport policy, sustainable mobility, transport governance, and building resilient transport systems? The International Transport Forum (ITF) is inviting…",
+   "seen": "2026-12-10"
+  },
+  {
+   "title": "ViiV Healthcare Positive Action Fund 2027: Momentum Paediatrics Grants of Up to £300,000 for Community-Based HIV Programmes in Africa",
+   "link": "https://opportunitiesforyouth.org/2026/12/10/viiv-healthcare-positive-action-fund-2027-momentum-paediatrics-grants-of-up-to-300000-for-community-based-hiv-programmes-in-africa/",
+   "date": "2026-12-10",
+   "source": "Opportunities for Youth",
+   "official": false,
+   "ids": [],
+   "summary": "The ViiV Healthcare Positive Action Fund 2027 Momentum Paediatrics Call for Proposals is inviting eligible non-governmental and community-based organisations to apply for funding to scale up proven c…",
+   "seen": "2026-12-10"
+  },
+  {
+   "title": "NSF AccelPhD Funding Opportunity 2027: Up to $6 Million in Grants to Transform STEM Education Through Accelerated Bachelor’s-to-PhD Programmes",
+   "link": "https://opportunitiesforyouth.org/2026/12/10/nsf-accelphd-funding-opportunity-2027-up-to-6-million-in-grants-to-transform-stem-education-through-accelerated-bachelors-to-phd-programmes/",
+   "date": "2026-12-10",
+   "source": "Opportunities for Youth",
+   "official": false,
+   "ids": [],
+   "summary": "The United States National Science Foundation (NSF) has announced a new funding opportunity under its Accelerated Bachelor’s to PhD (AccelPhD) programme, designed to transform how students are prepar…",
+   "seen": "2026-12-10"
+  },
+  {
+   "title": "Amahoro Climate Fellowship 2026: 12-Month Fellowship Supporting Climate Innovators in Displacement-Affected Communities Across Africa",
+   "link": "https://opportunitiesforyouth.org/2026/12/10/amahoro-climate-fellowship-2026-12-month-fellowship-supporting-climate-innovators-in-displacement-affected-communities-across-africa/",
+   "date": "2026-12-10",
+   "source": "Opportunities for Youth",
+   "official": false,
+   "ids": [],
+   "summary": "The Amahoro Climate Fellowship 2026 is a specialised initiative launched by Amahoro Coalition to support innovators developing climate solutions in displacement-affected and host communities across A…",
+   "seen": "2026-12-10"
+  },
+  {
+   "title": "Congressional AI Fellowship 2027: Apply for the Free Two-Day IAPS Congressional AI Policy Fellowship in Washington, D.C.",
+   "link": "https://opportunitiesforyouth.org/2026/12/10/congressional-ai-fellowship-2027-apply-for-the-free-two-day-iaps-congressional-ai-policy-fellowship-in-washington-d-c/",
+   "date": "2026-12-10",
+   "source": "Opportunities for Youth",
+   "official": false,
+   "ids": [],
+   "summary": "The Congressional AI Fellowship 2027 is an opportunity for United States House and Senate staff to explore the rapidly evolving field of artificial intelligence, understand emerging AI policy challen…",
+   "seen": "2026-12-10"
+  },
   {
    "title": "Joseph P. Kennedy, Jr. Foundation Public Policy Fellowship 2027",
    "link": "https://opportunitydesk.org/2026/12/09/joseph-p-kennedy-jr-foundation-public-policy-fellowship-2027/",
@@ -1478,226 +1690,6 @@
     "erasmus"
    ],
    "summary": "EMMNano - Project overview https://erasmus-plus.ec.europa.eu/projects/search/details/619804-EPP-1-…",
-   "seen": "2026-11-27"
-  },
-  {
-   "title": "The Queen Elizabeth Commonwealth Scholarships (QECS) 2027/2028 for Master’s degree study in a low or middle-income Commonwealth country. (Fully Funded)",
-   "link": "https://www.opportunitiesforafricans.com/the-queen-elizabeth-commonwealth-scholarships-qecs-2027-2028/",
-   "date": "2026-11-27",
-   "source": "Opportunities for Africans",
-   "official": false,
-   "ids": [
-    "csc-masters"
-   ],
-   "summary": "Application Deadline: 13 January 2027, 15:00 UTC Applications are now open for the 2027/2028 Queen Elizabeth Commonwealth Scholarships. The Queen Elizabeth Commonwealth Scholarships (QECS) offer a un…",
-   "seen": "2026-11-27"
-  },
-  {
-   "title": "Scholarships Funding Postgraduate Studies Within Africa (2027)",
-   "link": "https://www.scholarshipregion.com/scholarships-funding-postgraduate-studies-within-africa/",
-   "date": "2026-11-27",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "Africa has one of the world’s youngest populations, with more than 400 million people aged between 15 and 35. However, access to higher education remains a significant challenge across the continent.…",
-   "seen": "2026-11-27"
-  },
-  {
-   "title": "ANSO Scholarship in China 2027 | Fully Funded",
-   "link": "https://www.scholarshipregion.com/anso-scholarship-in-china/",
-   "date": "2026-11-27",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "The ANSO Scholarship Program offers full Master’s and PhD scholarships for international students to study at the University of Science and Technology of China (USTC), the University of Chinese Acade…",
-   "seen": "2026-11-27"
-  },
-  {
-   "title": "2027 VU Amsterdam Scholarships in the Netherlands for International Students | How To Apply",
-   "link": "https://www.scholarshipregion.com/vu-amsterdam-scholarship-fellowship/",
-   "date": "2026-11-27",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "Vrije Universititeit (VU) Amsterdam is offering scholarship and fellowship opportunities for international students to study in the Netherlands. The VU Amsterdam Scholarships offers a full tuition fe…",
-   "seen": "2026-11-27"
-  },
-  {
-   "title": "INTERACT Africa Scholarship Program 2027 | Fully Funded",
-   "link": "https://www.scholarshipregion.com/interact-africa-scholarship/",
-   "date": "2026-11-27",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "The European and African Unions are sponsoring interested students for the fully funded INTERACT Africa Scholarship. The INTERACT Africa Scholarship is a fully funded study opportunity that covers th…",
-   "seen": "2026-11-27"
-  },
-  {
-   "title": "The International Capital Market Association (ICMA) Scholarship Programme 2027 for young professionals.",
-   "link": "https://www.opportunitiesforafricans.com/the-international-capital-market-association-icma-scholarship-programme-2027/",
-   "date": "2026-11-27",
-   "source": "Opportunities for Africans",
-   "official": false,
-   "ids": [],
-   "summary": "Application Deadline: January 15, 2027 Applications are now open for the 2027 International Capital Market Association (ICMA) Scholarship Programme. The International Capital Market Association (ICMA…",
-   "seen": "2026-11-28"
-  },
-  {
-   "title": "Queen Elizabeth Commonwealth Scholarships 2027 (Fully-funded)",
-   "link": "https://opportunitydesk.org/2026/11/27/queen-elizabeth-commonwealth-scholarships-2027/",
-   "date": "2026-11-27",
-   "source": "Opportunity Desk",
-   "official": false,
-   "ids": [
-    "csc-masters"
-   ],
-   "summary": "Deadline: January 13, 2027 Applications are open for the Queen Elizabeth Commonwealth Scholarships 2027. The Queen Elizabeth Commonwealth Scholarships (QECS) offer a unique opportunity to study a two…",
-   "seen": "2026-11-28"
-  },
-  {
-   "title": "Queen Elizabeth Commonwealth Scholarship 2027 (QECS) | Fully Funded",
-   "link": "https://www.scholarshipregion.com/queen-elizabeth-commonwealth-scholarship/",
-   "date": "2026-11-27",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [
-    "csc-masters"
-   ],
-   "summary": "The Queen Elizabeth Commonwealth Scholarships (QECS) offer a unique opportunity to study a two-year Master’s degree in a low or middle income Commonwealth country. The Queen Elizabeth Scholarship is …",
-   "seen": "2026-11-28"
-  },
-  {
-   "title": "2027 Ghent University Doctoral Scholarships in Belgium | Fully Funded",
-   "link": "https://www.scholarshipregion.com/ghent-university-doctoral-scholarship/",
-   "date": "2026-11-27",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "Applications for the 2027 Ghent University Doctoral Scholarship have now commenced for international candidates. The Ghent University Scholarship offers full funding coverage of €11,720 for doctoral …",
-   "seen": "2026-11-28"
-  },
-  {
-   "title": "Eastern Partnership Civil Society Fellowship Programme 2027",
-   "link": "https://opportunitiesforyouth.org/2026/11/27/eastern-partnership-civil-society-fellowship-programme-2027/",
-   "date": "2026-11-27",
-   "source": "Opportunities for Youth",
-   "official": false,
-   "ids": [],
-   "summary": "The Eastern Partnership Civil Society Facility has officially launched applications for the highly anticipated 2027 Civil Society Fellowship Programme, providing civic activists and change-makers fro…",
-   "seen": "2026-11-28"
-  },
-  {
-   "title": "Sara Davies Young Entrepreneurs Academy 2027: Win a £1,000 Business Development Bursary, Expert Coaching and Six Months of Mentoring in the UK",
-   "link": "https://opportunitiesforyouth.org/2026/11/27/sara-davies-young-entrepreneurs-academy-2027-win-a-1000-business-development-bursary-expert-coaching-and-six-months-of-mentoring-in-the-uk/",
-   "date": "2026-11-27",
-   "source": "Opportunities for Youth",
-   "official": false,
-   "ids": [],
-   "summary": "Are you a young entrepreneur in the United Kingdom with a creative business idea or an existing product-based venture that you want to turn into a successful brand? The Young Entrepreneurs Academy, l…",
-   "seen": "2026-11-28"
-  },
-  {
-   "title": "Queen Elizabeth Commonwealth Scholarships 2027 – Fully Funded Master’s Scholarships in 8 Commonwealth Countries | Apply Now",
-   "link": "https://opportunitiesforyouth.org/2026/11/27/queen-elizabeth-commonwealth-scholarships-2027-fully-funded-masters-scholarships-in-8-commonwealth-countries-apply-now/",
-   "date": "2026-11-27",
-   "source": "Opportunities for Youth",
-   "official": false,
-   "ids": [
-    "csc-masters"
-   ],
-   "summary": "The Queen Elizabeth Commonwealth Scholarships (QECS) 2027 offer an outstanding opportunity for international students to pursue a fully funded two-year master’s degree at selected universities in low…",
-   "seen": "2026-11-28"
-  },
-  {
-   "title": "Beyond Maseru: Commonwealth Alumni bring scholarship support to Qacha’s Nek, Lesotho",
-   "link": "https://cscuk.fcdo.gov.uk/beyond-maseru-commonwealth-alumni-bring-scholarship-support-to-qachas-nek-lesotho/",
-   "date": "2026-11-26",
-   "source": "Commonwealth Scholarship Commission",
-   "official": true,
-   "ids": [],
-   "summary": "On 14 November, the Lesotho Commonwealth Alumni Association (LCAA) delivered their first scholarship information session outside of the country’s capital. Held in Qacha’s Nek, the session brought tog…",
-   "seen": "2026-11-26"
-  },
-  {
-   "title": "Friends of Pakistan Fellowship 2027 (Funded)",
-   "link": "https://opportunitydesk.org/2026/11/26/friends-of-pakistan-fellowship-2027/",
-   "date": "2026-11-26",
-   "source": "Opportunity Desk",
-   "official": false,
-   "ids": [],
-   "summary": "Deadline: December 11, 2026 Applications are open for the Friends of Pakistan Fellowship 2027. Pakistan has extraordinary leaders working on big social problems. Scale is the next frontier. Each year…",
-   "seen": "2026-11-26"
-  },
-  {
-   "title": "2027 Dalhousie University Entrance Scholarship in Canada For Undergraduates | How To Apply",
-   "link": "https://www.scholarshipregion.com/dalhousie-university-entrance-scholarship/",
-   "date": "2026-11-26",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "Dalhousie University Entrance Scholarship is a Women in Technology Scholarship that not only offers financial support but also provides a platform to support the next generation of female tech leader…",
-   "seen": "2026-11-26"
-  },
-  {
-   "title": "2027 University of Glasgow African Excellence Scholarship Award | Step-by-Step Process",
-   "link": "https://www.scholarshipregion.com/university-of-glasgow-african-excellence-scholarship/",
-   "date": "2026-11-26",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "The University of Glasgow African Excellence Scholarship aims to support high-achieving students from across Africa in their journey to become Future World Changers. The University of Glasgow African…",
-   "seen": "2026-11-26"
-  },
-  {
-   "title": "University of Manchester Humanities Scholarship in UK 2027 | Fully Funded",
-   "link": "https://www.scholarshipregion.com/university-of-manchester-humanities-scholarship/",
-   "date": "2026-11-26",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "The University of Manchester in the UK is offering full scholarships to international students to pursue Master’s and PhD studies in a (1+3 or 1+4 study mode). The fully funded University of Manchest…",
-   "seen": "2026-11-26"
-  },
-  {
-   "title": "2027 Special Scholarship Program at Kochi University of Technology Japan | Fully Funded",
-   "link": "https://www.scholarshipregion.com/special-scholarship-program/",
-   "date": "2026-11-26",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "The Kochi University of Technology in Japan is inviting international students to apply for the 2027 Special Scholarship Program. The Special Scholarship Program offers a sum of ¥3,872,400 ($24,300) …",
-   "seen": "2026-11-26"
-  },
-  {
-   "title": "2027 USTC Scholarships (University of Science and Technology of China) | Fully Funded",
-   "link": "https://www.scholarshipregion.com/ustc-scholarship/",
-   "date": "2026-11-26",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "The University of Science and Technology of China- USTC Scholarships aims to better develop the university’s international education through full scholarships for undergraduate and postgraduate stude…",
-   "seen": "2026-11-26"
-  },
-  {
-   "title": "University of Hull Commonwealth Shared Scholarship in UK 2027 | Fully Funded",
-   "link": "https://www.scholarshipregion.com/hull-commonwealth-shared-scholarship/",
-   "date": "2026-11-26",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [
-    "csc-masters"
-   ],
-   "summary": "The University of Hull, in partnership with the Commonwealth Scholarship Commission (CSC) has announced applications for th 2027 Commonwealth Shared Scholarship Scheme. The University of Hull Commonw…",
-   "seen": "2026-11-26"
-  },
-  {
-   "title": "KPMG Nigeria University Scholarship 2026 Program | How To Apply",
-   "link": "https://www.scholarshipregion.com/kpmg-nigeria-university-scholarship/",
-   "date": "2026-11-26",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "The KPMG Nigeria University Scholarship Program sponsors selected indigenous students through their tertiary education, in line with the firm’s commitment to improving communities by enabling access …",
    "seen": "2026-11-27"
   }
  ]
