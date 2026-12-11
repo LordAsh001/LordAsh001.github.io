@@ -1,7 +1,13 @@
 {
  "source": "Nigerian Electricity Regulatory Commission (nerc.gov.ng)",
- "checked": "2026-12-03T08:57:46+00:00",
+ "checked": "2026-12-11T00:00:44+00:00",
  "documents": [
+  {
+   "url": "https://nerc.gov.ng/wp-content/uploads/2026/12/Operational_Factsheet_Nov-2026-updated-scaled.png",
+   "title": "Operational Factsheet Nov 2026 updated scaled",
+   "category": "Operational performance factsheet",
+   "first_seen": "2026-12-11"
+  },
   {
    "url": "https://nerc.gov.ng/wp-content/uploads/2026/12/YEDC_HOLDCO_YSS_December_2026_132.pdf",
    "title": "YEDC HOLDCO YSS December 2026 132",
