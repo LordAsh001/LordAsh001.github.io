@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "sources": [
   {
    "source": "Opportunities for Africans",
    "ok": true,
-   "items": 9
+   "items": 10
   },
   {
    "source": "Opportunity Desk",
    "ok": true,
-   "items": 6
+   "items": 4
   },
   {
    "source": "Opportunities Corners",
    "ok": true,
-   "items": 5
+   "items": 6
   },
   {
    "source": "Scholarship Region",
-   "ok": true,
-   "items": 9
+   "ok": false,
+   "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>"
   },
   {
    "source": "Opportunities for Youth",
    "ok": true,
-   "items": 6
+   "items": 5
   },
   {
    "source": "Commonwealth Scholarship Commission",
@@ -56,6 +56,116 @@
   }
  ],
  "items": [
+  {
+   "title": "The Sasria Bursary Scheme 2027 for young South Africans (Fully Funded)",
+   "link": "https://www.opportunitiesforafricans.com/the-sasria-bursary-scheme-2027/",
+   "date": "2026-12-11",
+   "source": "Opportunities for Africans",
+   "official": false,
+   "ids": [],
+   "summary": "Application Deadline: 18 December 2026 at 23:59 Applications are now open for the 2027 Sasria Bursary Scheme. The bursary is aimed at young students who meet the programme’s academic, age… The post T…",
+   "seen": "2026-12-11"
+  },
+  {
+   "title": "International Transport Forum Young Researcher Award 2027 (EUR 5,000 prize)",
+   "link": "https://opportunitydesk.org/2026/12/11/international-transport-forum-young-researcher-award-2027/",
+   "date": "2026-12-11",
+   "source": "Opportunity Desk",
+   "official": false,
+   "ids": [],
+   "summary": "Deadline: March 1, 2027 Applications for the International Transport Forum Young Researcher Award 2027 are now open. The International Transport Forum’s Young Researcher Award aims to highlight the i…",
+   "seen": "2026-12-11"
+  },
+  {
+   "title": "Institute for International and Comparative Law in Africa (ICLA) Postdoctoral Research Fellowship 2027",
+   "link": "https://opportunitydesk.org/2026/12/11/icla-postdoctoral-research-fellowship-2027/",
+   "date": "2026-12-11",
+   "source": "Opportunity Desk",
+   "official": false,
+   "ids": [],
+   "summary": "Deadline: December 31, 2026 Applications are open for the Institute for International and Comparative Law in Africa (ICLA) Postdoctoral Research Fellowship 2027. The Institute for International and C…",
+   "seen": "2026-12-11"
+  },
+  {
+   "title": "TechLeaders: Critical Emerging Technologies Exchange 2027 (Fully-funded)",
+   "link": "https://opportunitydesk.org/2026/12/11/techleaders-critical-emerging-technologies-exchange-2027/",
+   "date": "2026-12-11",
+   "source": "Opportunity Desk",
+   "official": false,
+   "ids": [],
+   "summary": "Deadline: February 2, 2027 Applications are open for the TechLeaders: Critical Emerging Technologies Exchange 2027. The TechLeaders: Critical Emerging Technologies Exchange (TechLeaders) is a profess…",
+   "seen": "2026-12-11"
+  },
+  {
+   "title": "Young Economic Forum 2027 in Dubai (Fully Funded)",
+   "link": "https://opportunitiescorners.com/young-economic-forum-2027-in-dubai/",
+   "date": "2026-12-11",
+   "source": "Opportunities Corners",
+   "official": false,
+   "ids": [],
+   "summary": "Applications are now open for the Young Economic Forum Dubai 2027 (YEF Dubai 2027), an international gathering bringing together emerging leaders, university students, young professionals, and future…",
+   "seen": "2026-12-11"
+  },
+  {
+   "title": "Woods Hole Summer Student Fellowship 2027 USA (Fully Funded)",
+   "link": "https://opportunitiescorners.com/woods-hole-summer-student-fellowship-2027/",
+   "date": "2026-12-11",
+   "source": "Opportunities Corners",
+   "official": false,
+   "ids": [],
+   "summary": "Applications are now open for the Woods Hole Summer Student Fellowship 2027 in the USA. The Woods Hole Summer Internship is a fully funded 10-week internship for international students from all count…",
+   "seen": "2026-12-11"
+  },
+  {
+   "title": "Free WHO Academy Online Course on Primary Health Care 2029: Enrol in the Short Course and Earn a WHO Award of Completion",
+   "link": "https://opportunitiesforyouth.org/2026/12/11/free-who-academy-online-course-on-primary-health-care-2029-enrol-in-the-short-course-and-earn-a-who-award-of-completion/",
+   "date": "2026-12-11",
+   "source": "Opportunities for Youth",
+   "official": false,
+   "ids": [],
+   "summary": "The World Health Organization (WHO), through its WHO Academy, is offering an online learning opportunity titled The Primary Health Care Approach: A Short Course. This course is designed to equip heal…",
+   "seen": "2026-12-11"
+  },
+  {
+   "title": "Yale University Jobs and Research Fellowships 2027–2028: Postdoctoral, Pre-Doctoral and Communications Opportunities at the Economic Growth Center",
+   "link": "https://opportunitiesforyouth.org/2026/12/11/yale-university-jobs-and-research-fellowships-2027-2028-postdoctoral-pre-doctoral-and-communications-opportunities-at-the-economic-growth-center/",
+   "date": "2026-12-11",
+   "source": "Opportunities for Youth",
+   "official": false,
+   "ids": [],
+   "summary": "Yale University’s Economic Growth Center (EGC), together with Inclusion Economics at Yale University and other affiliated research initiatives, is inviting applications for several academic, research…",
+   "seen": "2026-12-11"
+  },
+  {
+   "title": "L’Oréal Paris Women for Worth Award 2027: Win an AU$32,000 Grant, 12-Month Mentorship and Global Recognition for Advancing Women’s Empowermen",
+   "link": "https://opportunitiesforyouth.org/2026/12/11/loreal-paris-women-for-worth-award-2027-win-an-au32000-grant-12-month-mentorship-and-global-recognition-for-advancing-womens-empowermen/",
+   "date": "2026-12-11",
+   "source": "Opportunities for Youth",
+   "official": false,
+   "ids": [],
+   "summary": "L’Oréal Paris has launched the Women for Worth Award 2027, an initiative designed to recognise and support individuals who are making meaningful contributions to women’s empowerment, gender equality …",
+   "seen": "2026-12-11"
+  },
+  {
+   "title": "UNAOC Generation Dialogue 2027: Apply for Peacebuilding Training, Regional Networking and Grants of Up to US$7,000 for African Youth and Youth-Led Organisations",
+   "link": "https://opportunitiesforyouth.org/2026/12/11/unaoc-generation-dialogue-2027-apply-for-peacebuilding-training-regional-networking-and-grants-of-up-to-us7000-for-african-youth-and-youth-led-organisations/",
+   "date": "2026-12-11",
+   "source": "Opportunities for Youth",
+   "official": false,
+   "ids": [],
+   "summary": "Are you a young African working to promote peace, prevent conflicts, encourage intercultural understanding or strengthen relationships between different religious and cultural communities? Do you lea…",
+   "seen": "2026-12-11"
+  },
+  {
+   "title": "Youth Climate Grants 2026: Get Up to $1,000 for Your Climate Action Project",
+   "link": "https://opportunitiesforyouth.org/2026/12/11/youth-climate-grants-2026-get-up-to-1000-for-your-climate-action-project/",
+   "date": "2026-12-11",
+   "source": "Opportunities for Youth",
+   "official": false,
+   "ids": [],
+   "summary": "Have a climate solution for your community? Youth climate grants of up to US$1,000 are open until December 31, 2026. The Global Youth Climate Action Fund (GYCAF) will select up to five youth-led proj…",
+   "seen": "2026-12-11"
+  },
   {
    "title": "Celebrating the impact of Commonwealth Alumni in Nigeria",
    "link": "https://cscuk.fcdo.gov.uk/celebrating-the-impact-of-commonwealth-alumni-in-nigeria/",
@@ -1579,118 +1689,6 @@
    "ids": [],
    "summary": "Applications are now open for the Rest & Resilience Fellowship 2027 in Germany. This fully funded fellowship is offered by the taz Panter Foundation for six months in Berlin, Germany. The program wil…",
    "seen": "2026-11-30"
-  },
-  {
-   "title": "2027 Mono Fellowship Programme For Young Nigerians | How To Apply",
-   "link": "https://www.scholarshipregion.com/mono-fellowship-programme/",
-   "date": "2026-11-30",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "Mono, a financial technology company, is welcoming applications for its 2027 fellowship program for early-career professionals. The 2027 Mono Fellowship Program is a six-month opportunity for young N…",
-   "seen": "2026-11-30"
-  },
-  {
-   "title": "2027 International Capital Market Association (ICMA) Scholarship For Africans, Asians, and Latin Americans (APPLY)",
-   "link": "https://www.scholarshipregion.com/international-capital-market-association-icma-scholarship/",
-   "date": "2026-11-30",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "Applications are now open for the 2027 International Capital Market Association (ICMA) Scholarship Programme. The International Capital Market Association (ICMA) offers an online annual scholarship p…",
-   "seen": "2026-11-30"
-  },
-  {
-   "title": "University College London (UCL) MBA Health Scholarships 2027 | Step-by-Step Process",
-   "link": "https://www.scholarshipregion.com/ucl-mba-health-scholarships/",
-   "date": "2026-11-30",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "The UCL Global Business School for Health is calling on international and UK students to apply for its 2027 MBA Health Scholarships. Through the MBA Health Scholarships, the University College London…",
-   "seen": "2026-11-30"
-  },
-  {
-   "title": "American University of Beirut (AUB) ACTS Scholarship For Undergraduates 2027 (Fully Funded)",
-   "link": "https://www.scholarshipregion.com/american-university-acts-scholarship/",
-   "date": "2026-11-30",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "The American University of Beirut (AUB) invites suitably qualified for the ACTS Scholarship for undergraduate students from home and foreign countries. The American University of Beirut Scholarship i…",
-   "seen": "2026-11-30"
-  },
-  {
-   "title": "University of Manchester Humanitarian Scholarship 2027 in UK | Fully Funded",
-   "link": "https://www.scholarshipregion.com/university-of-manchester-humanitarian-scholarship/",
-   "date": "2026-11-30",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "The University of Manchester in the United Kingdom (UK) is pleased to offer fully funded Humanitarian Scholarships to undergraduate international students. The University of Manchester Humanitarian S…",
-   "seen": "2026-11-30"
-  },
-  {
-   "title": "One Future Conference Switzerland 2027 (Fully Funded)",
-   "link": "https://opportunitiescorners.com/one-future-conference-switzerland-2027/",
-   "date": "2026-11-29",
-   "source": "Opportunities Corners",
-   "official": false,
-   "ids": [],
-   "summary": "Applications are now open for the One Future Conference Switzerland 2027, an international conference taking place in Geneva, Switzerland, from 14th to 17th April 2027, organized by One Future Confer…",
-   "seen": "2026-11-29"
-  },
-  {
-   "title": "Law AI Summer Fellowship 2027 in UK (Fully Funded)",
-   "link": "https://opportunitiescorners.com/law-ai-summer-fellowship-2027-in-uk/",
-   "date": "2026-11-29",
-   "source": "Opportunities Corners",
-   "official": false,
-   "ids": [],
-   "summary": "Applications are now open for the fully funded Law AI Summer Fellowship 2027, held in Cambridge, UK, and welcoming applicants from around the world. The fellowship has a duration of 10 weeks and incl…",
-   "seen": "2026-11-29"
-  },
-  {
-   "title": "The 1954 Project Luminary Award 2026: Apply for $1 Million in Unrestricted Funding and Three Years of Strategic Support for Education Leaders",
-   "link": "https://opportunitiesforyouth.org/2026/11/29/the-1954-project-luminary-award-2026-apply-for-1-million-in-unrestricted-funding-and-three-years-of-strategic-support-for-education-leaders/",
-   "date": "2026-11-29",
-   "source": "Opportunities for Youth",
-   "official": false,
-   "ids": [],
-   "summary": "Are you an education leader building an organization that is creating meaningful change for Black students, families and communities? Do you have an established record of leadership, a clear vision f…",
-   "seen": "2026-11-29"
-  },
-  {
-   "title": "Harry Frank Guggenheim African Fellow Awards 2027-2028 ($10,000 grant)",
-   "link": "https://opportunitydesk.org/2026/11/28/harry-frank-guggenheim-african-fellow-awards-2027-2028/",
-   "date": "2026-11-28",
-   "source": "Opportunity Desk",
-   "official": false,
-   "ids": [],
-   "summary": "Deadline: January 15, 2027 Applications are open for the Harry Frank Guggenheim African Fellow Awards 2027-2028. The Harry Frank Guggenheim African Fellow Awards (formerly the Harry Frank Guggenheim …",
-   "seen": "2026-11-29"
-  },
-  {
-   "title": "Heidelberg Laureate Forum 2027 in Germany (Fully Funded)",
-   "link": "https://opportunitiescorners.com/heidelberg-laureate-forum-2027/",
-   "date": "2026-11-28",
-   "source": "Opportunities Corners",
-   "official": false,
-   "ids": [],
-   "summary": "Applications are now open for the 14th Heidelberg Laureate Forum 2027 in Germany. A fully funded annual forum in Heidelberg from September 12 to 17, 2027. Undergraduate, Master’s, graduate, PhD, and …",
-   "seen": "2026-11-29"
-  },
-  {
-   "title": "Erasmus Mundus Master Nanoscience and Nanotechnology",
-   "link": "http://www.emm-nano.org/",
-   "date": "2026-11-27",
-   "source": "Erasmus Mundus catalogue (EACEA)",
-   "official": true,
-   "ids": [
-    "erasmus"
-   ],
-   "summary": "EMMNano - Project overview https://erasmus-plus.ec.europa.eu/projects/search/details/619804-EPP-1-…",
-   "seen": "2026-11-27"
   }
  ]
 }
