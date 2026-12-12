@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "sources": [
   {
    "source": "Opportunities for Africans",
@@ -9,7 +9,7 @@
   {
    "source": "Opportunity Desk",
    "ok": true,
-   "items": 4
+   "items": 6
   },
   {
    "source": "Opportunities Corners",
@@ -18,13 +18,13 @@
   },
   {
    "source": "Scholarship Region",
-   "ok": false,
-   "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>"
+   "ok": true,
+   "items": 10
   },
   {
    "source": "Opportunities for Youth",
    "ok": true,
-   "items": 5
+   "items": 8
   },
   {
    "source": "Commonwealth Scholarship Commission",
@@ -56,6 +56,98 @@
   }
  ],
  "items": [
+  {
+   "title": "L’Oréal Paris Women for Worth Awards 2027",
+   "link": "https://opportunitydesk.org/2026/12/12/loreal-paris-women-for-worth-awards-2027/",
+   "date": "2026-12-12",
+   "source": "Opportunity Desk",
+   "official": false,
+   "ids": [],
+   "summary": "Deadline: December 31, 2026 Applications are open for the L’Oréal Paris Women for Worth Awards 2027. The awards bring L’Oréal Paris commitment to women’s self-worth to life by recognising and support…",
+   "seen": "2026-12-12"
+  },
+  {
+   "title": "FCDO Senior Research Fellowships 2027",
+   "link": "https://opportunitydesk.org/2026/12/12/fcdo-senior-research-fellowships-2027/",
+   "date": "2026-12-12",
+   "source": "Opportunity Desk",
+   "official": false,
+   "ids": [],
+   "summary": "Deadline: January 18, 2027 Applications are open for the FCDO Senior Research Fellowships 2027. On behalf of the Foreign, Commonwealth & Development Office (FCDO), the Global Research and Technology …",
+   "seen": "2026-12-12"
+  },
+  {
+   "title": "United Nations Convention to Combat Desertification (UNCCD) Land Hero 2027-2028 ($1,000 grant)",
+   "link": "https://opportunitydesk.org/2026/12/12/unccd-land-hero-2027-2028/",
+   "date": "2026-12-12",
+   "source": "Opportunity Desk",
+   "official": false,
+   "ids": [],
+   "summary": "Deadline: January 15, 2027 Applications are open for the UNCCD Land Hero 2027-2028. Are you a young person or part of a youth organization working to restore land, build resilience to drought or make…",
+   "seen": "2026-12-12"
+  },
+  {
+   "title": "Yenching Global Symposium 2027 in China (Fully Funded)",
+   "link": "https://opportunitiescorners.com/yenching-global-symposium-2027-in-china/",
+   "date": "2026-12-12",
+   "source": "Opportunities Corners",
+   "official": false,
+   "ids": [],
+   "summary": "Are you ready to apply for one of the biggest Conferences happening in China, with no application fees? YGS 2027 is back. The applications are now open for the Yenching Global Symposium 2027. This Fu…",
+   "seen": "2026-12-12"
+  },
+  {
+   "title": "Yenching Global Symposium 2027: Fully Funded International Conference in China – Applications Open to All Nationalities",
+   "link": "https://opportunitiesforyouth.org/2026/12/12/yenching-global-symposium-2027-fully-funded-international-conference-in-china-applications-open-to-all-nationalities/",
+   "date": "2026-12-12",
+   "source": "Opportunities for Youth",
+   "official": false,
+   "ids": [],
+   "summary": "Applications are now open for the Yenching Global Symposium (YGS) 2027, an international conference bringing together outstanding students and young professionals from around the world to explore Chi…",
+   "seen": "2026-12-12"
+  },
+  {
+   "title": "UNESCO-Equatorial Guinea Fellowship Programme 2027 for Young Women Scientists in Africa: Receive a $25,000 Research Grant to Advance Your Scientific Career",
+   "link": "https://opportunitiesforyouth.org/2026/12/12/unesco-equatorial-guinea-fellowship-programme-2027-for-young-women-scientists-in-africa-receive-a-25000-research-grant-to-advance-your-scientific-career/",
+   "date": "2026-12-12",
+   "source": "Opportunities for Youth",
+   "official": false,
+   "ids": [],
+   "summary": "Applications are now open for the 2027 UNESCO-Equatorial Guinea Fellowship Programme for Young Women Scientists in Africa, an initiative designed to support outstanding African women researchers work…",
+   "seen": "2026-12-12"
+  },
+  {
+   "title": "COASTHazar Erasmus Mundus Master’s Scholarship 2027–2029: Study Coastal Hazards, Climate Change and Risk Adaptation in Spain, the Netherlands and Portugal",
+   "link": "https://opportunitiesforyouth.org/2026/12/12/coasthazar-erasmus-mundus-masters-scholarship-2027-2029-study-coastal-hazards-climate-change-and-risk-adaptation-in-spain-the-netherlands-and-portugal/",
+   "date": "2026-12-12",
+   "source": "Opportunities for Youth",
+   "official": false,
+   "ids": [
+    "erasmus"
+   ],
+   "summary": "Applications are now open for the 2027–2029 edition of the International Master of Science in Coastal Hazards, Risks, Climate Change Impacts and Adaptation (COASTHazar), an international postgraduate…",
+   "seen": "2026-12-12"
+  },
+  {
+   "title": "The Dana Foundation Funding Opportunity: Supporting Locally Led Development Initiatives to Address Poverty and Strengthen Communities",
+   "link": "https://opportunitiesforyouth.org/2026/12/12/the-dana-foundation-funding-opportunity-supporting-locally-led-development-initiatives-to-address-poverty-and-strengthen-communities/",
+   "date": "2026-12-12",
+   "source": "Opportunities for Youth",
+   "official": false,
+   "ids": [],
+   "summary": "The Dana Foundation is an organisation dedicated to supporting locally led development initiatives that tackle poverty and its interconnected challenges. Through its funding programme, the foundation…",
+   "seen": "2026-12-12"
+  },
+  {
+   "title": "2027 Commonwealth Youth Awards: Nominations Open for Young Changemakers Across 56 Commonwealth Countries",
+   "link": "https://opportunitiesforyouth.org/2026/12/12/2027-commonwealth-youth-awards-nominations-open-for-young-changemakers-across-56-commonwealth-countries/",
+   "date": "2026-12-12",
+   "source": "Opportunities for Youth",
+   "official": false,
+   "ids": [],
+   "summary": "Summary: Nominations are now open for the 2027 Commonwealth Youth Awards for Excellence in Development Work, recognising outstanding young changemakers aged 15–29 across the Commonwealth’s 56 member …",
+   "seen": "2026-12-12"
+  },
   {
    "title": "The Sasria Bursary Scheme 2027 for young South Africans (Fully Funded)",
    "link": "https://www.opportunitiesforafricans.com/the-sasria-bursary-scheme-2027/",
@@ -165,6 +257,124 @@
    "ids": [],
    "summary": "Have a climate solution for your community? Youth climate grants of up to US$1,000 are open until December 31, 2026. The Global Youth Climate Action Fund (GYCAF) will select up to five youth-led proj…",
    "seen": "2026-12-11"
+  },
+  {
+   "title": "Erasmus Mundus Groundwater Masters Scholarship 2027 (€1,400 Monthly) | How To Apply",
+   "link": "https://www.scholarshipregion.com/groundwatch-erasmus-mundus-scholarship/",
+   "date": "2026-12-11",
+   "source": "Scholarship Region",
+   "official": false,
+   "ids": [
+    "erasmus"
+   ],
+   "summary": "Applications are open for the Erasmus Mundus Groundwater Masters Scholarship 2027 (GroundwatCh), a fully funded two-year master’s in Groundwater and Global Change offered in Portugal, the Netherlands…",
+   "seen": "2026-12-12"
+  },
+  {
+   "title": "FIPDes Erasmus Mundus Scholarship 2027 for International Students | Step-by-Step",
+   "link": "https://www.scholarshipregion.com/fipdes-erasmus-mundus-scholarship/",
+   "date": "2026-12-11",
+   "source": "Scholarship Region",
+   "official": false,
+   "ids": [
+    "erasmus"
+   ],
+   "summary": "Applications are open for the FIPDes Erasmus Mundus Scholarship 2027, a fully funded two-year master’s in Food Innovation and Product Design across France, Italy, Sweden, Ireland and Ghana. Each scho…",
+   "seen": "2026-12-12"
+  },
+  {
+   "title": "IMSISS Erasmus Mundus Scholarship 2027 for International Students | How To Apply",
+   "link": "https://www.scholarshipregion.com/imsiss-erasmus-mundus-scholarship/",
+   "date": "2026-12-11",
+   "source": "Scholarship Region",
+   "official": false,
+   "ids": [
+    "erasmus"
+   ],
+   "summary": "Applications are open for the IMSISS Erasmus Mundus Scholarship 2027, a fully funded two-year master’s in Security, Intelligence and Strategic Studies led by the University of Glasgow. Scholars study…",
+   "seen": "2026-12-12"
+  },
+  {
+   "title": "2027 Stipendium Hungaricum Scholarships for International Students | Fully Funded",
+   "link": "https://www.scholarshipregion.com/stipendium-hungaricum-scholarship/",
+   "date": "2026-12-11",
+   "source": "Scholarship Region",
+   "official": false,
+   "ids": [
+    "hungaricum"
+   ],
+   "summary": "Applications for the 2027/28 Stipendium Hungaricum Scholarships are now open for international students. The Government of Hungary Scholarships cover tuition, accommodation, monthly stipends, and hea…",
+   "seen": "2026-12-12"
+  },
+  {
+   "title": "Hope Nation Scholarship: ₦250K Award, Laptops & Internship",
+   "link": "https://www.scholarshipregion.com/hope-nation-scholarship/",
+   "date": "2026-12-11",
+   "source": "Scholarship Region",
+   "official": false,
+   "ids": [],
+   "summary": "The Hope Nation Scholarship is a scholarship, discipleship and mentorship programme for the University of Lagos students, from The Hope Nation Church. This year, four students will receive support to…",
+   "seen": "2026-12-12"
+  },
+  {
+   "title": "2027 TKA Solid Foundation Scholarship for University/Polytechnic Students (APPLY)",
+   "link": "https://www.scholarshipregion.com/tka-solid-foundation-scholarship/",
+   "date": "2026-12-11",
+   "source": "Scholarship Region",
+   "official": false,
+   "ids": [],
+   "summary": "The Timothy Kolawole Adebanjo (TKA) Solid Foundation is pleased to welcome applications for its 2027 Nigerian College/University Scholarship Program. The TKA Solid Foundation Scholarship includes tui…",
+   "seen": "2026-12-12"
+  },
+  {
+   "title": "Great Ife Alumni Association Scholarship For Undergraduates 2026 | How To Apply",
+   "link": "https://www.scholarshipregion.com/great-ife-alumni-association-scholarship/",
+   "date": "2026-12-11",
+   "source": "Scholarship Region",
+   "official": false,
+   "ids": [],
+   "summary": "The DFW Branch of the Great Ife Alumni Association Inc., USA, is offering its annual scholarship to undergraduate students of Obafemi Awolowo University (OAU), Ile-Ife, Nigeria. The scholarship suppo…",
+   "seen": "2026-12-12"
+  },
+  {
+   "title": "2027 IEHF Scholarship (Issele-Mkpitime Empowerment Hub Foundation): ₦750,000 Awards",
+   "link": "https://www.scholarshipregion.com/iehf-scholarship/",
+   "date": "2026-12-11",
+   "source": "Scholarship Region",
+   "official": false,
+   "ids": [],
+   "summary": "Issele-Mkpitime Empowerment Hub Foundation (IEHF) welcomes applications for the 2026/2027 scholarship programme. The iEHF Scholarship guidance and mentoring alongside financial support of up to ₦750,…",
+   "seen": "2026-12-12"
+  },
+  {
+   "title": "2027 HillCity Foundation Scholarship – Educational Support Programme (ESP) For Nigerians | How To Apply",
+   "link": "https://www.scholarshipregion.com/hillcity-foundation-scholarship/",
+   "date": "2026-12-11",
+   "source": "Scholarship Region",
+   "official": false,
+   "ids": [],
+   "summary": "HillCity Foundation Scholarship is welcoming applications for the 2027 Educational Foundation Support Programme (ESP) for Nigerian undergraduate students. The HillCity Foundation Educational Support …",
+   "seen": "2026-12-12"
+  },
+  {
+   "title": "2026/27 Abdulkabir Aliu Foundation Scholarship | Step-by-Step Process",
+   "link": "https://www.scholarshipregion.com/abdulkabir-aliu-foundation-scholarship/",
+   "date": "2026-12-11",
+   "source": "Scholarship Region",
+   "official": false,
+   "ids": [],
+   "summary": "The Abdulkabir Aliu Foundation Scholarship offers full scholarship opportunities for undergraduate and postgraduate students to study in Nigeria and abroad. The AAF Scholarship 2026 includes a ₦350,0…",
+   "seen": "2026-12-12"
+  },
+  {
+   "title": "AI Research Fellowship 2027: CFI Invites Global Researchers and Policy Professionals to Apply for Up to US$50,000",
+   "link": "https://opportunitiesforyouth.org/2026/12/11/ai-research-fellowship-2027-cfi-invites-global-researchers-and-policy-professionals-to-apply-for-up-to-us50000/",
+   "date": "2026-12-11",
+   "source": "Opportunities for Youth",
+   "official": false,
+   "ids": [],
+   "summary": "The Center for Financial Inclusion (CFI) AI Research Fellows Program 2027 is offering an exciting opportunity for experienced researchers and policy professionals to contribute to important global di…",
+   "seen": "2026-12-12"
   },
   {
    "title": "Celebrating the impact of Commonwealth Alumni in Nigeria",
@@ -1485,210 +1695,6 @@
    "ids": [],
    "summary": "Deadline: December 9, 2026 Applications are invited for the United Nations ECA Senior Fellowship Programme 2027. ECA is the regional arm of the United Nations in Africa. Its mandate is to promote the…",
    "seen": "2026-12-02"
-  },
-  {
-   "title": "HIV Science Geneva 2027 Conference in Switzerland (Fully Funded)",
-   "link": "https://opportunitiescorners.com/hiv-science-geneva-2027-conference-in-switzerland/",
-   "date": "2026-12-01",
-   "source": "Opportunities Corners",
-   "official": false,
-   "ids": [],
-   "summary": "Applications are now open for the HIV Science Geneva 2027 Conference in Switzerland. The International AIDS Society (IAS) is offering fully funded scholarships to eligible international applicants wh…",
-   "seen": "2026-12-02"
-  },
-  {
-   "title": "Broad Summer Research Program 2027 in USA (Fully Funded)",
-   "link": "https://opportunitiescorners.com/broad-summer-research-program-2027/",
-   "date": "2026-12-01",
-   "source": "Opportunities Corners",
-   "official": false,
-   "ids": [],
-   "summary": "The applications are now open for the Broad Summer Research Program 2027 in the USA. It is a fully funded research program by the Broad Institute of Harvard and MIT. The program is open to U.S. citiz…",
-   "seen": "2026-12-02"
-  },
-  {
-   "title": "10 Fully Funded Scholarships Offering Monthly Stipends to International Students",
-   "link": "https://www.scholarshipregion.com/fully-funded-scholarships-offering-monthly-stipends/",
-   "date": "2026-12-01",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "A scholarship covering your tuition fees does not automatically make studying abroad affordable. The OECD’s 2026 report, International Students in Higher Education, highlights the financial pressure …",
-   "seen": "2026-12-02"
-  },
-  {
-   "title": "Utah State University Scholarships in USA 2027 | Fully Funded",
-   "link": "https://www.scholarshipregion.com/utah-state-university-scholarship/",
-   "date": "2026-12-01",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "The Utah State University Scholarship is fully funded for two years, including an annual $26,000 stipend, tuition, research, and travel grants for selected candidates. The Utah State University Gradu…",
-   "seen": "2026-12-02"
-  },
-  {
-   "title": "Erasmus University Joint Japan/World Bank Graduate Scholarship Program 2027 | Fully Funded",
-   "link": "https://www.scholarshipregion.com/joint-japan-world-bank-graduate-scholarship/",
-   "date": "2026-12-01",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [
-    "jjwbgsp"
-   ],
-   "summary": "Erasmus University Rotterdam in the Netherlands announced the opening of applications for the 2027 Joint Japan/World Bank Graduate Scholarship Program. The Erasmus University Joint Japan/World Bank G…",
-   "seen": "2026-12-02"
-  },
-  {
-   "title": "United Nations Economic Commission for Africa (UNECA) Senior Fellowship Programme 2026 | Fully Funded",
-   "link": "https://www.scholarshipregion.com/united-nations-economic-commission-for-africa-uneca-senior-fellowship/",
-   "date": "2026-12-01",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "Applications are now open for the 2026 United Nations Economic Commission for Africa (UNECA) Senior Fellowship Programme. The UNECA Fellowship provides a one-off settling-in grant of USD 3,000 (for f…",
-   "seen": "2026-12-02"
-  },
-  {
-   "title": "Wells Mountain Initiative Scholarship (WMI) For Developing Countries 2027 | $1500 Fund",
-   "link": "https://www.scholarshipregion.com/wells-mountain-initiative-scholarship/",
-   "date": "2026-12-01",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "Wells Mountain Initiative Scholarship is a fully funded scholarship for undergraduate students for their full study period. The WMI Scholarship provides financial support worth $1500 primarily to cov…",
-   "seen": "2026-12-02"
-  },
-  {
-   "title": "Government of TaiwanICDF Scholarship For International Students 2027 (Fully Funded)",
-   "link": "https://www.scholarshipregion.com/taiwanicdf-scholarship/",
-   "date": "2026-12-01",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "TaiwanICDF Scholarship for higher education has developed undergraduate, graduate and Ph.D. programs in cooperation with renowned partner universities in Taiwan. The Government of Taiwan Scholarship …",
-   "seen": "2026-12-02"
-  },
-  {
-   "title": "2027 KTH Royal Institute Scholarship In Sweden | How to Apply",
-   "link": "https://www.scholarshipregion.com/kth-royal-institute-scholarship/",
-   "date": "2026-12-01",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [
-    "kth"
-   ],
-   "summary": "The KTH Royal Institute Scholarship covers the full tuition fee of a one or two-year master’s program for International students to study in Sweden. The KTH Royal Institute of Technology in Stockholm…",
-   "seen": "2026-12-02"
-  },
-  {
-   "title": "2027 United Nations University Sustainability Scholarship | Fully Funded",
-   "link": "https://www.scholarshipregion.com/united-nations-university-sustainability-scholarship/",
-   "date": "2026-12-01",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "Applications for the 2027 United Nations University Sustainability Scholarship are now open for interested and qualified candidates. The United Nations University Scholarship covers the full cost of …",
-   "seen": "2026-12-02"
-  },
-  {
-   "title": "2027 University of Nottingham Developing Solutions Scholarship in UK | How to Apply",
-   "link": "https://www.scholarshipregion.com/nottingham-developing-solutions-scholarship/",
-   "date": "2026-12-01",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "The University of Nottingham is offering Developing Solutions Scholarships covering the cost of full-time Masters tuition fees in the United Kingdom. The Developing Solutions Masters Scholarship is a…",
-   "seen": "2026-12-02"
-  },
-  {
-   "title": "NCCR Separations Affinity Scholarship Program 2027 in Switzerland: Paid Research Scholarships for Bachelor’s and Master’s Students – Up to CHF 1,600 Monthly Funding",
-   "link": "https://opportunitiesforyouth.org/2026/12/01/nccr-separations-affinity-scholarship-program-2027-in-switzerland-paid-research-scholarships-for-bachelors-and-masters-students-up-to-chf-1600-monthly-funding/",
-   "date": "2026-12-01",
-   "source": "Opportunities for Youth",
-   "official": false,
-   "ids": [],
-   "summary": "The NCCR Separations Affinity Scholarship Program offers an exciting opportunity for eligible Bachelor’s and Master’s students to gain practical research experience in Switzerland through a funded re…",
-   "seen": "2026-12-02"
-  },
-  {
-   "title": "CDC Prevention Effectiveness Fellowship 2027: Fully Funded 2-Year Postdoctoral Fellowship in the United States",
-   "link": "https://opportunitiesforyouth.org/2026/12/01/cdc-prevention-effectiveness-fellowship-2027-fully-funded-2-year-postdoctoral-fellowship-in-the-united-states/",
-   "date": "2026-12-01",
-   "source": "Opportunities for Youth",
-   "official": false,
-   "ids": [],
-   "summary": "The Centres for Disease Control and Prevention (CDC) is inviting applications for its prestigious Steven M. Teutsch Prevention Effectiveness (PE) Fellowship 2027, a two-year postdoctoral fellowship d…",
-   "seen": "2026-12-02"
-  },
-  {
-   "title": "Air Force Science & Technology Fellowship Program (AF STEP) 2027: Earn a $95,000+ Annual Stipend Through Postdoctoral and Senior Research Opportunities in the United States",
-   "link": "https://opportunitiesforyouth.org/2026/12/01/air-force-science-technology-fellowship-program-af-step-2027-earn-a-95000-annual-stipend-through-postdoctoral-and-senior-research-opportunities-in-the-united-states/",
-   "date": "2026-12-01",
-   "source": "Opportunities for Youth",
-   "official": false,
-   "ids": [],
-   "summary": "The Air Force Science & Technology Fellowship Program (AF STFP) offers an exceptional opportunity for postdoctoral researchers and experienced scientists to advance scientific discovery, contribute t…",
-   "seen": "2026-12-02"
-  },
-  {
-   "title": "develoPPP Ventures 2026: Apply for Up to €100,000 in Catalytic Funding to Scale Your Start-up in Africa",
-   "link": "https://opportunitiesforyouth.org/2026/12/01/developpp-ventures-2026-apply-for-up-to-e100000-in-catalytic-funding-to-scale-your-start-up-in-africa/",
-   "date": "2026-12-01",
-   "source": "Opportunities for Youth",
-   "official": false,
-   "ids": [],
-   "summary": "Are you an entrepreneur or start-up founder looking for funding to grow an innovative business with measurable social or environmental impact? The develoPPP Ventures funding programme offers an excit…",
-   "seen": "2026-12-02"
-  },
-  {
-   "title": "AstraZeneca Young Health Programme 2027 AFS Youth Assembly Scholarships: International Opportunities for Young Leaders Advancing Health Equity and Climate Action",
-   "link": "https://opportunitiesforyouth.org/2026/12/01/astrazeneca-young-health-programme-2027-afs-youth-assembly-scholarships-international-opportunities-for-young-leaders-advancing-health-equity-and-climate-action/",
-   "date": "2026-12-01",
-   "source": "Opportunities for Youth",
-   "official": false,
-   "ids": [],
-   "summary": "The AstraZeneca Young Health Programme (YHP) is offering scholarships for young leaders and changemakers to attend one of two AFS Youth Assemblies taking place in 2027. The opportunity is intended fo…",
-   "seen": "2026-12-02"
-  },
-  {
-   "title": "CDC Evaluation Fellowship Program Class of 2027",
-   "link": "https://opportunitydesk.org/2026/11/30/cdc-evaluation-fellowship-program-class-of-2027/",
-   "date": "2026-11-30",
-   "source": "Opportunity Desk",
-   "official": false,
-   "ids": [],
-   "summary": "Deadline: January 7, 2027 Applications are open for the CDC Evaluation Fellowship Program Class of 2027. The CDC Evaluation Fellowship Program (EFP) is a two-year fellowship that enhances the quality…",
-   "seen": "2026-11-30"
-  },
-  {
-   "title": "Innocent Chukwuma Social Impact (ICSI) Youth Fellowship Programme 2027-2028",
-   "link": "https://opportunitydesk.org/2026/11/30/icsi-youth-fellowship-programme-2027-2028/",
-   "date": "2026-11-30",
-   "source": "Opportunity Desk",
-   "official": false,
-   "ids": [],
-   "summary": "Deadline: January 8, 2027 Applications are open for the ICSI Youth Fellowship Programme 2027-2028. The ICSI Youth Fellowship Programme is the flagship initiative of the Chair. It supports young peopl…",
-   "seen": "2026-11-30"
-  },
-  {
-   "title": "Trinity Leadership Fellowship 2027 in USA (Fully Funded)",
-   "link": "https://opportunitiescorners.com/trinity-leadership-fellowship-2027-in-usa/",
-   "date": "2026-11-30",
-   "source": "Opportunities Corners",
-   "official": false,
-   "ids": [],
-   "summary": "Another Fully Funded Fellowship opportunity is available in the USA! Are you ready to experience some unforgettable moments in New York City, the city that never sleeps? Applications are now open for…",
-   "seen": "2026-11-30"
-  },
-  {
-   "title": "Rest and Resilience Fellowship in Germany 2027 (Fully Funded)",
-   "link": "https://opportunitiescorners.com/rest-and-resilience-fellowship-in-germany-2027/",
-   "date": "2026-11-30",
-   "source": "Opportunities Corners",
-   "official": false,
-   "ids": [],
-   "summary": "Applications are now open for the Rest & Resilience Fellowship 2027 in Germany. This fully funded fellowship is offered by the taz Panter Foundation for six months in Berlin, Germany. The program wil…",
-   "seen": "2026-11-30"
   }
  ]
 }
