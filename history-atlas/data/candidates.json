@@ -871,6 +871,45 @@
    "domain": "en.wikipedia.org",
    "source_type": "encyclopedia",
    "found": "2026-12-04"
+  },
+  {
+   "id": "fcab25447f",
+   "type": "creation",
+   "state": "Ekiti",
+   "lga": "Ado-Ekiti",
+   "created": "1996-10-01",
+   "parent": null,
+   "quote": "the estimated population upon its creation on October 1st 1996 was put at 1,750,000",
+   "source": "https://www.ekitistate.gov.ng/about-ekiti",
+   "domain": "ekitistate.gov.ng",
+   "source_type": "official",
+   "found": "2026-12-12"
+  },
+  {
+   "id": "3f599e9e34",
+   "type": "creation",
+   "state": "Ekiti",
+   "lga": "Ado-Ekiti",
+   "created": "1996-10-01",
+   "parent": null,
+   "quote": "the estimated population upon its creation on October 1st 1996 was put at 1,750,000",
+   "source": "https://www.ekitistate.gov.ng/https://deidarealtypr.com/about/",
+   "domain": "ekitistate.gov.ng",
+   "source_type": "official",
+   "found": "2026-12-12"
+  },
+  {
+   "id": "a9f548e10e",
+   "type": "creation",
+   "state": "Kebbi",
+   "lga": "Birnin Kebbi",
+   "created": "1991-08-27",
+   "parent": null,
+   "quote": "1960 and following the state creation, the area was first, part of the North-western",
+   "source": "https://kebbistate.gov.ng/about-kebbi-state",
+   "domain": "kebbistate.gov.ng",
+   "source_type": "official",
+   "found": "2026-12-12"
   }
  ]
 }
