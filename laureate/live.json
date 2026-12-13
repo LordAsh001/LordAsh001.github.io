@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "sources": [
   {
    "source": "Opportunities for Africans",
@@ -24,7 +24,7 @@
   {
    "source": "Opportunities for Youth",
    "ok": true,
-   "items": 8
+   "items": 9
   },
   {
    "source": "Commonwealth Scholarship Commission",
@@ -56,6 +56,56 @@
   }
  ],
  "items": [
+  {
+   "title": "European Diplomacy Summit 2027 in Belgium (Fully Funded)",
+   "link": "https://opportunitiescorners.com/european-diplomacy-summit-2027/",
+   "date": "2026-12-13",
+   "source": "Opportunities Corners",
+   "official": false,
+   "ids": [],
+   "summary": "Applications are now open for the European Diplomacy Summit 2027 in Brussels, Belgium, an international gathering bringing together aspiring diplomats, young leaders, students, professionals, policym…",
+   "seen": "2026-12-13"
+  },
+  {
+   "title": "DESY Summer Student Program 2027 in Germany (Fully Funded)",
+   "link": "https://opportunitiescorners.com/desy-summer-student-program-2027/",
+   "date": "2026-12-13",
+   "source": "Opportunities Corners",
+   "official": false,
+   "ids": [],
+   "summary": "The applications are now open for the DESY Summer Student Program 2027. This Fully Funded summer program is for Bachelor’s and Master’s students. Each year, DESY invites up to 100 students from aroun…",
+   "seen": "2026-12-13"
+  },
+  {
+   "title": "Lund University PhD Positions in Political Science and Sustainability Science 2027 – Fully Funded 4-Year Doctoral Opportunities in Sweden",
+   "link": "https://opportunitiesforyouth.org/2026/12/13/lund-university-phd-positions-in-political-science-and-sustainability-science-2027-fully-funded-4-year-doctoral-opportunities-in-sweden/",
+   "date": "2026-12-13",
+   "source": "Opportunities for Youth",
+   "official": false,
+   "ids": [],
+   "summary": "The Lund University PhD Positions in Political Science and Sustainability Science 2027 are inviting applications from qualified graduates and prospective researchers interested in pursuing doctoral s…",
+   "seen": "2026-12-13"
+  },
+  {
+   "title": "The Public Interest Fellowship (TPIF) 2026–2027: Two-Year Fellowship Programme for Recent Graduates and Young Professionals in Washington, DC and New York",
+   "link": "https://opportunitiesforyouth.org/2026/12/13/the-public-interest-fellowship-tpif-2026-2027-two-year-fellowship-programme-for-recent-graduates-and-young-professionals-in-washington-dc-and-new-york/",
+   "date": "2026-12-13",
+   "source": "Opportunities for Youth",
+   "official": false,
+   "ids": [],
+   "summary": "The Public Interest Fellowship (TPIF) is inviting applications from highly qualified recent college graduates and young professionals interested in developing careers in public policy, politics, cons…",
+   "seen": "2026-12-13"
+  },
+  {
+   "title": "2027 Richard C. Longworth Media Fellowships for Chicago and Midwestern Journalists – Up to $15,000 in Funding",
+   "link": "https://opportunitiesforyouth.org/2026/12/13/2027-richard-c-longworth-media-fellowships-for-chicago-and-midwestern-journalists-up-to-15000-in-funding/",
+   "date": "2026-12-13",
+   "source": "Opportunities for Youth",
+   "official": false,
+   "ids": [],
+   "summary": "The 2027 Richard C. Longworth Media Fellowships are now accepting applications from journalists interested in pursuing international reporting projects that explore global issues affecting Chicago an…",
+   "seen": "2026-12-13"
+  },
   {
    "title": "L’Oréal Paris Women for Worth Awards 2027",
    "link": "https://opportunitydesk.org/2026/12/12/loreal-paris-women-for-worth-awards-2027/",
@@ -147,6 +197,64 @@
    "ids": [],
    "summary": "Summary: Nominations are now open for the 2027 Commonwealth Youth Awards for Excellence in Development Work, recognising outstanding young changemakers aged 15–29 across the Commonwealth’s 56 member …",
    "seen": "2026-12-12"
+  },
+  {
+   "title": "EMLex Erasmus Mundus Scholarship 2027 for International Students | Step-by-Step",
+   "link": "https://www.scholarshipregion.com/emlex-erasmus-mundus-scholarship/",
+   "date": "2026-12-12",
+   "source": "Scholarship Region",
+   "official": false,
+   "ids": [
+    "erasmus"
+   ],
+   "summary": "Applications are open for the EMLex Erasmus Mundus Scholarship 2027, a fully funded European Master in Lexicography taught in English and German across universities in Spain, Portugal, Hungary, Germa…",
+   "seen": "2026-12-13"
+  },
+  {
+   "title": "Erasmus Mundus Flood Risk Management Scholarship 2027 | Fully Funded",
+   "link": "https://www.scholarshipregion.com/flood-risk-management-erasmus-mundus-scholarship/",
+   "date": "2026-12-12",
+   "source": "Scholarship Region",
+   "official": false,
+   "ids": [
+    "erasmus"
+   ],
+   "summary": "Applications are open for the Erasmus Mundus Flood Risk Management Scholarship 2027, a fully funded two-year master’s taught in English across the Netherlands, Germany, Spain and Slovenia. Winners pa…",
+   "seen": "2026-12-13"
+  },
+  {
+   "title": "Fully Funded PhD Scholarships in Ireland 2027 at DCU | How To Apply",
+   "link": "https://www.scholarshipregion.com/dcu-empower-phd-scholarship/",
+   "date": "2026-12-12",
+   "source": "Scholarship Region",
+   "official": false,
+   "ids": [],
+   "summary": "Applications are open for fully funded PhD scholarships in Ireland 2027 at DCU (Dublin City University) under the Empower programme, also known as the Government of Ireland PhD Scholarship. Each scho…",
+   "seen": "2026-12-13"
+  },
+  {
+   "title": "SWUFE Chinese Government Scholarship 2027 | Fully Funded",
+   "link": "https://www.scholarshipregion.com/study-in-china-2023-chinese-government-swufe-scholarship-for-international-students/",
+   "date": "2026-12-12",
+   "source": "Scholarship Region",
+   "official": false,
+   "ids": [
+    "csc-china"
+   ],
+   "summary": "Applications are open for the SWUFE Chinese Government Scholarship 2027, a fully funded CSC Type B scholarship for international Master’s and PhD students at Southwestern University of Finance and Ec…",
+   "seen": "2026-12-13"
+  },
+  {
+   "title": "ECNU Chinese Government Scholarship 2027 for International Students | How To Apply",
+   "link": "https://www.scholarshipregion.com/east-china-normal-university-scholarship/",
+   "date": "2026-12-12",
+   "source": "Scholarship Region",
+   "official": false,
+   "ids": [
+    "csc-china"
+   ],
+   "summary": "Applications are open for the ECNU Chinese Government Scholarship 2027, a fully funded CSC Type B scholarship for international Master’s and PhD students at East China Normal University in Shanghai. …",
+   "seen": "2026-12-13"
   },
   {
    "title": "The Sasria Bursary Scheme 2027 for young South Africans (Fully Funded)",
@@ -1593,108 +1701,6 @@
    "ids": [],
    "summary": "The Erasmus School of Economics is welcoming applications from international students for the 2027 Philip Hans Franses Scholarship. The Philip Hans Franses Scholarship provides a partial tuition fee …",
    "seen": "2026-12-03"
-  },
-  {
-   "title": "NLNG Undergraduate Scholarship For Nigerians 2026/27 | How To Apply",
-   "link": "https://www.scholarshipregion.com/nlng-undergraduate-scholarship/",
-   "date": "2026-12-02",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [
-    "nlng"
-   ],
-   "summary": "Applications for the 2026 NLNG Undergraduate Scholarship Scheme are now ongoing for interested Nigerian undergraduates enrolled in tertiary institutions. The NLNG Undergraduate Scholarship Scheme see…",
-   "seen": "2026-12-03"
-  },
-  {
-   "title": "Airbnb and American Farmland Trust Launch $10,000 Farm to Stay Grant: Funding for Farmers to Expand Agritourism and Farm-Based Tourism",
-   "link": "https://opportunitiesforyouth.org/2026/12/02/airbnb-and-american-farmland-trust-launch-10000-farm-to-stay-grant-funding-for-farmers-to-expand-agritourism-and-farm-based-tourism/",
-   "date": "2026-12-02",
-   "source": "Opportunities for Youth",
-   "official": false,
-   "ids": [],
-   "summary": "Airbnb and American Farmland Trust (AFT) have partnered to launch the Farm to Stay Grant Program, a new national funding opportunity designed to help small and mid-sized farmers and ranchers diversif…",
-   "seen": "2026-12-03"
-  },
-  {
-   "title": "Bayer Foundation Women Entrepreneurs Award 2027: Win €25,000 in Funding and Join a Six-Month Global Accelerator for Women Entrepreneurs",
-   "link": "https://opportunitiesforyouth.org/2026/12/02/bayer-foundation-women-entrepreneurs-award-2027-win-e25000-in-funding-and-join-a-six-month-global-accelerator-for-women-entrepreneurs/",
-   "date": "2026-12-02",
-   "source": "Opportunities for Youth",
-   "official": false,
-   "ids": [],
-   "summary": "The Bayer Foundation Women Entrepreneurs Award 2027 is inviting applications from women founders, co-founders, and senior business leaders across Africa, Asia, Latin America, and the Middle East who …",
-   "seen": "2026-12-03"
-  },
-  {
-   "title": "TaiwanICDF’s International Higher Education (Undergraduate, Graduate and PhD) Scholarship Program 2027 for study in Taiwan (Fully Funded)",
-   "link": "https://www.opportunitiesforafricans.com/taiwanicdfs-international-higher-education-undergraduate-graduate-and-phd-scholarship-program-2027/",
-   "date": "2026-12-01",
-   "source": "Opportunities for Africans",
-   "official": false,
-   "ids": [],
-   "summary": "Application Deadline: March 15, 2027 Applications are now open for the 2027 TaiwanICDF’s International Higher Education Scholarships. The TaiwanICDF collaborates with leading universities in Taiwan t…",
-   "seen": "2026-12-02"
-  },
-  {
-   "title": "The AstraZeneca Young Health Programme 2027 AFS Youth Assembly Scholarships for young Leaders worldwide (Funded to AFS Youth Assembly in New York, USA and Geneva, Switzerland)",
-   "link": "https://www.opportunitiesforafricans.com/the-astrazeneca-young-health-programme-2027-afs-youth-assembly-scholarships/",
-   "date": "2026-12-01",
-   "source": "Opportunities for Africans",
-   "official": false,
-   "ids": [],
-   "summary": "Application Deadline: December 15, 2026 Applications are now open for the 2027 AstraZeneca Young Health Programme AFS Youth Assembly Scholarships. The Young Health Programme (YHP) supports young lead…",
-   "seen": "2026-12-02"
-  },
-  {
-   "title": "UNESCO-Equatorial Guinea Fellowship Programme for Young Women Scientists in Africa 2027 (up to $50,000)",
-   "link": "https://opportunitydesk.org/2026/12/01/unesco-equatorial-guinea-fellowship-programme-for-young-women-scientists-in-africa-2027/",
-   "date": "2026-12-01",
-   "source": "Opportunity Desk",
-   "official": false,
-   "ids": [],
-   "summary": "Deadline: March 15, 2027 Applications for the UNESCO-Equatorial Guinea Fellowship Programme for Young Women Scientists in Africa 2027 are now open. Globally, women make up only 33% of researchers (UN…",
-   "seen": "2026-12-02"
-  },
-  {
-   "title": "AstraZeneca Young Health Programme Scholarships for the AFS Youth Assembly 2027",
-   "link": "https://opportunitydesk.org/2026/12/01/astrazeneca-young-health-programme-scholarships-for-the-afs-youth-assembly-2027/",
-   "date": "2026-12-01",
-   "source": "Opportunity Desk",
-   "official": false,
-   "ids": [],
-   "summary": "Deadline: December 15, 2026 Applications are open for the AstraZeneca Young Health Programme Scholarships for the AFS Youth Assembly 2027. AFS Intercultural Programs is proud to partner with AstraZen…",
-   "seen": "2026-12-02"
-  },
-  {
-   "title": "Nuffield College PhD/DPhil Scholarship in Global Governance and Human Security in the 1990s 2027/2028",
-   "link": "https://opportunitydesk.org/2026/12/01/nuffield-college-phd-dphil-scholarship-2027-2028/",
-   "date": "2026-12-01",
-   "source": "Opportunity Desk",
-   "official": false,
-   "ids": [],
-   "summary": "Deadline: January 7, 2027 Applications are open for the Nuffield College PhD/DPhil Scholarship in Global Governance and Human Security in the 1990s 2027/2028. This scholarship is available as part of…",
-   "seen": "2026-12-02"
-  },
-  {
-   "title": "Jacobs CIFAR Research Fellowship Program 2027 (up to CHF 150,000)",
-   "link": "https://opportunitydesk.org/2026/12/01/jacobs-cifar-research-fellowship-program-2027/",
-   "date": "2026-12-01",
-   "source": "Opportunity Desk",
-   "official": false,
-   "ids": [],
-   "summary": "Deadline: January 13, 2027 Applications are open for the Jacobs CIFAR Research Fellowship Program 2027. The Jacobs CIFAR Research Fellowship Program is a competitive fellowship for researchers who ha…",
-   "seen": "2026-12-02"
-  },
-  {
-   "title": "United Nations ECA Senior Fellowship Programme 2027",
-   "link": "https://opportunitydesk.org/2026/12/01/united-nations-eca-senior-fellowship-programme-2027/",
-   "date": "2026-12-01",
-   "source": "Opportunity Desk",
-   "official": false,
-   "ids": [],
-   "summary": "Deadline: December 9, 2026 Applications are invited for the United Nations ECA Senior Fellowship Programme 2027. ECA is the regional arm of the United Nations in Africa. Its mandate is to promote the…",
-   "seen": "2026-12-02"
   }
  ]
 }
