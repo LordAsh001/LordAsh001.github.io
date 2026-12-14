@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "sources": [
   {
    "source": "Opportunities for Africans",
@@ -9,7 +9,7 @@
   {
    "source": "Opportunity Desk",
    "ok": true,
-   "items": 6
+   "items": 9
   },
   {
    "source": "Opportunities Corners",
@@ -19,12 +19,12 @@
   {
    "source": "Scholarship Region",
    "ok": true,
-   "items": 10
+   "items": 6
   },
   {
    "source": "Opportunities for Youth",
    "ok": true,
-   "items": 9
+   "items": 6
   },
   {
    "source": "Commonwealth Scholarship Commission",
@@ -56,6 +56,188 @@
   }
  ],
  "items": [
+  {
+   "title": "Prince Claus Fund Seed Award 2027 (€5,000 prize)",
+   "link": "https://opportunitydesk.org/2026/12/14/prince-claus-fund-seed-award-2027/",
+   "date": "2026-12-14",
+   "source": "Opportunity Desk",
+   "official": false,
+   "ids": [],
+   "summary": "Deadline: January 11, 2027 Applications are invited for the Prince Claus Fund Seed Award 2027. Each year, the Prince Claus Fund offers a Seed Award to 100 emerging artists working in contexts where c…",
+   "seen": "2026-12-14"
+  },
+  {
+   "title": "ETH4D Faculty Exchange Teaching Stay Grants 2027 (up to 5,000 CHF)",
+   "link": "https://opportunitydesk.org/2026/12/14/eth4d-faculty-exchange-teaching-stay-grants-2027/",
+   "date": "2026-12-14",
+   "source": "Opportunity Desk",
+   "official": false,
+   "ids": [],
+   "summary": "Deadline: January 17, 2027 Applications are open for the ETH4D Faculty Exchange Teaching Stay Grants 2027. The ETH4D supports teaching activities of ETH scientists or ETH emeriti at partner instituti…",
+   "seen": "2026-12-14"
+  },
+  {
+   "title": "Govern for America Fellowship 2027 (Paid)",
+   "link": "https://opportunitydesk.org/2026/12/14/govern-for-america-fellowship-2027/",
+   "date": "2026-12-14",
+   "source": "Opportunity Desk",
+   "official": false,
+   "ids": [],
+   "summary": "Deadline: February 5, 2027 Applications are open for the Govern for America Fellowship 2027. The GFA Fellowship is a two-year paid opportunity for recent graduates to serve in high-impact roles in go…",
+   "seen": "2026-12-14"
+  },
+  {
+   "title": "Running Start Fellowship Program 2027 ($2,000 stipend)",
+   "link": "https://opportunitydesk.org/2026/12/14/running-start-fellowship-program-2027/",
+   "date": "2026-12-14",
+   "source": "Opportunity Desk",
+   "official": false,
+   "ids": [],
+   "summary": "Deadline: January 31, 2027 Applications are open for the Running Start Fellowship Program 2027. As part of the fellowship, you will acquire hands-on organizational experience in a nonprofit setting, …",
+   "seen": "2026-12-14"
+  },
+  {
+   "title": "Running Start/Walmart Congressional Fellowship 2027 ($1,000 stipend)",
+   "link": "https://opportunitydesk.org/2026/12/14/running-start-walmart-congressional-fellowship-2027/",
+   "date": "2026-12-14",
+   "source": "Opportunity Desk",
+   "official": false,
+   "ids": [],
+   "summary": "Deadline: January 31, 2027 Applications are open for the Running Start/Walmart Congressional Fellowship 2027. They are inviting young women who are interested in politics to apply for this fellowship…",
+   "seen": "2026-12-14"
+  },
+  {
+   "title": "1834 Foundation Fellowship 2027",
+   "link": "https://opportunitydesk.org/2026/12/14/1834-foundation-fellowship-2027/",
+   "date": "2026-12-14",
+   "source": "Opportunity Desk",
+   "official": false,
+   "ids": [],
+   "summary": "Deadline: January 31, 2027 Applications are open for the 1834 Foundation Fellowship 2027. Named in honor of the year that slavery was abolished in the British Empire, the 1834 Fellowship will seek ou…",
+   "seen": "2026-12-14"
+  },
+  {
+   "title": "Commonwealth Youth Awards for Excellence in Development Work 2027",
+   "link": "https://opportunitydesk.org/2026/12/14/commonwealth-youth-awards-for-excellence-in-development-work-2027/",
+   "date": "2026-12-14",
+   "source": "Opportunity Desk",
+   "official": false,
+   "ids": [],
+   "summary": "Deadline: January 31, 2027 Nominations are open for the Commonwealth Youth Awards for Excellence in Development Work 2027. The Commonwealth Secretariat is asking the next generation of changemakers t…",
+   "seen": "2026-12-14"
+  },
+  {
+   "title": "Global Change Summit 2027 in Germany | Fully Funded",
+   "link": "https://opportunitiescorners.com/global-change-summit-2027-in-germany/",
+   "date": "2026-12-14",
+   "source": "Opportunities Corners",
+   "official": false,
+   "ids": [],
+   "summary": "Applications are now open for the Global Change Summit 2027 (GCS 2027) in Berlin, Germany. Organized by the Organization for Global Policy & Dialogue (OGPD), the fourth edition of this fully funded i…",
+   "seen": "2026-12-14"
+  },
+  {
+   "title": "Stipendium Hungaricum Scholarship 2027/28 (Fully Funded)",
+   "link": "https://opportunitiescorners.com/stipendium-hungaricum-scholarship-2027/",
+   "date": "2026-12-14",
+   "source": "Opportunities Corners",
+   "official": false,
+   "ids": [
+    "hungaricum"
+   ],
+   "summary": "Applications are now open for the Stipendium Hungaricum Scholarship 2027/28, the Hungarian Government’s prestigious scholarship programme for international students. The scholarship offers opportunit…",
+   "seen": "2026-12-14"
+  },
+  {
+   "title": "Woods Hole Summer Student Fellowship 2027 in USA | Fully Funded",
+   "link": "https://www.scholarshipregion.com/woods-hole-summer-fellowship-in-usa/",
+   "date": "2026-12-14",
+   "source": "Scholarship Region",
+   "official": false,
+   "ids": [],
+   "summary": "Applications are open for the Woods Hole Summer Student Fellowship 2027, a paid summer research programme in the USA for undergraduate students in science and engineering. Woods Hole Oceanographic In…",
+   "seen": "2026-12-14"
+  },
+  {
+   "title": "Acumen Green RISE West Africa Fellowship 2027 | How To Apply",
+   "link": "https://www.scholarshipregion.com/acumen-green-rise-west-africa-fellowship/",
+   "date": "2026-12-14",
+   "source": "Scholarship Region",
+   "official": false,
+   "ids": [],
+   "summary": "Applications are open for the Acumen Green RISE West Africa Fellowship 2027, a fully funded six-month leadership programme for entrepreneurs building Africa’s green economy. Run by Acumen with the Ma…",
+   "seen": "2026-12-14"
+  },
+  {
+   "title": "UNESCO Great Wall China Scholarship 2027 | Fully Funded",
+   "link": "https://www.scholarshipregion.com/unesco-great-wall-china-scholarship/",
+   "date": "2026-12-14",
+   "source": "Scholarship Region",
+   "official": false,
+   "ids": [],
+   "summary": "Applications for the 2027 UNESCO Great Wall China Scholarship have now opened for interested and qualified international candidates. The UNESCO Great Wall China Fellowship covers tuition fees for the…",
+   "seen": "2026-12-14"
+  },
+  {
+   "title": "International Priority Scholarship For Undergraduates and Postgraduates 2027 | Fully Funded",
+   "link": "https://www.scholarshipregion.com/international-priority-scholarship/",
+   "date": "2026-12-14",
+   "source": "Scholarship Region",
+   "official": false,
+   "ids": [],
+   "summary": "The International Priority Scholarship, also known as IPS, is an Undergraduate and Postgraduate Scholarship offered by Universitas Muhammadiyah Surakarta. The IPS Scholarship offers local and interna…",
+   "seen": "2026-12-14"
+  },
+  {
+   "title": "2027 Government of Brunei Darussalam Scholarship | Fully Funded",
+   "link": "https://www.scholarshipregion.com/government-brunei-darussalam-scholarship/",
+   "date": "2026-12-14",
+   "source": "Scholarship Region",
+   "official": false,
+   "ids": [],
+   "summary": "Government of Brunei Darussalam Scholarships is available for foreign students to study at the University of Brunei Darussalam [UBD], and several other world-class universities in Brunei. The Brunei …",
+   "seen": "2026-12-14"
+  },
+  {
+   "title": "Singapore A-STAR Graduate Scholarship 2027 | Fully Funded",
+   "link": "https://www.scholarshipregion.com/singapore-a-star-graduate-scholarship/",
+   "date": "2026-12-14",
+   "source": "Scholarship Region",
+   "official": false,
+   "ids": [],
+   "summary": "The A*STAR Graduate Academy is inviting applications for the A-STAR Graduate Scholarship 2027 from international students interested in studying in Singapore. The fully funded Singapore A-STAR Gradua…",
+   "seen": "2026-12-14"
+  },
+  {
+   "title": "Kye’s Climate Action Fund 2027 Grants: Apply for Up to $10,000 in Funding for Young Climate Scientists, Policy Advocates and Changemakers in the United States",
+   "link": "https://opportunitiesforyouth.org/2026/12/14/kyes-climate-action-fund-2027-grants-apply-for-up-to-10000-in-funding-for-young-climate-scientists-policy-advocates-and-changemakers-in-the-united-states/",
+   "date": "2026-12-14",
+   "source": "Opportunities for Youth",
+   "official": false,
+   "ids": [],
+   "summary": "Young people working to address climate change often have innovative research ideas, policy proposals and community-based initiatives but lack the financial resources to develop and implement them. A…",
+   "seen": "2026-12-14"
+  },
+  {
+   "title": "NOVA Fellows Program 2027: Apply for a $100,000 Game Development Grant, Industry Mentorship and Global Recognition",
+   "link": "https://opportunitiesforyouth.org/2026/12/14/nova-fellows-program-2027-apply-for-a-100000-game-development-grant-industry-mentorship-and-global-recognition/",
+   "date": "2026-12-14",
+   "source": "Opportunities for Youth",
+   "official": false,
+   "ids": [],
+   "summary": "Emerging game creators with an original vision now have an opportunity to turn their ideas into reality through the NOVA Fellows Program 2027, an international initiative of the Nova Games Foundation…",
+   "seen": "2026-12-14"
+  },
+  {
+   "title": "Copper Rose Zambia Youth Leadership Program 2027: Applications Open for Young Graduates | Fully Funded Training, Digital Skills and Six-Month Community Placement",
+   "link": "https://opportunitiesforyouth.org/2026/12/14/copper-rose-zambia-youth-leadership-program-2027-applications-open-for-young-graduates-fully-funded-training-digital-skills-and-six-month-community-placement/",
+   "date": "2026-12-14",
+   "source": "Opportunities for Youth",
+   "official": false,
+   "ids": [],
+   "summary": "Young graduates in Zambia have an opportunity to develop their leadership, digital, entrepreneurship, and community development skills through the Copper Rose Zambia Youth Leadership Program 2027. Th…",
+   "seen": "2026-12-14"
+  },
   {
    "title": "European Diplomacy Summit 2027 in Belgium (Fully Funded)",
    "link": "https://opportunitiescorners.com/european-diplomacy-summit-2027/",
@@ -1517,190 +1699,6 @@
    "ids": [],
    "summary": "Deadline: January 15, 2027 Applications are open for the SVRI Early Career Research Fellowships 2027. Too often, research on violence against women and violence against children in low- and middle-in…",
    "seen": "2026-12-04"
-  },
-  {
-   "title": "Commonwealth Shared Scholarship 2027 in UK (Fully Funded)",
-   "link": "https://opportunitiescorners.com/commonwealth-shared-scholarship-2027/",
-   "date": "2026-12-03",
-   "source": "Opportunities Corners",
-   "official": false,
-   "ids": [
-    "csc-masters"
-   ],
-   "summary": "Study in the UK on a Fully Funded Scholarship. Applications for the Commonwealth Shared Scholarship 2027/28 are open. The Commonwealth Shared Scholarship is jointly funded by the Commonwealth Scholar…",
-   "seen": "2026-12-04"
-  },
-  {
-   "title": "Fully Funded Ghent University Doctoral Scholarships 2027 for Global South Students in Belgium: 48-Month PhD Funding Opportunity",
-   "link": "https://opportunitiesforyouth.org/2026/12/03/fully-funded-ghent-university-doctoral-scholarships-2027-for-global-south-students-in-belgium-48-month-phd-funding-opportunity/",
-   "date": "2026-12-03",
-   "source": "Opportunities for Youth",
-   "official": false,
-   "ids": [],
-   "summary": "Ghent University in Belgium is inviting applications for its prestigious Special Research Fund (BOF) Doctoral Scholarships for Candidates from the Global South 2027. This competitive funding opportun…",
-   "seen": "2026-12-04"
-  },
-  {
-   "title": "Washington Center for Equitable Growth Announces $30,000 Research Grants for Early Career Scholars – Apply by January 25, 2027",
-   "link": "https://opportunitiesforyouth.org/2026/12/03/washington-center-for-equitable-growth-announces-30000-research-grants-for-early-career-scholars-apply-by-january-25-2027/",
-   "date": "2026-12-03",
-   "source": "Opportunities for Youth",
-   "official": false,
-   "ids": [],
-   "summary": "The Washington Center for Equitable Growth has announced its 2027 Early Career Research Grants, inviting eligible early career scholars at universities across the United States to apply for funding o…",
-   "seen": "2026-12-04"
-  },
-  {
-   "title": "University of Pisa Scholarship 2027 | Fully Funded",
-   "link": "https://www.scholarshipregion.com/university-of-pisa-scholarship/",
-   "date": "2026-12-03",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "The University of Pisa in Italy is accepting applications for the 2027/28 Master of Science in Exploration and Applied Geophysics from international students. Admitted students can apply for the full…",
-   "seen": "2026-12-05"
-  },
-  {
-   "title": "The Beit Trust Postgraduate Scholarships 2027/2028 for study in South Africa & the United Kingdom (Fully Funded)",
-   "link": "https://www.opportunitiesforafricans.com/beit-trust-postgraduate-scholarships-2027-2028/",
-   "date": "2026-12-02",
-   "source": "Opportunities for Africans",
-   "official": false,
-   "ids": [],
-   "summary": "Application Deadline: 12 February 2027. Applications are now open for the 2027/2028 Beit Trust Postgraduate Scholarships. Beit Trust Scholarships are for postgraduate study only. The next round of Be…",
-   "seen": "2026-12-03"
-  },
-  {
-   "title": "United Nations OHCHR Minorities Fellowship Program 2027 (Funded)",
-   "link": "https://opportunitydesk.org/2026/12/02/un-ohchr-minorities-fellowship-program-2027/",
-   "date": "2026-12-02",
-   "source": "Opportunity Desk",
-   "official": false,
-   "ids": [],
-   "summary": "Deadline: January 31, 2027 Applications are open for the UN OHCHR Minorities Fellowship Program 2027. Launched in 2005, the Minorities Fellowship Programme (MFP) is OHCHR’s most comprehensive trainin…",
-   "seen": "2026-12-03"
-  },
-  {
-   "title": "Royal Society Africa Prize 2027 (£15,000 grant)",
-   "link": "https://opportunitydesk.org/2026/12/02/royal-society-africa-prize-2027/",
-   "date": "2026-12-02",
-   "source": "Opportunity Desk",
-   "official": false,
-   "ids": [],
-   "summary": "Deadline: February 19, 2027 Nominations are open for the Royal Society Africa Prize 2027. The Africa Prize is awarded to scientists based in Africa who are making an innovative contribution to the bi…",
-   "seen": "2026-12-03"
-  },
-  {
-   "title": "Ghent University Special Research Fund – Doctoral Scholarships for Candidates from the Global South 2027",
-   "link": "https://opportunitydesk.org/2026/12/02/ghent-university-special-research-fund-doctoral-scholarships-for-candidates-from-the-global-south-2027/",
-   "date": "2026-12-02",
-   "source": "Opportunity Desk",
-   "official": false,
-   "ids": [],
-   "summary": "Deadline: February 9, 2027 Applications are open for the Ghent University Special Research Fund – Doctoral Scholarships for Candidates from the Global South 2027. With support from its “Special Resea…",
-   "seen": "2026-12-03"
-  },
-  {
-   "title": "TaiwanICDF International Higher Education Scholarship Program 2027 (Fully-funded)",
-   "link": "https://opportunitydesk.org/2026/12/02/taiwanicdf-international-higher-education-scholarship-program-2027/",
-   "date": "2026-12-02",
-   "source": "Opportunity Desk",
-   "official": false,
-   "ids": [],
-   "summary": "Deadline: March 15, 2027 Applications are open for the TaiwanICDF International Higher Education Scholarship Program 2027. The International Higher Education Scholarship Program, central to the Taiwa…",
-   "seen": "2026-12-03"
-  },
-  {
-   "title": "Aspire Coronation Trust Foundation Grant Cycle 2027",
-   "link": "https://opportunitydesk.org/2026/12/02/aspire-coronation-trust-foundation-grant-cycle-2027/",
-   "date": "2026-12-02",
-   "source": "Opportunity Desk",
-   "official": false,
-   "ids": [],
-   "summary": "Deadline: December 18, 2026 Applications are invited for the Aspire Coronation Trust Foundation Grant Cycle 2027. Aspire Coronation Trust Foundation is an award-winning organisation that addresses de…",
-   "seen": "2026-12-03"
-  },
-  {
-   "title": "Merck Innovation Cup Summer Camp 2027 in Germany (Fully Funded)",
-   "link": "https://opportunitiescorners.com/merck-innovation-cup-summer-camp-2027/",
-   "date": "2026-12-02",
-   "source": "Opportunities Corners",
-   "official": false,
-   "ids": [],
-   "summary": "Are you ready to join a Summer Camp in Frankfurt, Germany, in 2027? Applications are now open for the Merck Innovation Cup Summer Camp 2027. It is a Fully Funded competition for students from all aro…",
-   "seen": "2026-12-03"
-  },
-  {
-   "title": "2027 Institute for Law & AI (LawAI) Summer Fellowship USA | Fully Funded",
-   "link": "https://www.scholarshipregion.com/lawai-summer-fellowship-2027-usa/",
-   "date": "2026-12-02",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "The 2027 Institute for Law & AI (LawAI) Summer Fellowship (US) is a fully funded, 10-week paid research fellowship in Washington, DC for law students, academics and professionals interested in AI law…",
-   "seen": "2026-12-03"
-  },
-  {
-   "title": "University of Oxford Scholarship in Global Governance and Human Security 2027 | Fully Funded",
-   "link": "https://www.scholarshipregion.com/oxford-scholarship-in-global-governance/",
-   "date": "2026-12-02",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "The University of Oxford Nuffield College is delighted to offer a PhD/DPhil Scholarship in Global Governance and Human Security in the 1990s with effect from the 2027/28 academic year. The scholarshi…",
-   "seen": "2026-12-03"
-  },
-  {
-   "title": "2027 Khalifa University Graduate Scholarship in UAE | Fully Funded",
-   "link": "https://www.scholarshipregion.com/khalifa-university-graduate-scholarship/",
-   "date": "2026-12-02",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "Khalifa University Graduate Scholarship covers educational expenses including an attractive monthly stipend for postgraduate programs offered by the University. Khalifa University of Science and Tech…",
-   "seen": "2026-12-03"
-  },
-  {
-   "title": "Countries To Study in With the Erasmus Mundus Scholarship (2027)",
-   "link": "https://www.scholarshipregion.com/erasmus-mundus-scholarship/",
-   "date": "2026-12-02",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [
-    "erasmus"
-   ],
-   "summary": "The Erasmus Mundus Joint Masters(EMJM) Scholarship is a funding programme that allows international students to pursue master’s degrees through partnerships between universities in different countrie…",
-   "seen": "2026-12-03"
-  },
-  {
-   "title": "Mississippi State University Scholarship in USA 2027 | Fully Funded",
-   "link": "https://www.scholarshipregion.com/mississippi-state-university-scholarship/",
-   "date": "2026-12-02",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "The Mississippi State University Scholarship is a fully funded graduate research assistantship opportunity for domestic and international students to pursue a degree in the USA. The scholarship offer…",
-   "seen": "2026-12-03"
-  },
-  {
-   "title": "University of Manchester GREAT Scholarship in UK 2027 | How To Apply",
-   "link": "https://www.scholarshipregion.com/university-of-manchester-great-scholarship/",
-   "date": "2026-12-02",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "The University of Manchester, in partnership with the British Council and the GREAT Britain Campaign, has offered to award three GREAT Scholarships to international students. The University of Manche…",
-   "seen": "2026-12-03"
-  },
-  {
-   "title": "Philip Hans Franses Scholarship in Netherlands 2027 | How To Apply",
-   "link": "https://www.scholarshipregion.com/philip-hans-franses-scholarship/",
-   "date": "2026-12-02",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "The Erasmus School of Economics is welcoming applications from international students for the 2027 Philip Hans Franses Scholarship. The Philip Hans Franses Scholarship provides a partial tuition fee …",
-   "seen": "2026-12-03"
   }
  ]
 }
