@@ -3,14 +3,14 @@
   "ons-migration": {
    "blocked": false,
    "hashes": [],
-   "checked": "2026-11-30T19:07:57+00:00"
+   "checked": "2026-12-15T01:34:38+00:00"
   },
   "migration-observatory-uk": {
    "blocked": false,
    "hashes": [
     "d5d6455dcbbb8385"
    ],
-   "checked": "2026-11-30T19:07:58+00:00"
+   "checked": "2026-12-15T01:34:39+00:00"
   },
   "statcan-fogs": {
    "blocked": false,
@@ -30,14 +30,14 @@
     "47209baa606e7b5f",
     "e3e8d3e39cb8d558"
    ],
-   "checked": "2026-11-30T19:08:29+00:00"
+   "checked": "2026-12-15T01:35:11+00:00"
   },
   "abs-quickstats-nigeria": {
    "blocked": false,
    "hashes": [
     "c51dc5da22e37a5d"
    ],
-   "checked": "2026-11-30T19:08:31+00:00"
+   "checked": "2026-12-15T01:35:12+00:00"
   },
   "conapa": {
    "blocked": false,
@@ -65,7 +65,7 @@
     "27cf793d089e25f0",
     "bdd345153a3e3760"
    ],
-   "checked": "2026-11-30T19:08:33+00:00"
+   "checked": "2026-12-15T01:35:19+00:00"
   },
   "nigerians-in-qld": {
    "blocked": false,
@@ -84,7 +84,7 @@
     "f19014e37f6ce43b",
     "2c61dca9305b05aa"
    ],
-   "checked": "2026-11-30T19:08:35+00:00"
+   "checked": "2026-12-15T01:35:22+00:00"
   },
   "mpi-nigeria": {
    "blocked": false,
@@ -129,12 +129,12 @@
     "2bd430eb7d5e1baa",
     "0723a277dd5ca45b"
    ],
-   "checked": "2026-11-30T19:08:36+00:00"
+   "checked": "2026-12-15T01:35:22+00:00"
   },
   "countryeconomy-uae": {
    "blocked": false,
    "hashes": [],
-   "checked": "2026-11-30T19:08:37+00:00"
+   "checked": "2026-12-15T01:35:23+00:00"
   },
   "statehouse-ambassadors": {
    "blocked": false,
@@ -158,7 +158,7 @@
     "3214f091521f138c",
     "1246830ed2d7ecc5"
    ],
-   "checked": "2026-11-30T19:08:40+00:00"
+   "checked": "2026-12-15T01:35:29+00:00"
   },
   "nidcom-news": {
    "blocked": false,
@@ -186,17 +186,20 @@
     "473bb18f988eed9a",
     "e7201b7bba9cde74",
     "c8ff5e55078c7c6d",
+    "e8f7191e88951897",
+    "10d4978f45d4e88e",
     "8f02d0766a3a7a37",
     "57986caad7422ecc",
     "0d227301db5bb3a5",
-    "fc901aa9826e39fa",
-    "7406e3296ece6965",
     "2d52f32c09738402",
     "c2d0c4b593e94da2",
     "5125ac2422a8e8fc",
     "d87551994eac4b00",
+    "2d4c894feb9e54d4",
     "d61e79414bab754b",
+    "fc901aa9826e39fa",
     "da283f9ec31946f8",
+    "7406e3296ece6965",
     "d6559837d1640898",
     "e7caecd5e346c142",
     "81af254c64b86f16",
@@ -211,7 +214,7 @@
     "4dfdb93b9103448d",
     "d99bf6009b6f83a3"
    ],
-   "checked": "2026-11-30T19:08:41+00:00"
+   "checked": "2026-12-15T01:35:30+00:00"
   },
   "rpw-uk": {
    "blocked": false,
@@ -219,8 +222,7 @@
     "5adc7f2a45395afd",
     "48e1819c88e2056a"
    ],
-   "checked": "2026-11-23T18:04:31+00:00",
-   "error": "GET failed after 3 tries: https://remittanceprices.worldbank.org/corridor/united-kingdom/nigeria: HTTP Error 403: Forbidden"
+   "checked": "2026-12-15T01:35:31+00:00"
   },
   "rpw-us": {
    "blocked": false,
@@ -228,8 +230,7 @@
     "5adc7f2a45395afd",
     "48e1819c88e2056a"
    ],
-   "checked": "2026-11-23T18:04:32+00:00",
-   "error": "GET failed after 3 tries: https://remittanceprices.worldbank.org/corridor/united-states/nigeria: HTTP Error 403: Forbidden"
+   "checked": "2026-12-15T01:35:33+00:00"
   },
   "rpw-canada": {
    "blocked": false,
@@ -237,8 +238,7 @@
     "5adc7f2a45395afd",
     "48e1819c88e2056a"
    ],
-   "checked": "2026-11-23T18:04:32+00:00",
-   "error": "GET failed after 3 tries: https://remittanceprices.worldbank.org/corridor/canada/nigeria: HTTP Error 403: Forbidden"
+   "checked": "2026-12-15T01:35:33+00:00"
   },
   "rpw-germany": {
    "blocked": false,
@@ -246,8 +246,7 @@
     "5adc7f2a45395afd",
     "48e1819c88e2056a"
    ],
-   "checked": "2026-11-23T18:04:33+00:00",
-   "error": "GET failed after 3 tries: https://remittanceprices.worldbank.org/corridor/germany/nigeria: HTTP Error 403: Forbidden"
+   "checked": "2026-12-15T01:35:34+00:00"
   },
   "rpw-italy": {
    "blocked": false,
@@ -255,8 +254,7 @@
     "5adc7f2a45395afd",
     "48e1819c88e2056a"
    ],
-   "checked": "2026-11-23T18:04:34+00:00",
-   "error": "GET failed after 3 tries: https://remittanceprices.worldbank.org/corridor/italy/nigeria: HTTP Error 403: Forbidden"
+   "checked": "2026-12-15T01:35:37+00:00"
   },
   "rpw-spain": {
    "blocked": false,
@@ -264,8 +262,7 @@
     "5adc7f2a45395afd",
     "48e1819c88e2056a"
    ],
-   "checked": "2026-11-23T18:04:36+00:00",
-   "error": "GET failed after 3 tries: https://remittanceprices.worldbank.org/corridor/spain/nigeria: HTTP Error 403: Forbidden"
+   "checked": "2026-12-15T01:35:38+00:00"
   },
   "rpw-netherlands": {
    "blocked": false,
@@ -273,8 +270,7 @@
     "5adc7f2a45395afd",
     "48e1819c88e2056a"
    ],
-   "checked": "2026-11-23T18:04:36+00:00",
-   "error": "GET failed after 3 tries: https://remittanceprices.worldbank.org/corridor/netherlands/nigeria: HTTP Error 403: Forbidden"
+   "checked": "2026-12-15T01:35:39+00:00"
   },
   "rpw-ghana": {
    "blocked": false,
@@ -282,12 +278,11 @@
     "5adc7f2a45395afd",
     "48e1819c88e2056a"
    ],
-   "checked": "2026-11-23T18:04:37+00:00",
-   "error": "GET failed after 3 tries: https://remittanceprices.worldbank.org/corridor/ghana/nigeria: HTTP Error 403: Forbidden"
+   "checked": "2026-12-15T01:35:40+00:00"
   },
   "rpw-south-africa": {
    "blocked": false,
-   "error": "GET failed after 3 tries: https://remittanceprices.worldbank.org/corridor/south-africa/nigeria: HTTP Error 403: Forbidden"
+   "error": "GET failed after 3 tries: https://remittanceprices.worldbank.org/corridor/south-africa/nigeria: HTTP Error 500: Internal Server Error"
   },
   "site-ons": {
    "blocked": false,
@@ -296,12 +291,12 @@
   "site-abs": {
    "blocked": false,
    "urls": [],
-   "checked": "2026-11-30T19:13:45+00:00"
+   "checked": "2026-12-15T01:36:38+00:00"
   },
   "site-migration-observatory": {
    "blocked": false,
    "urls": [],
-   "checked": "2026-11-30T19:13:56+00:00"
+   "checked": "2026-12-15T01:36:49+00:00"
   },
   "site-intelpoint": {
    "blocked": false,
@@ -1069,7 +1064,7 @@
     "https://intelpoint.co/report/the-nigerian-insurance-industry/",
     "https://intelpoint.co/report/the-nigerian-workplace-report-2024/"
    ],
-   "checked": "2026-11-30T19:14:02+00:00"
+   "checked": "2026-12-15T01:36:56+00:00"
   },
   "site-canadavisa": {
    "blocked": false,
@@ -1078,12 +1073,12 @@
   "site-marketreporters": {
    "blocked": false,
    "urls": [],
-   "checked": "2026-11-30T19:14:33+00:00"
+   "checked": "2026-12-15T01:37:27+00:00"
   },
   "site-canadavisaexpert": {
    "blocked": false,
    "error": "GET failed after 2 tries: https://canadavisaexpert.com/sitemap.xml: <urlopen error timed out>"
   }
  },
- "checked": "2026-11-30T19:18:03+00:00"
+ "checked": "2026-12-15T01:40:57+00:00"
 }
