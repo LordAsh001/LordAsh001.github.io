@@ -9,7 +9,7 @@
   {
    "source": "Opportunity Desk",
    "ok": true,
-   "items": 6
+   "items": 4
   },
   {
    "source": "Opportunities Corners",
@@ -18,13 +18,13 @@
   },
   {
    "source": "Scholarship Region",
-   "ok": true,
-   "items": 8
+   "ok": false,
+   "error": "not well-formed (invalid token): line 1, column 119"
   },
   {
    "source": "Opportunities for Youth",
-   "ok": true,
-   "items": 5
+   "ok": false,
+   "error": "HTTP Error 403: Forbidden"
   },
   {
    "source": "Commonwealth Scholarship Commission",
@@ -56,6 +56,66 @@
   }
  ],
  "items": [
+  {
+   "title": "Richard C. Longworth Media Fellowships 2027 (up to $20,000)",
+   "link": "https://opportunitydesk.org/2026/12/16/richard-c-longworth-media-fellowships-2027/",
+   "date": "2026-12-16",
+   "source": "Opportunity Desk",
+   "official": false,
+   "ids": [],
+   "summary": "Deadline: February 1, 2027 Applications are open for the Richard C. Longworth Media Fellowships 2027. This grant aims to promote international reporting by Midwestern journalists. The Longworth Media…",
+   "seen": "2026-12-16"
+  },
+  {
+   "title": "Instituut Gak Fellowship at NIAS 2027-2028 (Stipend available)",
+   "link": "https://opportunitydesk.org/2026/12/16/instituut-gak-fellowship-at-nias-2027-2028/",
+   "date": "2026-12-16",
+   "source": "Opportunity Desk",
+   "official": false,
+   "ids": [],
+   "summary": "Deadline: January 4, 2027 Applications are open for the Instituut Gak Fellowship at NIAS 2027-2028. The fellowship allows researchers to concentrate fully on a topic in social security or labour mark…",
+   "seen": "2026-12-16"
+  },
+  {
+   "title": "Presidential Precinct Global Democracy Fellowship 2027 (Funded)",
+   "link": "https://opportunitydesk.org/2026/12/16/presidential-precinct-global-democracy-fellowship-2027/",
+   "date": "2026-12-16",
+   "source": "Opportunity Desk",
+   "official": false,
+   "ids": [],
+   "summary": "Deadline: January 8, 2027 Applications are invited for the Presidential Precinct Global Democracy Fellowship 2027. The Global Democracy Fellowship brings together leaders working to strengthen civil …",
+   "seen": "2026-12-16"
+  },
+  {
+   "title": "Little Big Fellowship 2027 for Nonprofit and Social Enterprise Leaders",
+   "link": "https://opportunitydesk.org/2026/12/16/little-big-fellowship-2027/",
+   "date": "2026-12-16",
+   "source": "Opportunity Desk",
+   "official": false,
+   "ids": [],
+   "summary": "Deadline: January 17, 2027 Are you leading a social impact organization in its early stages? Applications are open for the Little Big Fellowship 2027. Join this 8-month fellowship, February to Septem…",
+   "seen": "2026-12-16"
+  },
+  {
+   "title": "World Press Institute Fellowship 2027 in USA (Fully Funded)",
+   "link": "https://opportunitiescorners.com/world-press-institute-fellowship-2027/",
+   "date": "2026-12-16",
+   "source": "Opportunities Corners",
+   "official": false,
+   "ids": [],
+   "summary": "Applications are now open for the World Press Institute Fellowship 2027 in the USA. The fellowship invites professional journalists from all around the world to explore American media, culture, polit…",
+   "seen": "2026-12-16"
+  },
+  {
+   "title": "Aalto University Excellence Scholarship 2027 (Study in Finland)",
+   "link": "https://opportunitiescorners.com/aalto-university-excellence-scholarship/",
+   "date": "2026-12-16",
+   "source": "Opportunities Corners",
+   "official": false,
+   "ids": [],
+   "summary": "Applications are now open for the Aalto University Excellence Scholarship 2027 in Finland. International students worldwide can apply for admission to Aalto University’s two-year master’s degree prog…",
+   "seen": "2026-12-16"
+  },
   {
    "title": "The University of Global Health Equity (UGHE) Mastercard Foundation Scholars Program 2028 for African healthcare professionals (Fully Funded)",
    "link": "https://www.opportunitiesforafricans.com/the-university-of-global-health-equity-ughe-mastercard-foundation-scholars-program-2028/",
@@ -1638,68 +1698,6 @@
    "official": true,
    "ids": [],
    "summary": "MAGMa - project overview https://erasmus-plus.ec.europa.eu/projects/search/details/101081731",
-   "seen": "2026-12-05"
-  },
-  {
-   "title": "Cyberspace, Behaviour, and e-Therapy",
-   "link": "http://www.cyber-t.eu/",
-   "date": "2026-12-04",
-   "source": "Erasmus Mundus catalogue (EACEA)",
-   "official": true,
-   "ids": [],
-   "summary": "CYBER - Project overview https://erasmus-plus.ec.europa.eu/projects/search/details/101324944",
-   "seen": "2026-12-05"
-  },
-  {
-   "title": "Joint European Master Programme in Advanced Materials Science and Engineering",
-   "link": "https://www.eusmat.net/international-studies/master/amase/",
-   "date": "2026-12-04",
-   "source": "Erasmus Mundus catalogue (EACEA)",
-   "official": true,
-   "ids": [],
-   "summary": "AMASE - Project overview https://erasmus-plus.ec.europa.eu/projects/search/details/101324024",
-   "seen": "2026-12-05"
-  },
-  {
-   "title": "DW Akademie International Media Studies (IMS) Programme 2027 for media professionals to study in Germany (Scholarships Available)",
-   "link": "https://www.opportunitiesforafricans.com/dw-akademie-international-media-studies-ims-programme-2027-for-media-professionals/",
-   "date": "2026-12-04",
-   "source": "Opportunities for Africans",
-   "official": false,
-   "ids": [],
-   "summary": "Application Deadline: February 15, 2027. Applications are now open for the 2027 DW Akademie International Media Studies (IMS) Programme. The full-time, four-semester program offers an unparalleled mi…",
-   "seen": "2026-12-05"
-  },
-  {
-   "title": "The Nordic Africa Institute Claude Ake Visiting Chair Scholarship 2027 for African Researchers.",
-   "link": "https://www.opportunitiesforafricans.com/the-nordic-africa-institute-claude-ake-visiting-chair-scholarship-2027-for-african-researchers/",
-   "date": "2026-12-04",
-   "source": "Opportunities for Africans",
-   "official": false,
-   "ids": [],
-   "summary": "Application Deadline: 1 February 2027 Applications are now open for the 2027 Nordic Africa Institute Claude Ake Visiting Chair Scholarship. The Claude Ake Visiting Chair is designed for social scient…",
-   "seen": "2026-12-05"
-  },
-  {
-   "title": "Istanbul Photo Awards 2027 ($6,000 prize)",
-   "link": "https://opportunitydesk.org/2026/12/04/istanbul-photo-awards-2027/",
-   "date": "2026-12-04",
-   "source": "Opportunity Desk",
-   "official": false,
-   "ids": [],
-   "summary": "Deadline: January 28, 2027 Applications for the Istanbul Photo Awards 2027 are now open. The Istanbul Photo Awards is an international news photography contest organized by Anadolu Ajansı, global new…",
-   "seen": "2026-12-05"
-  },
-  {
-   "title": "NLNG Undergraduate Scholarship Scheme (UGSS) 2026/2027",
-   "link": "https://opportunitydesk.org/2026/12/04/nlng-undergraduate-scholarship-scheme-2026-2027/",
-   "date": "2026-12-04",
-   "source": "Opportunity Desk",
-   "official": false,
-   "ids": [
-    "nlng"
-   ],
-   "summary": "Deadline: December 31, 2026 Applications are open for the NLNG Undergraduate Scholarship Scheme (UGSS) 2026/2027. In keeping with its commitment to fostering education and human capital development, …",
    "seen": "2026-12-05"
   }
  ]
