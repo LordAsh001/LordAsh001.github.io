@@ -485,7 +485,7 @@
    "rows": 9405,
    "first": "2026-10-10",
    "last": "2026-12-17",
-   "bytes": 739594,
+   "bytes": 739484,
    "fields": [
     {
      "name": "issued",
@@ -617,5 +617,5 @@
   }
  ],
  "citation": "Amool, S. H. (2026). Nigeria Water Resources Atlas: data archive [Data set]. https://shagbaor.com/water-atlas/archive/",
- "generated": "2026-12-17T16:00Z"
+ "generated": "2026-12-17T20:48Z"
 }
