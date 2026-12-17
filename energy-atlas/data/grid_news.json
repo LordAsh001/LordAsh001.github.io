@@ -2,8 +2,15 @@
  "source": "GDELT 2.0 DOC API (news index)",
  "query": "(\"national grid\" OR \"power grid\") (collapse OR collapsed OR disturbance OR blackout) (Nigeria OR TCN OR NISO OR NERC)",
  "note": "Automatically collected headlines; not verified.",
- "checked": "2026-11-21T19:44:33+00:00",
+ "checked": "2026-12-17T13:42:24+00:00",
  "items": [
+  {
+   "title": "Nigeria restores most power after national grid collapse – Ghanamma . com",
+   "url": "https://www.ghanamma.com/2026/12/17/nigeria-restores-most-power-after-national-grid-collapse-2/",
+   "domain": "ghanamma.com",
+   "seen": "2026-12-17T10:00:00+00:00",
+   "status": "unverified"
+  },
   {
    "title": "Four transmission lines trip , NISO denies grid collapse",
    "url": "https://punchng.com/four-transmission-lines-trip-niso-denies-grid-collapse/",
