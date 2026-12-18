@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "sources": [
   {
    "source": "Opportunities for Africans",
@@ -9,7 +9,7 @@
   {
    "source": "Opportunity Desk",
    "ok": true,
-   "items": 3
+   "items": 5
   },
   {
    "source": "Opportunities Corners",
@@ -24,7 +24,7 @@
   {
    "source": "Opportunities for Youth",
    "ok": true,
-   "items": 4
+   "items": 7
   },
   {
    "source": "Commonwealth Scholarship Commission",
@@ -56,6 +56,86 @@
   }
  ],
  "items": [
+  {
+   "title": "WiDS Scholarship and CGAI Fellowship 2027",
+   "link": "https://opportunitydesk.org/2026/12/18/wids-scholarship-and-cgai-fellowship-2027/",
+   "date": "2026-12-18",
+   "source": "Opportunity Desk",
+   "official": false,
+   "ids": [],
+   "summary": "Deadline: December 31, 2026 Applications are open for the WiDS Scholarship and CGAI Fellowship 2027. The Annual WiDS Scholarship fund was established in 2006 with a mandate to encourage women to furt…",
+   "seen": "2026-12-18"
+  },
+  {
+   "title": "UNESCO-UNEVOC Global Awards for Innovation in TVET 2027",
+   "link": "https://opportunitydesk.org/2026/12/18/unesco-unevoc-global-awards-for-innovation-in-tvet-2027/",
+   "date": "2026-12-18",
+   "source": "Opportunity Desk",
+   "official": false,
+   "ids": [],
+   "summary": "Deadline: February 28, 2027 Applications are open for the UNESCO-UNEVOC Global Awards for Innovation in TVET 2027. UNESCO-UNEVOC launched the Global Awards for Innovation in TVET to celebrate outstan…",
+   "seen": "2026-12-18"
+  },
+  {
+   "title": "AILA International Fellowship 2027",
+   "link": "https://opportunitydesk.org/2026/12/18/aila-international-fellowship-2027/",
+   "date": "2026-12-18",
+   "source": "Opportunity Desk",
+   "official": false,
+   "ids": [],
+   "summary": "Deadline: January 11, 2027 Applications are open for the AILA International Fellowship 2027. The AILA International Fellowship immerses global leaders in an intensive and exciting week of conversatio…",
+   "seen": "2026-12-18"
+  },
+  {
+   "title": "Coasted Code STEM Educators Fellowship 2027",
+   "link": "https://opportunitydesk.org/2026/12/18/coasted-code-stem-educators-fellowship-2027/",
+   "date": "2026-12-18",
+   "source": "Opportunity Desk",
+   "official": false,
+   "ids": [],
+   "summary": "Deadline: Ongoing Applications are open for the Coasted Code STEM Educators Fellowship 2027. A fellowship for teachers and early-career educators who want to bring coding, AI and STEM into their scho…",
+   "seen": "2026-12-18"
+  },
+  {
+   "title": "UNESCO Prize for Global Citizenship Education 2027: Apply for a US$50,000 Global Award Recognising Outstanding Initiatives Promoting Peace, Equality and Inclusive Education",
+   "link": "https://opportunitiesforyouth.org/2026/12/18/unesco-prize-for-global-citizenship-education-2027-apply-for-a-us50000-global-award-recognising-outstanding-initiatives-promoting-peace-equality-and-inclusive-education/",
+   "date": "2026-12-18",
+   "source": "Opportunities for Youth",
+   "official": false,
+   "ids": [],
+   "summary": "The UNESCO Prize for Global Citizenship Education (GCED) 2027 is now open for applications and nominations, offering an important international opportunity for youth-led organisations, individuals, e…",
+   "seen": "2026-12-18"
+  },
+  {
+   "title": "St. Gallen Global Ideas Competition 2027: Win a Share of CHF 20,000 and Attend the Fully Funded 56th St. Gallen Symposium in Switzerland",
+   "link": "https://opportunitiesforyouth.org/2026/12/18/st-gallen-global-ideas-competition-2027-win-a-share-of-chf-20000-and-attend-the-fully-funded-56th-st-gallen-symposium-in-switzerland/",
+   "date": "2026-12-18",
+   "source": "Opportunities for Youth",
+   "official": false,
+   "ids": [],
+   "summary": "The St. Gallen Global Ideas Competition 2027 offers outstanding graduate and postgraduate students from around the world an opportunity to present innovative solutions to pressing global challenges, …",
+   "seen": "2026-12-18"
+  },
+  {
+   "title": "Bayes Business School PhD Scholarships and Studentships 2027: Fully Funded Research Opportunities in Accounting, Finance, Actuarial Science and Management",
+   "link": "https://opportunitiesforyouth.org/2026/12/18/bayes-business-school-phd-scholarships-and-studentships-2027-fully-funded-research-opportunities-in-accounting-finance-actuarial-science-and-management/",
+   "date": "2026-12-18",
+   "source": "Opportunities for Youth",
+   "official": false,
+   "ids": [],
+   "summary": "Are you an ambitious graduate looking to pursue a PhD in Accounting, Finance, Actuarial Science, or Management at a leading UK business school? Bayes Business School is inviting applications for its …",
+   "seen": "2026-12-18"
+  },
+  {
+   "title": "UNESCO Global Awards for Innovation in TVET 2027: Applications Open for Innovative Training Providers and Research Institutes Worldwide",
+   "link": "https://opportunitiesforyouth.org/2026/12/18/unesco-global-awards-for-innovation-in-tvet-2027-applications-open-for-innovative-training-providers-and-research-institutes-worldwide/",
+   "date": "2026-12-18",
+   "source": "Opportunities for Youth",
+   "official": false,
+   "ids": [],
+   "summary": "Celebrating Innovation, Inclusion and Sustainability in Technical and Vocational Education and Training Technical and Vocational Education and Training (TVET) plays a critical role in preparing indiv…",
+   "seen": "2026-12-18"
+  },
   {
    "title": "AIM Safety Fellowship 2027",
    "link": "https://opportunitydesk.org/2026/12/17/aim-safety-fellowship-2027/",
@@ -135,6 +215,120 @@
    "ids": [],
    "summary": "The German Institute for Global and Area Studies (GIGA) is inviting applications for its 2027 Endowment Fellowship at the GIGA Institute for Latin American Studies (ILAS) in Hamburg, Germany. The fel…",
    "seen": "2026-12-17"
+  },
+  {
+   "title": "University of Rochester Summer Program 2027 USA (Fully Funded)",
+   "link": "https://opportunitiescorners.com/university-of-rochester-summer-program-2027/",
+   "date": "2026-12-17",
+   "source": "Opportunities Corners",
+   "official": false,
+   "ids": [],
+   "summary": "Applications are now open for the University of Rochester International Student Summer Research Program 2027. This fully funded summer research program offers undergraduate and master’s students from…",
+   "seen": "2026-12-18"
+  },
+  {
+   "title": "African STARS ATT Fellowship 2027 in South Africa | How To Apply",
+   "link": "https://www.scholarshipregion.com/african-stars-att-fellowship/",
+   "date": "2026-12-17",
+   "source": "Scholarship Region",
+   "official": false,
+   "ids": [],
+   "summary": "The African STARS ATT Fellowship is a fully funded training programme for early-career African scientists in genomics, diagnostics, biotechnology and vaccine development. Fellows spend 4 to 6 months …",
+   "seen": "2026-12-18"
+  },
+  {
+   "title": "EDHEC Financial Engineering Scholarships 2027 in France | How To Apply",
+   "link": "https://www.scholarshipregion.com/edhec-financial-engineering-scholarships/",
+   "date": "2026-12-17",
+   "source": "Scholarship Region",
+   "official": false,
+   "ids": [],
+   "summary": "The EDHEC Financial Engineering Scholarships give international students up to 60% off tuition on EDHEC Business School’s MSc in Financial Engineering in France. With tuition at €33,400, the top awar…",
+   "seen": "2026-12-18"
+  },
+  {
+   "title": "EREF Scholarships 2027 for International Students | How To Apply",
+   "link": "https://www.scholarshipregion.com/eref-scholarships/",
+   "date": "2026-12-17",
+   "source": "Scholarship Region",
+   "official": false,
+   "ids": [],
+   "summary": "The EREF Scholarships give master’s and PhD students up to $16,000 every year to support research in solid waste management. The awards are offered by the Environmental Research & Education Foundatio…",
+   "seen": "2026-12-18"
+  },
+  {
+   "title": "Erasmus Mundus STEPS Scholarship 2027 in Europe | Fully Funded",
+   "link": "https://www.scholarshipregion.com/erasmus-mundus-steps-scholarship/",
+   "date": "2026-12-17",
+   "source": "Scholarship Region",
+   "official": false,
+   "ids": [
+    "erasmus"
+   ],
+   "summary": "The Erasmus Mundus STEPS Scholarship is a fully funded award for the Erasmus Mundus Joint Master in Sustainable Transportation and Electric Power Systems. Scholars study for two years across Spain, G…",
+   "seen": "2026-12-18"
+  },
+  {
+   "title": "University of Glasgow STEM Scholarship 2027 in UK | How To Apply",
+   "link": "https://www.scholarshipregion.com/glasgow-stem-scholarship/",
+   "date": "2026-12-17",
+   "source": "Scholarship Region",
+   "official": false,
+   "ids": [],
+   "summary": "The University of Glasgow STEM Scholarship (STEM in Scotland Award) gives international undergraduates a stipend of up to £40,000 to study a STEM degree in Scotland. Winners receive £10,000 every yea…",
+   "seen": "2026-12-18"
+  },
+  {
+   "title": "Dalhousie University Killam Doctoral Scholarship in Canada | $42,000 Award",
+   "link": "https://www.scholarshipregion.com/dalhousie-university-killam-doctoral-scholarship/",
+   "date": "2026-12-17",
+   "source": "Scholarship Region",
+   "official": false,
+   "ids": [],
+   "summary": "Dalhousie University is welcoming applications for Canadian or international students to pursue doctoral degrees in Canada. The Dalhousie University Killam Doctoral Scholarship offers up to $42,000 p…",
+   "seen": "2026-12-18"
+  },
+  {
+   "title": "5 Universities in Türkiye Offering English-Taught Programmes with Scholarship Opportunities (2027)",
+   "link": "https://www.scholarshipregion.com/universities-in-turkiye-offering-english-taught-programmes/",
+   "date": "2026-12-17",
+   "source": "Scholarship Region",
+   "official": false,
+   "ids": [
+    "turkiye"
+   ],
+   "summary": "Türkiye is attracting considerable interest from international students seeking university education and scholarship opportunities. In 2024, the country’s government-funded Türkiye Scholarships progr…",
+   "seen": "2026-12-18"
+  },
+  {
+   "title": "Davis-Putter Scholarship 2027: Grants of Up to $15,000 for Student Activists and Social Justice Organisers",
+   "link": "https://opportunitiesforyouth.org/2026/12/17/davis-putter-scholarship-2027-grants-of-up-to-15000-for-student-activists-and-social-justice-organisers/",
+   "date": "2026-12-17",
+   "source": "Opportunities for Youth",
+   "official": false,
+   "ids": [],
+   "summary": "Are you a student actively involved in movements for social change, liberation, self-determination, and social or economic justice? The Davis-Putter Scholarship Fund provides need-based financial sup…",
+   "seen": "2026-12-18"
+  },
+  {
+   "title": "Columbia Climate School Global Impact Lab Accelerator 2027: Apply for Up to $50,000 in Grant Funding to Develop Innovative Climate and Sustainability Solutions",
+   "link": "https://opportunitiesforyouth.org/2026/12/17/columbia-climate-school-global-impact-lab-accelerator-2027-apply-for-up-to-50000-in-grant-funding-to-develop-innovative-climate-and-sustainability-solutions/",
+   "date": "2026-12-17",
+   "source": "Opportunities for Youth",
+   "official": false,
+   "ids": [],
+   "summary": "Overview: Columbia University Opens Applications for the Global Impact Lab Accelerator Fall 2027 Are you a researcher, entrepreneur, startup founder, nonprofit leader, or impact-driven professional w…",
+   "seen": "2026-12-18"
+  },
+  {
+   "title": "AILA International Fellowship 2027: Join a Global Network of Leaders for an Intensive Executive Leadership Programme at CSIS in Washington, D.C.",
+   "link": "https://opportunitiesforyouth.org/2026/12/17/aila-international-fellowship-2027-join-a-global-network-of-leaders-for-an-intensive-executive-leadership-programme-at-csis-in-washington-d-c/",
+   "date": "2026-12-17",
+   "source": "Opportunities for Youth",
+   "official": false,
+   "ids": [],
+   "summary": "Are you an accomplished professional, emerging entrepreneur, or aspiring global leader looking to strengthen your leadership capabilities and make a meaningful impact on today’s complex international…",
+   "seen": "2026-12-18"
   },
   {
    "title": "Stipendium Hungaricum Scholarship 2027/2028 Academic Year",
@@ -1507,202 +1701,6 @@
    "ids": [],
    "summary": "British Council GREAT Scholarships offer students from 18 countries the opportunity to pursue their dream courses in the United Kingdom. In the 2027-28 academic year, over 150 scholarships are offere…",
    "seen": "2026-12-08"
-  },
-  {
-   "title": "IsDB Scholarship Program 2027 (Islamic Development Bank) | Fully Funded",
-   "link": "https://www.scholarshipregion.com/isdb-scholarship-program/",
-   "date": "2026-12-08",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "The Islamic Development Bank is pleased to announce the commencement of the 2027-28 IsDB Scholarship Program for interested and qualified international students in member countries worldwide. The IsD…",
-   "seen": "2026-12-08"
-  },
-  {
-   "title": "OpenAI Foundation Fellowship 2027 (Nigeria and Beyond) | How To Apply",
-   "link": "https://www.scholarshipregion.com/openai-foundation-fellowship/",
-   "date": "2026-12-08",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "Applications are now open for the OpenAI Foundation Fellowship 2027, a paid two-year placement for software engineers who want to use AI to serve communities. Fellows work full-time inside nonprofits…",
-   "seen": "2026-12-08"
-  },
-  {
-   "title": "China University of Mining and Technology Scholarship for Masters and PhD 2027 | Fully Funded",
-   "link": "https://www.scholarshipregion.com/china-university-of-mining-technology-scholarship/",
-   "date": "2026-12-08",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "Applications are now open for the China University of Mining and Technology Scholarship 2027, a fully funded Chinese Government (CSC) Scholarship for Master’s and PhD students in Xuzhou, China. Winne…",
-   "seen": "2026-12-09"
-  },
-  {
-   "title": "Erasmus Mundus Master of Science in HVDC and Converter-based Power Systems Engineering",
-   "link": "https://www.dcmaps.eu/",
-   "date": "2026-12-07",
-   "source": "Erasmus Mundus catalogue (EACEA)",
-   "official": true,
-   "ids": [
-    "erasmus"
-   ],
-   "summary": "DCMAPS - Project overview https://erasmus-plus.ec.europa.eu/projects/search/details/101325330",
-   "seen": "2026-12-07"
-  },
-  {
-   "title": "Economic policies for new global cooperation and alliances",
-   "link": "https://www.global-coop.eu/",
-   "date": "2026-12-07",
-   "source": "Erasmus Mundus catalogue (EACEA)",
-   "official": true,
-   "ids": [],
-   "summary": "GLOBAL COOP - Project overview https://erasmus-plus.ec.europa.eu/projects/search/details/101324227",
-   "seen": "2026-12-07"
-  },
-  {
-   "title": "Islamic Development Bank (IsDB) Undergraduate, Masters & PhD Scholarship Programme 2027/2028 (Fully Funded)",
-   "link": "https://www.opportunitiesforafricans.com/islamic-development-bank-isdb-undergraduate-masters-phd-scholarship-programme-2027-2028/",
-   "date": "2026-12-07",
-   "source": "Opportunities for Africans",
-   "official": false,
-   "ids": [],
-   "summary": "Application Deadline: January 8, 2027 Applications are now open for the 2027/2028 Islamic Development Bank (IsDB) Undergraduate, Masters & PhD Scholarship Programme. The Islamic Development Bank (IsD…",
-   "seen": "2026-12-07"
-  },
-  {
-   "title": "Cambridge Digital Minds Fellowship 2027 (Funded)",
-   "link": "https://opportunitydesk.org/2026/12/07/cambridge-digital-minds-fellowship-2027/",
-   "date": "2026-12-07",
-   "source": "Opportunity Desk",
-   "official": false,
-   "ids": [],
-   "summary": "Deadline: January 31, 2027 Applications are open for the Cambridge Digital Minds Fellowship 2027. Cambridge Digital Minds is a research group at the University of Cambridge, led by Lucius Caviola. Th…",
-   "seen": "2026-12-07"
-  },
-  {
-   "title": "OpenAI Foundation Fellowship 2027",
-   "link": "https://opportunitydesk.org/2026/12/07/openai-foundation-fellowship-2027/",
-   "date": "2026-12-07",
-   "source": "Opportunity Desk",
-   "official": false,
-   "ids": [],
-   "summary": "Deadline: January 6, 2027 Applications for the OpenAI Foundation Fellowship 2027 are now open. The OpenAI Foundation Fellowship is a selective, two-year paid Fellowship connecting engineers with lead…",
-   "seen": "2026-12-07"
-  },
-  {
-   "title": "KINDLING Global Summit 2027 in Malaysia (Fully Funded)",
-   "link": "https://opportunitiescorners.com/kindling-global-summit-2027/",
-   "date": "2026-12-07",
-   "source": "Opportunities Corners",
-   "official": false,
-   "ids": [],
-   "summary": "Applications are now open for the KINDLING Global Summit 2027 in Malaysia. The summit will bring together 100 young leaders, emerging entrepreneurs, university students, community changemakers, and a…",
-   "seen": "2026-12-07"
-  },
-  {
-   "title": "Claude Ake Visiting Chair Fellowship in Sweden for Senior African Social Scientists 2027 | Step-by-Step",
-   "link": "https://www.scholarshipregion.com/claude-ake-visiting-chair-fellowship/",
-   "date": "2026-12-07",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "Applications are now open for the Claude Ake Visiting Chair Fellowship 2027, a fully funded three-month research stay in Sweden for senior social scientists at African universities. The fellowship is…",
-   "seen": "2026-12-07"
-  },
-  {
-   "title": "China Youth Summit 2027 for International Students | How To Apply",
-   "link": "https://www.scholarshipregion.com/china-youth-summit/",
-   "date": "2026-12-07",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "Applications are now open for the China Youth Summit 2027, an international youth programme and Innovative Project Competition taking place in Shenzhen, China. Selected Fully Funded delegates have th…",
-   "seen": "2026-12-07"
-  },
-  {
-   "title": "UGHE Mastercard Foundation Scholarship For Africans 2027 | Fully Funded",
-   "link": "https://www.scholarshipregion.com/ughe-mastercard-foundation-scholarship/",
-   "date": "2026-12-07",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [
-    "mastercard"
-   ],
-   "summary": "The Mastercard Foundation Scholars Program has partnered with the University of Global Health Equity to offer scholarships for African students. The fully funded UGHE Mastercard Foundation Scholarshi…",
-   "seen": "2026-12-07"
-  },
-  {
-   "title": "University of Rochester Summer Research Program in USA 2027 (Undergraduates & Master’s) | Fully Funded",
-   "link": "https://www.scholarshipregion.com/rochester-summer-research-program/",
-   "date": "2026-12-07",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "The University of Rochester in USA is inviting applications from international students for the 2027 Rochester Summer Research Program. The University of Rochester International Student Summer Resear…",
-   "seen": "2026-12-07"
-  },
-  {
-   "title": "Imperial College London GREAT Scholarship in UK 2027 | How To Apply",
-   "link": "https://www.scholarshipregion.com/imperial-college-london-great-scholarship/",
-   "date": "2026-12-07",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "Imperial College London (ICL) in the UK has announced applications for the 2027 GREAT Scholarships to study at the institution. The ICL GREAT Scholarship offers £15,000 to selected international stud…",
-   "seen": "2026-12-07"
-  },
-  {
-   "title": "Erasmus Mundus Scholarship for International Students 2027 (IMSOGLO) | Fully Funded",
-   "link": "https://www.scholarshipregion.com/imsoglo-erasmus-mundus-scholarship/",
-   "date": "2026-12-07",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [
-    "erasmus"
-   ],
-   "summary": "Applications are open for the IMSOGLO Erasmus Mundus Scholarship for the 2027 intake of the International Master of Science in Soils and Global Change. The fully funded scholarship pays €1,400 every …",
-   "seen": "2026-12-07"
-  },
-  {
-   "title": "University of Guelph Entrance Scholarship in Canada (Franco Vaccarino President’s Award) 2027 | Step-by-Step Process",
-   "link": "https://www.scholarshipregion.com/university-of-guelph-entrance-scholarship/",
-   "date": "2026-12-07",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "The University of Guelph Entrance Scholarship provides a $42,500 financial support, a summer research assistantship position, and guaranteed first-choice residence for selected candidates. The schola…",
-   "seen": "2026-12-07"
-  },
-  {
-   "title": "University of Galway Government of Ireland PhD Scholarships 2027: Fully Funded Doctoral Scholarships in Ireland with €25,000 Annual Stipend, Full Tuition Fee Waiver and Research F…",
-   "link": "https://opportunitiesforyouth.org/2026/12/07/university-of-galway-government-of-ireland-phd-scholarships-2027-fully-funded-doctoral-scholarships-in-ireland-with-e25000-annual-stipend-full-tuition-fee-waiver-and-research-funding/",
-   "date": "2026-12-07",
-   "source": "Opportunities for Youth",
-   "official": false,
-   "ids": [],
-   "summary": "The University of Galway Government of Ireland Scholarships 2027 offer an exceptional opportunity for outstanding domestic and international graduates to pursue a fully funded PhD in Ireland. Funded …",
-   "seen": "2026-12-07"
-  },
-  {
-   "title": "IsDB Scholarships 2027–2028: Fully Funded Undergraduate, Master’s, PhD and Postdoctoral Opportunities for International Students",
-   "link": "https://opportunitiesforyouth.org/2026/12/07/isdb-scholarships-2027-2028-fully-funded-undergraduate-masters-phd-and-postdoctoral-opportunities-for-international-students/",
-   "date": "2026-12-07",
-   "source": "Opportunities for Youth",
-   "official": false,
-   "ids": [],
-   "summary": "The Islamic Development Bank (IsDB) has opened applications for its 2027–2028 Scholarship Programmes, offering educational funding opportunities to academically talented students, researchers and sch…",
-   "seen": "2026-12-07"
-  },
-  {
-   "title": "OpenAI Foundation Fellowship: A Paid Two-Year Opportunity for AI Engineers to Build Technology That Improves Lives",
-   "link": "https://opportunitiesforyouth.org/2026/12/07/openai-foundation-fellowship-a-paid-two-year-opportunity-for-ai-engineers-to-build-technology-that-improves-lives/",
-   "date": "2026-12-07",
-   "source": "Opportunities for Youth",
-   "official": false,
-   "ids": [],
-   "summary": "Are you a software engineer or AI professional looking to use your technical skills to solve real-world challenges and make a meaningful contribution to society? The OpenAI Foundation Fellowship offe…",
-   "seen": "2026-12-07"
   }
  ]
 }
