@@ -814,6 +814,59 @@ collections:
           widget: text
           required: false
           hint: 'Formatting: `**bold**`, `*italic*`, `[link text](https://…)`. Leave a blank line between paragraphs.'
+      - name: poems
+        label: Poems (Off the Clock)
+        summary: '{{heading}}'
+        fields:
+        - *id002
+        - *id003
+        - *id004
+        - *id005
+        - *id006
+        - *id007
+        - name: lede
+          label: Large opening sentence
+          widget: text
+          required: false
+        - name: groups
+          label: Groups
+          widget: list
+          fields:
+          - name: title
+            label: Group title (e.g. Poems)
+            widget: string
+          - name: collection
+            label: Collection label shown on each poem
+            widget: string
+            required: false
+          - name: items
+            label: Poems
+            widget: list
+            summary: '{{title}}'
+            fields:
+            - name: title
+              label: Title
+              widget: string
+            - name: year
+              label: Year
+              widget: string
+              required: false
+            - name: text
+              label: Poem text
+              widget: text
+              hint: One line per line of the poem. Leave a blank line between stanzas.
+            - name: image
+              label: Poem image (optional)
+              widget: image
+              required: false
+            - name: hidden
+              label: Hide
+              widget: boolean
+              required: false
+        - name: note
+          label: Note under the poems
+          widget: text
+          required: false
       - name: resources
         label: Open resources (tool cards with group, audience and search filters)
         summary: '{{heading}}'
