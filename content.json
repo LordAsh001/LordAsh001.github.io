@@ -1908,6 +1908,13 @@
           "collection": "The Ash Remembers (TAR)",
           "items": [
             {
+              "title": "I Am Not Myself",
+              "year": "2026",
+              "image": "/images/poem-i-am-not-myself.png",
+              "hidden": false,
+              "text": "Did you see the child I was, wide-eyed and whole?\nI traded that innocence to the world.\n\nDo you know the real me?\nI keep it folded, far from the world.\n\nDo you know how I feel?\nI bury it beneath a smile for the world.\n\nDo you know what I think?\nI swallow every word before the world.\n\nHow, then, am I living?\nBy being, every day, what I am not."
+            },
+            {
               "title": "Do Not Charge Me",
               "year": "2026",
               "image": "/images/poem-do-not-charge-me.png",
