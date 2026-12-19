@@ -1908,6 +1908,13 @@
           "collection": "The Ash Remembers (TAR)",
           "items": [
             {
+              "title": "Nowhere to Go",
+              "year": "2026",
+              "image": "/images/poem-nowhere-to-go.png",
+              "hidden": false,
+              "text": "In the home where I am born,\nOne child is held above another.\n\nWithin the walls, at every meal,\nOne voice is heard above another.\n\nI step outside the door and see\nOne tongue held high above another.\n\nI cross the border, and I find\nOne flag is raised above another.\n\nI sail as far as oceans run:\nOne skin is ranked above another.\n\nOn every shore where altars stand,\nOne prayer is placed above another.\n\nI search the world for level ground,\nAnd find I, too, prefer one over another."
+            },
+            {
               "title": "I Am Not Myself",
               "year": "2026",
               "image": "/images/poem-i-am-not-myself.png",
