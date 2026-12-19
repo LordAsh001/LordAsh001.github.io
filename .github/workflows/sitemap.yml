@@ -39,7 +39,8 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A sitemap.xml feed.xml assets/sections.json images/w
           for d in $(python -c "import json;print(' '.join(json.load(open('assets/sections.json'))))"); do git add -A "$d"; done
+          if [ -f assets/redirects.json ]; then for d in $(python -c "import json;print(' '.join(json.load(open('assets/redirects.json'))))"); do git add -A "$d"; done; git add assets/redirects.json; fi
           if ! git diff --cached --quiet; then
             git commit -m "Build section pages, feed, images and sitemap ($(date -u +%Y-%m-%d))"
-            for i in 1 2 3; do git pull --rebase --quiet && git push --quiet && break || sleep 10; done
+            for i in 1 2 3; do git pull --rebase --autostash --quiet && git push --quiet && break || sleep 10; done
           fi
