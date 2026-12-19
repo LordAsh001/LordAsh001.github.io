@@ -85,8 +85,9 @@ p{margin:0}
 .top .wrap{display:flex;align-items:center;gap:24px;min-height:60px}
 .mark{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--serif);font-size:20px;white-space:nowrap}
 .mark i{width:14px;height:14px;border-radius:50%;background:radial-gradient(circle at 35% 35%,var(--ochre-2),var(--ochre));box-shadow:5px -4px 0 -3px var(--ochre),-5px 4px 0 -4px var(--accent)}
-.nav{margin-left:auto;display:flex;gap:22px;overflow-x:auto;scrollbar-width:none}
+.nav{margin-left:auto;display:flex;gap:18px;overflow-x:auto;scrollbar-width:none}
 @media (max-width:1500px){.nav{gap:15px}.nav a b{display:none}}
+@media (max-width:1440px) and (min-width:641px){.nav{gap:11px}}
 .nav::-webkit-scrollbar{display:none}
 .nav a{text-decoration:none;font-size:14px;color:var(--muted);white-space:nowrap;padding-block:6px}
 .nav a:hover,.nav a.on{color:var(--ink)}
@@ -445,6 +446,17 @@ footer{align-items:center}
 .nl-msg.ok{color:var(--accent)}.nl-msg.err{color:var(--ochre-ink)}
 .glance .nl{margin-top:16px;padding:14px 16px}
 .pub-sum{margin:10px 0 0;font-size:16px;line-height:1.6;max-width:72ch}
+/* Off the Clock: poems in the TAR style (white page, black Arial) */
+.poem-gh{font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:400;margin:28px 0 12px}
+.poems{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:22px;align-items:start}
+.poem{background:#fff;color:#111;border:1px solid var(--rule);border-radius:4px;padding:30px 30px 24px;font-family:Arial,Helvetica,sans-serif}
+.poem-col{display:block;font-size:13px;color:#555}
+.poem h4{font:700 26px/1.15 Arial,Helvetica,sans-serif;margin:10px 0 18px;color:#111}
+.poem-text p{margin:0 0 14px;font-size:17px;line-height:1.6;color:#111}
+.poem-text span{display:block;padding-left:1.2em;text-indent:-1.2em}
+@media (max-width:640px){.poem{padding:22px 20px 20px}.poem h4{font-size:23px}}
+.poem-sig{margin:20px 0 0;font-size:15px;color:#111}
+.poem .poem-img{margin-top:16px;color:#111;border-color:#ccc}
 /* speaker / press kit */
 .kit{margin-top:48px;border-top:1px solid var(--rule);padding-top:28px}
 .kit>h3{font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:400}
@@ -1101,6 +1113,19 @@ window.initSim=function(){
     return '<div>'+lede(s)+'<div class="quotes" style="--n:'+Math.min(q.length,2)+'">'+q.map(function(t){
       return '<figure class="quote"><blockquote>'+inline(t.quote)+'</blockquote><figcaption>'+(t.photo?'<img src="'+esc(safeUrl(t.photo))+'" alt="" loading="lazy">':'')+'<span><b>'+esc(t.name)+'</b>'+esc(t.role||'')+'</span></figcaption></figure>';
     }).join('')+'</div></div>';
+  };
+  R.poems=function(s){
+    var h='<div>'+lede(s);
+    visible(s.groups).forEach(function(g){
+      h+='<div class="poem-group"><h3 class="poem-gh">'+esc(g.title||'Poems')+'</h3><div class="poems">'+visible(g.items).map(function(p){
+        var stanzas=String(p.text||'').replace(/\r/g,'').split(/\n\s*\n/).map(function(st){return '<p>'+st.split('\n').map(function(l){return '<span>'+esc(l)+'</span>';}).join('')+'</p>';}).join('');
+        return '<article class="poem" aria-label="Poem: '+esc(p.title)+'">'+(g.collection?'<span class="poem-col">'+esc(g.collection)+'</span>':'')+
+          '<h4>'+esc(p.title)+'</h4><div class="poem-text">'+stanzas+'</div><p class="poem-sig">— Ash'+(p.year?' ('+esc(p.year)+')':'')+'</p>'+
+          (p.image?'<a class="mini poem-img" href="'+esc(safeUrl(p.image))+'" target="_blank" rel="noopener">View as image</a>':'')+'</article>';
+      }).join('')+'</div></div>';
+    });
+    if(s.note) h+='<div class="md" style="margin-top:22px;font-size:14.5px;color:var(--muted);max-width:70ch">'+md(s.note)+'</div>';
+    return h+'</div>';
   };
   R.links=function(s){
     var items=visible(s.items);

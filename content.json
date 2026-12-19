@@ -1885,6 +1885,39 @@
           "extra_label": ""
         }
       ]
+    },
+    {
+      "type": "poems",
+      "heading": "Off the Clock",
+      "nav_label": "Off the Clock",
+      "id": "off-the-clock",
+      "show": true,
+      "numbered": true,
+      "subtitle": "What I make away from the lab.",
+      "lede": "Poems I write as Ash, gathered under the title *The Ash Remembers*.",
+      "groups": [
+        {
+          "title": "Poems",
+          "collection": "The Ash Remembers (TAR)",
+          "items": [
+            {
+              "title": "Do Not Charge Me",
+              "year": "2026",
+              "image": "/images/poem-do-not-charge-me.png",
+              "hidden": false,
+              "text": "Do not hand me another’s bill;\nMy own sins fill my ledger still.\n\nPerhaps another pays for mine,\nAs I pay theirs, line by line.\n\nThen are we not all owing too,\nSince none is perfect, me or you?\n\nI have not charged you for another’s sin,\nSo let no other’s debt be written in.\n\nLet’s start again on a clean slate.\nDo not charge me."
+            },
+            {
+              "title": "If Only I Knew Tomorrow from Today",
+              "year": "2026",
+              "image": "/images/poem-if-only-i-knew-tomorrow-from-today.png",
+              "hidden": false,
+              "text": "If only I knew tomorrow from today,\nI would have been kinder along the way.\nI would not have turned a friend away,\nThinking tomorrow would bring someone better to stay.\n\nI would not have laughed at the paths others chose,\nFor my path made me no better than those.\n\nI would have loved those who loved me that day,\nFor love I saved for tomorrow was gone before the day.\n\nHow could I know tomorrow is not always better than today?\nI cannot know, so I will make the best of today,\nAnd leave tomorrow no regret to pay."
+            }
+          ]
+        }
+      ],
+      "note": "Poems © 2026 Shagbaor Hycent Amool. All rights reserved. They are not covered by the open licences on this website."
     }
   ],
   "contact": {
