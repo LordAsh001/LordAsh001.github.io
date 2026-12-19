@@ -247,7 +247,8 @@ collections:
       widget: list
       collapsed: true
       types:
-      - name: research
+      - &t_research
+        name: research
         label: Research feature (text, diagram, cards)
         summary: '{{heading}}'
         fields:
@@ -405,7 +406,8 @@ collections:
               max: 17
             hint: Coloured SDG badges appear on the card. Leave empty to hide.
           - *id001
-      - name: timeline
+      - &t_timeline
+        name: timeline
         label: Timeline
         summary: '{{heading}}'
         fields:
@@ -448,7 +450,8 @@ collections:
             default: false
           - *id001
           hint: Newest first. Drag to reorder.
-      - name: projects
+      - &t_projects
+        name: projects
         label: Projects & ventures (cards)
         summary: '{{heading}}'
         fields:
@@ -551,7 +554,8 @@ collections:
               max: 17
             hint: Coloured SDG badges appear on the card. Leave empty to hide.
           - *id001
-      - name: columns
+      - &t_columns
+        name: columns
         label: Columns (teaching, talks)
         summary: '{{heading}}'
         fields:
@@ -627,7 +631,8 @@ collections:
               required: false
             - *id001
           hint: Up to three columns.
-      - name: table
+      - &t_table
+        name: table
         label: Table + skill lists
         summary: '{{heading}}'
         fields:
@@ -718,7 +723,8 @@ collections:
               label: Item
               widget: string
           hint: Remove all to hide.
-      - name: links
+      - &t_links
+        name: links
         label: List of links (writing, media)
         summary: '{{heading}}'
         fields:
@@ -794,7 +800,8 @@ collections:
             widget: string
             required: false
           - *id001
-      - name: text
+      - &t_text
+        name: text
         label: Plain text section
         summary: '{{heading}}'
         fields:
@@ -814,7 +821,8 @@ collections:
           widget: text
           required: false
           hint: 'Formatting: `**bold**`, `*italic*`, `[link text](https://…)`. Leave a blank line between paragraphs.'
-      - name: poems
+      - &t_poems
+        name: poems
         label: Poems (Off the Clock)
         summary: '{{heading}}'
         fields:
@@ -828,6 +836,11 @@ collections:
           label: Large opening sentence
           widget: text
           required: false
+        - name: nav
+          label: Show in the top menu
+          widget: boolean
+          required: false
+          default: true
         - name: groups
           label: Groups
           widget: list
@@ -970,7 +983,8 @@ collections:
           widget: text
           required: false
           hint: 'Formatting: `**bold**`, `*italic*`, `[link text](https://…)`. Leave a blank line between paragraphs.'
-      - name: testimonials
+      - &t_testimonials
+        name: testimonials
         label: Kind words (testimonials)
         summary: '{{heading}}'
         fields:
@@ -1009,6 +1023,28 @@ collections:
             widget: image
             required: false
           - *id001
+      - name: group
+        label: Grouped page (several parts on one page, e.g. Experience)
+        summary: '{{heading}}'
+        fields:
+        - *id002
+        - *id003
+        - *id004
+        - *id005
+        - *id006
+        - *id007
+        - name: lede
+          label: Large opening sentence
+          widget: text
+          required: false
+        - name: aliases
+          label: Old addresses that now open this page (e.g. teaching)
+          widget: list
+          required: false
+        - name: parts
+          label: Parts
+          widget: list
+          types: [*t_projects, *t_columns, *t_timeline, *t_table, *t_testimonials, *t_links, *t_text, *t_research, *t_poems]
       hint: Add, remove, hide or drag sections to reorder them. Each section type has its own layout.
     - name: contact
       label: Contact block
