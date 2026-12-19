@@ -160,6 +160,7 @@ def build_sections(c, template):
                 % (html.escape(site_title), SITE, target, target, GEN_MARK, target, SITE, target, target),
                 encoding="utf-8")
             stubs.append(old)
+    (ROOT / "assets" / "redirects.json").write_text(json.dumps(stubs) + "\n", encoding="utf-8")
     if stubs:
         print("redirects:", ", ".join(stubs))
     # remove pages for sections that no longer exist
