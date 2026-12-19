@@ -73,7 +73,6 @@ p{margin:0}
 .wrap{max-width:1200px;margin-inline:auto;padding-inline:var(--gutter)}
 /* Wide screens: use more of the width, then scale everything up evenly so text and images stay in proportion */
 @media (min-width:1440px){.wrap{max-width:min(1480px,92vw)}}
-@media (min-width:1700px){main .ex-grid{grid-template-columns:repeat(5,minmax(0,1fr))}}
 @media (min-width:1800px){main .res{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media (min-width:2000px){html{zoom:1.15}}
 @media (min-width:2400px){html{zoom:1.3}}
@@ -442,7 +441,7 @@ footer{align-items:center}
 .nl-hp{position:absolute!important;left:-9999px;width:1px;height:1px;overflow:hidden}
 .nl-msg{margin-top:10px!important;font-size:15px}
 .nl-msg.ok{color:var(--accent)}.nl-msg.err{color:var(--ochre-ink)}
-.glance .nl{margin-top:16px;padding:14px 16px}
+.glance .nl{margin-top:16px;padding:14px 16px;max-width:none}
 .pub-sum{margin:10px 0 0;font-size:16px;line-height:1.6;max-width:72ch}
 /* Off the Clock: poems in the TAR style (white page, black Arial) */
 .poem-gh{font-family:var(--mono);font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:400;margin:28px 0 12px}
@@ -543,15 +542,17 @@ footer{align-items:center}
 /* Balance on wider screens */
 .ex-grid>.ex-card:last-child{grid-column:auto/-1}
 .proj .sdgs{margin-top:0}
-@media (min-width:981px){
+@media (min-width:981px) and (min-height:1000px){
   .hero>.fig{position:sticky;top:calc(84px + env(safe-area-inset-top,0px));align-self:start}
+}
+@media (min-width:981px){
   .teach>div:first-child{position:sticky;top:calc(84px + env(safe-area-inset-top,0px));align-self:start}
 }
 @media (min-width:1280px){
   main .sec>div:has(>.shots.beside-text){display:grid;grid-template-columns:minmax(0,64ch) minmax(0,1fr);column-gap:clamp(32px,4vw,64px);grid-auto-flow:row dense;align-items:start}
   main .sec>div:has(>.shots.beside-text)>*{grid-column:1/-1}
   main .sec>div:has(>.shots.beside-text)>.prose{grid-column:1}
-  main .sec>div:has(>.shots.beside-text)>.shots.beside-text{grid-column:2;margin-top:22px;max-width:none;position:sticky;top:calc(84px + env(safe-area-inset-top,0px))}
+  main .sec>div:has(>.shots.beside-text)>.shots.beside-text{grid-column:2;margin-top:22px;max-width:none}
   main .sec>div:has(>.shots.beside-text)>.shots.beside-text.one .shots-grid{grid-template-columns:minmax(0,1fr)}
 }
 @media (min-width:1440px){
@@ -1276,10 +1277,10 @@ window.initSim=function(){
         var d=new Date(n.iso||''), fresh=!isNaN(d) && (now-d)<1000*60*60*24*21;
         var txt=n.url?'<a '+linkAttrs(n.url)+'>'+inline(n.text)+'</a>':inline(n.text);
         return '<li><time'+(n.iso?' datetime="'+esc(n.iso)+'"':'')+'>'+esc(n.date)+'</time><span>'+txt+(fresh?'<span class="new">New</span>':'')+'</span></li>';
-      }).join('')+'</ul>'+nlForm('home')+'</div>';
+      }).join('')+'</ul>'+(mets.length?'':nlForm('home'))+'</div>';
       if(mets.length) h+='<div><h2>'+esc(g.metrics_title||'By the numbers')+'</h2><div class="metrics" role="list">'+mets.map(function(m){
         return '<div class="stat" role="listitem"><b>'+esc(m.value)+'</b><span>'+inline(m.label)+'</span></div>';
-      }).join('')+'</div></div>';
+      }).join('')+'</div>'+nlForm('home')+'</div>';
       h+='</section>';
     }
 
