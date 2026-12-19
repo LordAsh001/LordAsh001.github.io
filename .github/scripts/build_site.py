@@ -156,8 +156,8 @@ def build_sections(c, template):
                 '<link rel="canonical" href="%s%s">\n<meta name="robots" content="noindex">\n'
                 '<meta http-equiv="refresh" content="0; url=%s">\n%s\n</head>\n'
                 '<body><p>This page has moved to <a href="%s">%s%s</a>.</p>'
-                '<script>location.replace("%s"+location.search);</script></body></html>\n'
-                % (html.escape(site_title), SITE, target, target, GEN_MARK, target, SITE, target, target),
+                '<script>location.replace("/%s/"+location.search+"#%s");</script></body></html>\n'
+                % (html.escape(site_title), SITE, target, target, GEN_MARK, target, SITE, target, sid, old),
                 encoding="utf-8")
             stubs.append(old)
     (ROOT / "assets" / "redirects.json").write_text(json.dumps(stubs) + "\n", encoding="utf-8")
