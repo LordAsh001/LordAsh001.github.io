@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "sources": [
   {
    "source": "Opportunities for Africans",
@@ -14,17 +14,17 @@
   {
    "source": "Opportunities Corners",
    "ok": true,
-   "items": 6
+   "items": 5
   },
   {
    "source": "Scholarship Region",
-   "ok": true,
-   "items": 7
+   "ok": false,
+   "error": "not well-formed (invalid token): line 1, column 119"
   },
   {
    "source": "Opportunities for Youth",
-   "ok": true,
-   "items": 7
+   "ok": false,
+   "error": "HTTP Error 403: Forbidden"
   },
   {
    "source": "Commonwealth Scholarship Commission",
@@ -135,6 +135,16 @@
    "ids": [],
    "summary": "Celebrating Innovation, Inclusion and Sustainability in Technical and Vocational Education and Training Technical and Vocational Education and Training (TVET) plays a critical role in preparing indiv…",
    "seen": "2026-12-18"
+  },
+  {
+   "title": "Summer Peacebuilding Institute 2027 in USA (Fully Funded)",
+   "link": "https://opportunitiescorners.com/summer-peacebuilding-institute-2027/",
+   "date": "2026-12-18",
+   "source": "Opportunities Corners",
+   "official": false,
+   "ids": [],
+   "summary": "Applications are now open for the Fully Funded Summer Peacebuilding Institute (SPI) 2027 at Eastern Mennonite University (EMU) in the United States. This international programme welcomes participants…",
+   "seen": "2026-12-19"
   },
   {
    "title": "AIM Safety Fellowship 2027",
@@ -1690,16 +1700,6 @@
    "official": false,
    "ids": [],
    "summary": "China is an increasingly popular study destination, offering international students diverse academic programmes, affordable education and scholarship opportunities. According to China’s Ministry of E…",
-   "seen": "2026-12-08"
-  },
-  {
-   "title": "British Council GREAT Scholarship 2027 | Step-by-Step Process",
-   "link": "https://www.scholarshipregion.com/great-scholarship/",
-   "date": "2026-12-08",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "British Council GREAT Scholarships offer students from 18 countries the opportunity to pursue their dream courses in the United Kingdom. In the 2027-28 academic year, over 150 scholarships are offere…",
    "seen": "2026-12-08"
   }
  ]
