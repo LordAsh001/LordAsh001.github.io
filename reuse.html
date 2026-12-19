@@ -78,14 +78,14 @@ pre{background:var(--panel);border:1px solid var(--line);border-radius:8px;paddi
 <tr><th scope="row"><a href="/history-atlas/">Nigeria History Atlas</a></th><td><a href="https://github.com/LordAsh001/LordAsh001.github.io/tree/main/history-atlas">Source folder</a></td><td><a href="https://doi.org/10.5281/zenodo.24096899">10.5281/zenodo.24096899</a></td><td><button type="button" class="copy" data-copy="Adapted from Nigeria History Atlas by Shagbaor Hycent Amool (https://shagbaor.com/history-atlas/), licensed under CC BY 4.0. https://doi.org/10.5281/zenodo.24096899 Changes: [describe your changes].">Copy credit</button></td></tr>
 </tbody></table></div>
 <p>A credit line looks like this:</p>
-<pre>Adapted from Citadel by Shagbaor Hycent Amool (https://shagbaor.com/citadel.html), licensed under CC BY 4.0. https://doi.org/10.5281/zenodo.23291784 Changes: translated into French.</pre>
+<pre tabindex="0" aria-label="Example credit line">Adapted from Citadel by Shagbaor Hycent Amool (https://shagbaor.com/citadel.html), licensed under CC BY 4.0. https://doi.org/10.5281/zenodo.23291784 Changes: translated into French.</pre>
 
 <h2 id="download">How to get a copy and run it</h2>
 <ol>
 <li>Open the <a href="https://github.com/LordAsh001/LordAsh001.github.io">source repository</a> and choose <b>Code → Download ZIP</b>, or <a href="https://github.com/LordAsh001/LordAsh001.github.io/archive/refs/heads/main.zip">download the ZIP directly</a>.</li>
 <li>Unzip it. Each tool sits in its own folder (single-page tools are one HTML file). Atlas data are in the tool's <code>data</code> folder.</li>
 <li>Serve the unzipped folder from its root, because the tools load shared files from <code>/assets/</code>. For example:
-<pre>python3 -m http.server 8000</pre>
+<pre tabindex="0" aria-label="Command to run">python3 -m http.server 8000</pre>
 Then open <code>http://localhost:8000/</code> followed by the tool's path, for example <code>/forest-atlas/</code>.</li>
 <li>Before you publish your own copy, remove the GoatCounter analytics line, change the name and contact details, and say that it is adapted from the original.</li>
 <li>LARA and 1stPaper use my online database for accounts, requests and research groups. To run your own copy, set up your own database and replace <code>lara/config.js</code> or <code>1stpaper/config.js</code>. The Market Atlas price updates run as scheduled jobs in <code>.github/workflows</code>; copy those too if you want live updates.</li>
