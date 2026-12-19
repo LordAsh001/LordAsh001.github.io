@@ -86,7 +86,7 @@ def jsonld_for(sid, s, c):
             if not cat:
                 continue
             url = p.get("url") or ""
-            kind = {"Journal Articles": "ScholarlyArticle", "Conferences": "ScholarlyArticle", "Software": "SoftwareSourceCode"}.get(cat, "CreativeWork")
+            kind = {"Journal Articles": "ScholarlyArticle", "Conferences": "ScholarlyArticle", "Software": "SoftwareSourceCode", "Popular writing": "Article"}.get(cat, "CreativeWork")
             year = re.search(r"(19|20)\d\d", p.get("label") or "")
             item = {
                 "@type": kind,
@@ -139,10 +139,33 @@ def build_sections(c, template):
         out.parent.mkdir(exist_ok=True)
         out.write_text(p, encoding="utf-8")
         written.append(sid)
+    # old addresses of sections that now sit inside another page (e.g. /teaching/ is part of /experience/)
+    stubs = []
+    for sid, s in sections_of(c):
+        olds = [slug(a) for a in (s.get("aliases") or [])]
+        for old in olds:
+            if old in written or old in stubs:
+                continue
+            out = ROOT / old / "index.html"
+            if out.exists() and GEN_MARK not in out.read_text(encoding="utf-8"):
+                continue
+            target = "/%s/#%s" % (sid, old)
+            out.parent.mkdir(exist_ok=True)
+            out.write_text(
+                '<!doctype html>\n<html lang="en"><head><meta charset="utf-8">\n<title>Moved · %s</title>\n'
+                '<link rel="canonical" href="%s%s">\n<meta name="robots" content="noindex">\n'
+                '<meta http-equiv="refresh" content="0; url=%s">\n%s\n</head>\n'
+                '<body><p>This page has moved to <a href="%s">%s%s</a>.</p>'
+                '<script>location.replace("%s"+location.search);</script></body></html>\n'
+                % (html.escape(site_title), SITE, target, target, GEN_MARK, target, SITE, target, target),
+                encoding="utf-8")
+            stubs.append(old)
+    if stubs:
+        print("redirects:", ", ".join(stubs))
     # remove pages for sections that no longer exist
     for d in ROOT.iterdir():
         f = d / "index.html"
-        if d.is_dir() and f.exists() and d.name not in written and GEN_MARK in f.read_text(encoding="utf-8"):
+        if d.is_dir() and f.exists() and d.name not in written and d.name not in stubs and GEN_MARK in f.read_text(encoding="utf-8"):
             f.unlink()
             try:
                 d.rmdir()
