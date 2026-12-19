@@ -340,8 +340,8 @@
       "id": "publications",
       "show": true,
       "numbered": true,
-      "subtitle": "Publicly available work, each with a plain-language summary and a citation you can copy. Full record on ORCID and ResearchGate.",
-      "lede": "Papers, conference contributions and software I have published, each with a plain-language summary or a citation you can copy.",
+      "subtitle": "Papers, conference contributions, software and articles for a general audience, each with a summary and a citation you can copy. Full record on ORCID and ResearchGate.",
+      "lede": "Papers, conference contributions, software and popular writing I have published, each with a plain-language summary or a citation you can copy.",
       "items": [
         {
           "text": "*Resources*, 15(11), 153",
@@ -717,12 +717,45 @@
           "cite": "",
           "extra_url": "",
           "extra_label": ""
+        },
+        {
+          "link_label": "Read on The Conversation",
+          "hidden": false,
+          "label": "Article · The Conversation · 2026",
+          "title": "Climate communication that resonates must be based on empathy",
+          "url": "https://theconversation.com/climate-communication-that-resonates-must-be-based-on-empathy-294645",
+          "authors": "**Amool, S. H.**",
+          "text": "*The Conversation*, 19 November 2026 · DOI: [10.64628/AAM.3q5mttxcd](https://doi.org/10.64628/AAM.3q5mttxcd)",
+          "summary": "Why climate communication works best when it connects with the realities people live: three ways people come to understand climate change (living through it, learning about it, and relating it to a hardship of their own), and how stories, science and empathy can work together.",
+          "extra_url": "https://doi.org/10.64628/AAM.3q5mttxcd",
+          "extra_label": "DOI",
+          "cite": "Amool, S. H. (2026, November 19). Climate communication that resonates must be based on empathy. The Conversation. https://doi.org/10.64628/AAM.3q5mttxcd",
+          "category": "Popular writing"
+        },
+        {
+          "text": "An argument for brain circulation rather than brain drain, and for better ways to measure the return on publicly funded study abroad.",
+          "link_label": "Read",
+          "hidden": true,
+          "label": "Essay · Medium · 2026",
+          "title": "PTDF has given us the education. Should it also give us a fair chance to build the experience?",
+          "url": "https://medium.com/@amoolhycent/ptdf-has-given-us-the-education-should-it-also-give-us-a-fair-chance-to-build-the-experience-50ce718a2af9",
+          "authors": "",
+          "plain": "",
+          "takeaway": "",
+          "cite": "",
+          "extra_url": "",
+          "extra_label": "",
+          "category": "Popular writing"
         }
       ],
       "categories": [
         "Journal Articles",
         "Conferences",
-        "Software"
+        "Software",
+        "Popular writing"
+      ],
+      "aliases": [
+        "writing"
       ]
     },
     {
@@ -1341,549 +1374,523 @@
       "note": "Free to use, adapt and share: teaching content and data under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), code under MIT. The [reuse guide](/reuse.html) has the source and a credit line for each tool. Using one in a course or workshop? I'd love to hear how it went: [amool@unbc.ca](mailto:amool@unbc.ca)."
     },
     {
-      "type": "projects",
-      "heading": "Work",
-      "nav_label": "Work",
-      "id": "work",
+      "type": "group",
+      "heading": "Experience",
+      "nav_label": "Experience",
+      "id": "experience",
       "show": true,
       "numbered": true,
-      "subtitle": "Ventures and programmes I've started, funded or led, in education, community and circular agriculture.",
-      "lede": "What I have built outside the lab: a free learning platform, community programmes and farming ventures.",
-      "items": [
+      "subtitle": "Work, teaching and the path that led here.",
+      "parts": [
         {
-          "name": "Via Scholaris",
-          "meta": "Founder & Programme Lead · 2024 →",
-          "status": "active",
-          "role": "",
-          "text": "Free scholarship guidance, postgraduate preparation and career programmes. Live webinars become a lasting video library for students who can't attend live.\n\nSpeakers from **Bloomberg**, **Arup UK**, **ENODA** and **OCU Group**, among others.",
-          "bullets": [],
-          "stats": [
+          "type": "projects",
+          "heading": "Work",
+          "id": "work",
+          "subtitle": "Ventures and programmes I've started, funded or led, in education, community and circular agriculture.",
+          "lede": "What I have built outside the lab: a free learning platform, community programmes and farming ventures.",
+          "items": [
             {
-              "value": "89",
-              "label": "videos in the library"
-            },
-            {
-              "value": "1,000+",
-              "label": "subscribers"
-            },
-            {
-              "value": "57,000+",
-              "label": "views across the channel"
-            }
-          ],
-          "link_label": "Watch on YouTube",
-          "link_url": "https://www.youtube.com/@viascholaris",
-          "size": "wide",
-          "sdgs": [
-            4,
-            10
-          ],
-          "hidden": false
-        },
-        {
-          "name": "Belonging in Action CIC",
-          "meta": "Edinburgh · 2026 →",
-          "status": "active",
-          "role": "Company Secretary & Educational Lead",
-          "text": "A community interest company for education, inclusion and enterprise among international students, graduates and immigrant communities in Scotland. Its working principle is that belonging goes beyond presence: people should be able to connect, participate and contribute.\n\nI look after the company's statutory compliance, governance and administration, and lead its educational work — registration, feedback and impact reporting, funding bids, and coordination between universities, businesses and volunteers.",
-          "bullets": [
-            "Ten programmes delivered since March 2026, across scholarships and research, careers and employability, enterprise, integration and wellbeing",
-            "**Research Pathway:** securing a fully funded PhD in the UK, July 2026",
-            "**Pathways to Opportunity:** careers and sponsorship in the UK, April 2026; graduate roles and the care sector later in the year",
-            "**Business Connect Forum** and *Beyond Word-of-Mouth*, a workshop on growing a business past referrals",
-            "City days that double as orientation: Edinburgh, Arthur's Seat and Cramond"
-          ],
-          "stats": [
-            {
-              "value": "10",
-              "label": "programmes delivered in 2026"
-            },
-            {
-              "value": "37",
-              "label": "businesses in the BIA directory"
-            }
-          ],
-          "link_label": "See the BIA team",
-          "link_url": "https://www.biacommunity.org/about",
-          "size": "half",
-          "sdgs": [
-            4,
-            8,
-            10
-          ],
-          "hidden": false
-        },
-        {
-          "name": "ERGE Platform",
-          "meta": "Scotland · 2026",
-          "status": "closed",
-          "role": "Co-founder",
-          "text": "A circular-economy marketplace that connected farmers with processors, feed makers and bioenergy operators, so downgraded produce could be sold instead of wasted. Wound down in August 2026.",
-          "bullets": [
-            "First Prize, Industry-Led Innovation Sprint 2026 — £1,500",
-            "Second Place, Startup Factory Scotland National Final, March 2026 — £3,000",
-            "£4,500 in competitive pre-seed funding in total"
-          ],
-          "stats": [],
-          "link_label": "",
-          "link_url": "",
-          "size": "half",
-          "sdgs": [
-            2,
-            12
-          ],
-          "hidden": false
-        },
-        {
-          "name": "Biolink Conservation & Environmental Initiative",
-          "meta": "Makurdi · 2026 →",
-          "status": "none",
-          "role": "",
-          "text": "Practical, data-led conservation. Building partnerships and helping digitise forest assets so decisions rest on reliable data.",
-          "bullets": [],
-          "stats": [],
-          "link_label": "",
-          "link_url": "",
-          "size": "third",
-          "sdgs": [
-            13,
-            15
-          ],
-          "hidden": false
-        },
-        {
-          "name": "Sweats to Watts",
-          "meta": "Benue · 2025–26",
-          "status": "none",
-          "role": "",
-          "text": "Mechanisation for rice, soybean and guinea-corn farmers, replacing manual labour with machines. With Fatherland Agric Co.",
-          "bullets": [],
-          "stats": [],
-          "link_label": "",
-          "link_url": "",
-          "size": "third",
-          "sdgs": [
-            2,
-            8
-          ],
-          "hidden": false
-        },
-        {
-          "name": "Seeds to Profit",
-          "meta": "Benue · 2025–26",
-          "status": "none",
-          "role": "",
-          "text": "Getting improved, more resilient seed varieties to farmers so harvests can stand up to a changing climate. With Fatherland Agric Co.",
-          "bullets": [],
-          "stats": [],
-          "link_label": "",
-          "link_url": "",
-          "size": "third",
-          "sdgs": [
-            2,
-            13
-          ],
-          "hidden": false
-        }
-      ]
-    },
-    {
-      "type": "columns",
-      "heading": "Teaching & talks",
-      "nav_label": "Teaching",
-      "id": "teaching",
-      "show": true,
-      "numbered": true,
-      "subtitle": "Making technical ideas clear to people who don't work with them every day.",
-      "lede": "A good lecture and a good grant proposal do the same job: they make a hard idea *easy to act on*.",
-      "columns": [
-        {
-          "label": "Lecturer I · Federal Polytechnic Wannune · 2022 → 2026 (study leave)",
-          "title": "In the classroom",
-          "chips": [
-            "Agricultural Technology",
-            "Sustainable Design",
-            "Engineering Materials"
-          ],
-          "text": "I also served as principal investigator (remotely) for a institutional fabrication project from start to finish: defining the problem, doing the research and analysis, and presenting the results. I'm open to guest lectures and remote teaching.",
-          "quotes": [
-            {
-              "title": "Agricultural Technology — Pre-National Diploma",
-              "text": "Farm power and mechanisation: where power on a farm comes from, how engines and tractors work, and the machinery that puts that power to work from tillage through to storage. Adapted for pre-diploma students from the NBTE *Farm Power and Mechanization* specification. Course outline (PDF).",
-              "date": "about 60 students · 2023",
-              "url": "/documents/Agricultural_Technology_PreND_Course_Outline.pdf",
-              "photo": "",
-              "photo_alt": "",
+              "name": "Via Scholaris",
+              "meta": "Founder & Programme Lead · 2024 →",
+              "status": "active",
+              "role": "",
+              "text": "Free scholarship guidance, postgraduate preparation and career programmes. Live webinars become a lasting video library for students who can't attend live.\n\nSpeakers from **Bloomberg**, **Arup UK**, **ENODA** and **OCU Group**, among others.",
+              "bullets": [],
+              "stats": [
+                {
+                  "value": "89",
+                  "label": "videos in the library"
+                },
+                {
+                  "value": "1,000+",
+                  "label": "subscribers"
+                },
+                {
+                  "value": "57,000+",
+                  "label": "views across the channel"
+                }
+              ],
+              "link_label": "Watch on YouTube",
+              "link_url": "https://www.youtube.com/@viascholaris",
+              "size": "wide",
+              "sdgs": [
+                4,
+                10
+              ],
               "hidden": false
             },
             {
-              "title": "Design, Construction and Performance Evaluation of a Temperature-Controlled Solar-Powered Fruit Dehydrator",
-              "text": "Remotely supervised from defining the problem through to building the machine and testing how well it performed.",
-              "date": "Institution fabrication project supervised · 2025",
-              "url": "",
-              "photo": "",
-              "photo_alt": "",
+              "name": "Belonging in Action CIC",
+              "meta": "Edinburgh · 2026 →",
+              "status": "active",
+              "role": "Company Secretary & Educational Lead",
+              "text": "A community interest company for education, inclusion and enterprise among international students, graduates and immigrant communities in Scotland. Its working principle is that belonging goes beyond presence: people should be able to connect, participate and contribute.\n\nI look after the company's statutory compliance, governance and administration, and lead its educational work — registration, feedback and impact reporting, funding bids, and coordination between universities, businesses and volunteers.",
+              "bullets": [
+                "Ten programmes delivered since March 2026, across scholarships and research, careers and employability, enterprise, integration and wellbeing",
+                "**Research Pathway:** securing a fully funded PhD in the UK, July 2026",
+                "**Pathways to Opportunity:** careers and sponsorship in the UK, April 2026; graduate roles and the care sector later in the year",
+                "**Business Connect Forum** and *Beyond Word-of-Mouth*, a workshop on growing a business past referrals",
+                "City days that double as orientation: Edinburgh, Arthur's Seat and Cramond"
+              ],
+              "stats": [
+                {
+                  "value": "10",
+                  "label": "programmes delivered in 2026"
+                },
+                {
+                  "value": "37",
+                  "label": "businesses in the BIA directory"
+                }
+              ],
+              "link_label": "See the BIA team",
+              "link_url": "https://www.biacommunity.org/about",
+              "size": "half",
+              "sdgs": [
+                4,
+                8,
+                10
+              ],
+              "hidden": false
+            },
+            {
+              "name": "ERGE Platform",
+              "meta": "Scotland · 2026",
+              "status": "closed",
+              "role": "Co-founder",
+              "text": "A circular-economy marketplace that connected farmers with processors, feed makers and bioenergy operators, so downgraded produce could be sold instead of wasted. Wound down in August 2026.",
+              "bullets": [
+                "First Prize, Industry-Led Innovation Sprint 2026 — £1,500",
+                "Second Place, Startup Factory Scotland National Final, March 2026 — £3,000",
+                "£4,500 in competitive pre-seed funding in total"
+              ],
+              "stats": [],
+              "link_label": "",
+              "link_url": "",
+              "size": "half",
+              "sdgs": [
+                2,
+                12
+              ],
+              "hidden": false
+            },
+            {
+              "name": "Biolink Conservation & Environmental Initiative",
+              "meta": "Makurdi · 2026 →",
+              "status": "none",
+              "role": "",
+              "text": "Practical, data-led conservation. Building partnerships and helping digitise forest assets so decisions rest on reliable data.",
+              "bullets": [],
+              "stats": [],
+              "link_label": "",
+              "link_url": "",
+              "size": "third",
+              "sdgs": [
+                13,
+                15
+              ],
+              "hidden": false
+            },
+            {
+              "name": "Sweats to Watts",
+              "meta": "Benue · 2025–26",
+              "status": "none",
+              "role": "",
+              "text": "Mechanisation for rice, soybean and guinea-corn farmers, replacing manual labour with machines. With Fatherland Agric Co.",
+              "bullets": [],
+              "stats": [],
+              "link_label": "",
+              "link_url": "",
+              "size": "third",
+              "sdgs": [
+                2,
+                8
+              ],
+              "hidden": false
+            },
+            {
+              "name": "Seeds to Profit",
+              "meta": "Benue · 2025–26",
+              "status": "none",
+              "role": "",
+              "text": "Getting improved, more resilient seed varieties to farmers so harvests can stand up to a changing climate. With Fatherland Agric Co.",
+              "bullets": [],
+              "stats": [],
+              "link_label": "",
+              "link_url": "",
+              "size": "third",
+              "sdgs": [
+                2,
+                13
+              ],
               "hidden": false
             }
           ]
         },
         {
-          "label": "Mentoring & public talks",
-          "title": "Beyond it",
-          "chips": [],
-          "text": "I am listed among the mentors and speakers at [Women Ascension](https://womenascension.org/mentors-speakers/), a global mentorship network for women in leadership.",
-          "quotes": [
+          "type": "columns",
+          "heading": "Teaching & talks",
+          "id": "teaching",
+          "subtitle": "Making technical ideas clear to people who don't work with them every day.",
+          "lede": "A good lecture and a good grant proposal do the same job: they make a hard idea *easy to act on*.",
+          "columns": [
             {
-              "title": "Sustainable Waste Management, Circular Economy & Green Innovations",
-              "text": "Women Ascension Global Mentorship, webinar 1 of 2. Mentor and Lead Facilitator. Watch the recording.",
-              "date": "1 October 2026",
-              "url": "https://www.youtube.com/live/lk2gwaBD1d0",
-              "photo": "/images/women-ascension-webinar-1-2026.jpg",
-              "photo_alt": "",
+              "label": "Lecturer I · Federal Polytechnic Wannune · 2022 → 2026 (study leave)",
+              "title": "In the classroom",
+              "chips": [
+                "Agricultural Technology",
+                "Sustainable Design",
+                "Engineering Materials"
+              ],
+              "text": "I also served as principal investigator (remotely) for a institutional fabrication project from start to finish: defining the problem, doing the research and analysis, and presenting the results. I'm open to guest lectures and remote teaching.",
+              "quotes": [
+                {
+                  "title": "Agricultural Technology — Pre-National Diploma",
+                  "text": "Farm power and mechanisation: where power on a farm comes from, how engines and tractors work, and the machinery that puts that power to work from tillage through to storage. Adapted for pre-diploma students from the NBTE *Farm Power and Mechanization* specification. Course outline (PDF).",
+                  "date": "about 60 students · 2023",
+                  "url": "/documents/Agricultural_Technology_PreND_Course_Outline.pdf",
+                  "photo": "",
+                  "photo_alt": "",
+                  "hidden": false
+                },
+                {
+                  "title": "Design, Construction and Performance Evaluation of a Temperature-Controlled Solar-Powered Fruit Dehydrator",
+                  "text": "Remotely supervised from defining the problem through to building the machine and testing how well it performed.",
+                  "date": "Institution fabrication project supervised · 2025",
+                  "url": "",
+                  "photo": "",
+                  "photo_alt": "",
+                  "hidden": false
+                }
+              ]
+            },
+            {
+              "label": "Mentoring & public talks",
+              "title": "Beyond it",
+              "chips": [],
+              "text": "I am listed among the mentors and speakers at [Women Ascension](https://womenascension.org/mentors-speakers/), a global mentorship network for women in leadership.",
+              "quotes": [
+                {
+                  "title": "Sustainable Waste Management, Circular Economy & Green Innovations",
+                  "text": "Women Ascension Global Mentorship, webinar 1 of 2. Mentor and Lead Facilitator. Watch the recording.",
+                  "date": "1 October 2026",
+                  "url": "https://www.youtube.com/live/lk2gwaBD1d0",
+                  "photo": "/images/women-ascension-webinar-1-2026.jpg",
+                  "photo_alt": "",
+                  "hidden": false
+                },
+                {
+                  "title": "Environmental Leadership, Entrepreneurship & Sustainable Livelihoods",
+                  "text": "Women Ascension Global Mentorship, webinar 2 of 2. Mentor and Lead Facilitator. Watch the recording.",
+                  "date": "2 October 2026",
+                  "url": "https://www.youtube.com/live/7NtasEWN4Ds",
+                  "photo": "/images/women-ascension-webinar-2-2026.jpg",
+                  "photo_alt": "",
+                  "hidden": false
+                },
+                {
+                  "title": "Local Climate Challenges & Circular Economy Awareness",
+                  "text": "Women Ascension One Million Leadership Programme (WACAS): how communities around the world are solving climate problems through local action. Compared how African and Asian countries approach the circular economy. Watch the recording.",
+                  "date": "",
+                  "url": "https://www.youtube.com/live/Rmsw9vY9DcA",
+                  "photo": "/images/wacas-local-climate.jpg",
+                  "photo_alt": "",
+                  "hidden": false
+                },
+                {
+                  "title": "Beyond Word-of-Mouth",
+                  "text": "Business workshop, Belonging in Action CIC, Edinburgh. On growing a business in the UK's digital economy.",
+                  "date": "August 2026",
+                  "url": "",
+                  "photo": "",
+                  "photo_alt": "",
+                  "hidden": false
+                },
+                {
+                  "title": "Career Pathway webinars",
+                  "text": "Via Scholaris series, bringing practitioners to students online.",
+                  "date": "",
+                  "url": "https://www.youtube.com/@viascholaris",
+                  "photo": "",
+                  "photo_alt": "",
+                  "hidden": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "timeline",
+          "heading": "Path",
+          "id": "path",
+          "subtitle": "From Nigerian farms and mills to Edinburgh, and now northern British Columbia. The common thread: waste is a resource in the wrong place.",
+          "lede": "Where I have studied and worked, newest first, from farms and mills in Nigeria to a PhD in Canada.",
+          "entries": [
+            {
+              "years": "2026 →",
+              "place": "Prince George, BC, Canada",
+              "title": "PhD student, Environmental Engineering · UNBC",
+              "text": "Researching curdlan recovery from aerobic granular sludge grown on brewery wastewater.",
+              "current": true,
               "hidden": false
             },
             {
-              "title": "Environmental Leadership, Entrepreneurship & Sustainable Livelihoods",
-              "text": "Women Ascension Global Mentorship, webinar 2 of 2. Mentor and Lead Facilitator. Watch the recording.",
-              "date": "2 October 2026",
-              "url": "https://www.youtube.com/live/7NtasEWN4Ds",
-              "photo": "/images/women-ascension-webinar-2-2026.jpg",
-              "photo_alt": "",
+              "years": "2026 →",
+              "place": "Makurdi (Nigeria) & Edinburgh (UK) · hybrid",
+              "title": "Strategy & Partnership Lead, BCEI · Company Secretary & Educational Lead, Belonging in Action CIC",
+              "text": "Helping build systems to record, verify and digitise forest assets at state level. Governance, compliance and educational programmes for a community interest company.",
+              "current": false,
               "hidden": false
             },
             {
-              "title": "Local Climate Challenges & Circular Economy Awareness",
-              "text": "Women Ascension One Million Leadership Programme (WACAS): how communities around the world are solving climate problems through local action. Compared how African and Asian countries approach the circular economy. Watch the recording.",
-              "date": "",
-              "url": "https://www.youtube.com/live/Rmsw9vY9DcA",
-              "photo": "/images/wacas-local-climate.jpg",
-              "photo_alt": "",
+              "years": "2024–25",
+              "place": "Edinburgh, Scotland, UK",
+              "title": "MSc Global Sustainability Engineering, Distinction · Heriot-Watt University",
+              "text": "PTDF overseas scholar. Vice President of the Nigerians & Friends Society (200+ students supported), Student Member of Parliament, and social media coordinator for the NetZero Society.",
+              "current": false,
               "hidden": false
             },
             {
-              "title": "Beyond Word-of-Mouth",
-              "text": "Business workshop, Belonging in Action CIC, Edinburgh. On growing a business in the UK's digital economy.",
-              "date": "August 2026",
-              "url": "",
-              "photo": "",
-              "photo_alt": "",
+              "years": "2024 →",
+              "place": "Online",
+              "title": "Founded Via Scholaris",
+              "text": "Turned live webinars into a free learning library for students heading into postgraduate study.",
+              "current": false,
               "hidden": false
             },
             {
-              "title": "Career Pathway webinars",
-              "text": "Via Scholaris series, bringing practitioners to students online.",
-              "date": "",
-              "url": "https://www.youtube.com/@viascholaris",
-              "photo": "",
-              "photo_alt": "",
+              "years": "2022–26",
+              "place": "Wannune, Benue State, Nigeria",
+              "title": "Lecturer I · Federal Polytechnic Wannune",
+              "text": "Taught agricultural technology, sustainable design and engineering materials. Worked in the research office and as an assistant to the Rector.",
+              "current": false,
+              "hidden": false
+            },
+            {
+              "years": "2021–26",
+              "place": "Makurdi, Benue State, Nigeria",
+              "title": "Farm Machinery Engineer, later Agribusiness Director · Fatherland Agric Co.",
+              "text": "Led two climate-smart farming programmes: *Sweats to Watts* and *Seeds to Profit*.",
+              "current": false,
+              "hidden": false
+            },
+            {
+              "years": "2019–20",
+              "place": "Calabar, Cross River, Nigeria",
+              "title": "Assistant Mill (Production) Supervisor · Real Plantation Ltd",
+              "text": "Ran daily milling operations and quality control, and reported production daily, weekly and yearly.",
+              "current": false,
+              "hidden": false
+            },
+            {
+              "years": "2016–17",
+              "place": "Ilorin, Kwara State, Nigeria",
+              "title": "Intern · National Centre for Agricultural Mechanization",
+              "text": "Managed automatic weather station data, scheduled surface, sprinkler and drip irrigation, and tested farm machines.",
+              "current": false,
+              "hidden": false
+            },
+            {
+              "years": "2013–19",
+              "place": "Makurdi, Benue State, Nigeria",
+              "title": "BEng Agricultural & Environmental Engineering, First Class · University of Agriculture Makurdi (now called Joseph Sarwuan Tarka University Makurdi)",
+              "text": "",
+              "current": false,
               "hidden": false
             }
           ]
         }
+      ],
+      "aliases": [
+        "work",
+        "teaching",
+        "path"
       ]
     },
     {
-      "type": "testimonials",
-      "heading": "Kind words",
-      "nav_label": "Kind words",
-      "id": "kind-words",
-      "show": true,
-      "numbered": true,
-      "subtitle": "What students, colleagues and partners say about working with me.",
-      "lede": "What people say after working with me, in their own words.",
-      "items": [
-        {
-          "quote": "You thought me various subjects during my time at Heriot watt for my MSc. Most importantly was academic writing, this literally changed how I approach academic question and dissect them before attempting to answer them and write on them which made things a lot easier in my academic journey. Community integration and volunteering was another angle we worked on and this was quite impactful in my social interaction journey with Edinburgh.",
-          "name": "Theresa . E",
-          "role": "Student, Heriot watt university Edinburgh"
-        },
-        {
-          "quote": "I first connected with Ash through a scholar platform for PTDF scholars shortly after I arrived in Edinburgh. Since then, he has been incredibly supportive of my academic and career development, particularly through the workshops and webinars he organises, which have helped me better position myself for job and career opportunities. His guidance and the opportunities he shares have made a meaningful difference in my transition into studying and building my career in the UK.",
-          "name": "Miriam Ejimi Uhili",
-          "role": "MSc student, Heriot-Watt university. Edinburgh"
-        },
-        {
-          "quote": "I have had the privilege of knowing and learning from him, both as a colleague in the Faculty of Engineering and as a fellow member of the same faith. He has been a steady source of guidance throughout my scholarship journey, particularly in navigating various scholarship and application processes, and has shared valuable knowledge through several webinars. What I admire most is his generosity with what he knows and his readiness to make himself available to support and empower others. He is genuinely committed to giving back to society and helping others grow.",
-          "name": "Bala I. M.",
-          "role": "PhD Candidate Univesity of KwaZulu-Natal Durba, South Africa"
-        },
-        {
-          "quote": "Having completed same masters program before me, Ash provided invaluable guidance that transformed my understanding of complex coursework and directly boosted my academic performance. Beyond always being available to talk through tough assignments, having a fellow Nigerian to lean on made transitioning into a new university environment feel like home.",
-          "name": "Onyedikachi Precious Onugha",
-          "role": "MSc student, Heriot-Watt University, Edinburgh."
-        },
-        {
-          "quote": "Mr. Ash hosted a stellar webinar on Academic Integrity at Heriot-Watt University that significantly improved my understanding of the UK education system when I had just arrived. He was always available to help with any issue I had at any point in time.",
-          "name": "Amarachi Grace Uzoh",
-          "role": "MSc Student, Heriot-Watt University"
-        },
-        {
-          "quote": "Working alongside you in BIA has been a great experience. Your approach is very proactive and your consistency made a real difference. You take initiative, gets thing's organised without prompting.",
-          "name": "Osato",
-          "role": "Edinburgh"
-        },
-        {
-          "quote": "We worked on using EndNote effectively, particularly for managing references while working on academic projects. Learning how to use it properly has completely changed the way I handle my references. It has made my referencing process much easier and has really improved the way I work on my projects.",
-          "name": "Ubi Omini",
-          "role": "MSc student, Heriot Watt University"
-        },
-        {
-          "quote": "I attended multiple highly informative webinars and seminars relevant to my degree that were hosted by Hycenth. I also had the opportunity of being coached by him on all my courses and this aided me to make As in all of them. Hycenth is a great teacher, selfless and very happy and willing to help others.",
-          "name": "Mary Frank-Okoro",
-          "role": "MSc student, Heriot Watt"
-        },
-        {
-          "quote": "I crossed close paths with Ash in the first few weeks as a student in Heriot Watt. I stumbled into a startup factory challenge and we went ahead to win the regional prize and first runner up in the Nationals. Ash’s stellar presentation style, audience management and attention to detail was a huge impact to our success.",
-          "name": "Troy",
-          "role": "MSc Student / Startup Partner"
-        }
-      ]
-    },
-    {
-      "type": "timeline",
-      "heading": "Path",
-      "nav_label": "Path",
-      "id": "path",
-      "show": true,
-      "numbered": true,
-      "subtitle": "From Nigerian farms and mills to Edinburgh, and now northern British Columbia. The common thread: waste is a resource in the wrong place.",
-      "lede": "Where I have studied and worked, newest first, from farms and mills in Nigeria to a PhD in Canada.",
-      "entries": [
-        {
-          "years": "2026 →",
-          "place": "Prince George, BC, Canada",
-          "title": "PhD student, Environmental Engineering · UNBC",
-          "text": "Researching curdlan recovery from aerobic granular sludge grown on brewery wastewater.",
-          "current": true,
-          "hidden": false
-        },
-        {
-          "years": "2026 →",
-          "place": "Makurdi (Nigeria) & Edinburgh (UK) · hybrid",
-          "title": "Strategy & Partnership Lead, BCEI · Company Secretary & Educational Lead, Belonging in Action CIC",
-          "text": "Helping build systems to record, verify and digitise forest assets at state level. Governance, compliance and educational programmes for a community interest company.",
-          "current": false,
-          "hidden": false
-        },
-        {
-          "years": "2024–25",
-          "place": "Edinburgh, Scotland, UK",
-          "title": "MSc Global Sustainability Engineering, Distinction · Heriot-Watt University",
-          "text": "PTDF overseas scholar. Vice President of the Nigerians & Friends Society (200+ students supported), Student Member of Parliament, and social media coordinator for the NetZero Society.",
-          "current": false,
-          "hidden": false
-        },
-        {
-          "years": "2024 →",
-          "place": "Online",
-          "title": "Founded Via Scholaris",
-          "text": "Turned live webinars into a free learning library for students heading into postgraduate study.",
-          "current": false,
-          "hidden": false
-        },
-        {
-          "years": "2022–26",
-          "place": "Wannune, Benue State, Nigeria",
-          "title": "Lecturer I · Federal Polytechnic Wannune",
-          "text": "Taught agricultural technology, sustainable design and engineering materials. Worked in the research office and as an assistant to the Rector.",
-          "current": false,
-          "hidden": false
-        },
-        {
-          "years": "2021–26",
-          "place": "Makurdi, Benue State, Nigeria",
-          "title": "Farm Machinery Engineer, later Agribusiness Director · Fatherland Agric Co.",
-          "text": "Led two climate-smart farming programmes: *Sweats to Watts* and *Seeds to Profit*.",
-          "current": false,
-          "hidden": false
-        },
-        {
-          "years": "2019–20",
-          "place": "Calabar, Cross River, Nigeria",
-          "title": "Assistant Mill (Production) Supervisor · Real Plantation Ltd",
-          "text": "Ran daily milling operations and quality control, and reported production daily, weekly and yearly.",
-          "current": false,
-          "hidden": false
-        },
-        {
-          "years": "2016–17",
-          "place": "Ilorin, Kwara State, Nigeria",
-          "title": "Intern · National Centre for Agricultural Mechanization",
-          "text": "Managed automatic weather station data, scheduled surface, sprinkler and drip irrigation, and tested farm machines.",
-          "current": false,
-          "hidden": false
-        },
-        {
-          "years": "2013–19",
-          "place": "Makurdi, Benue State, Nigeria",
-          "title": "BEng Agricultural & Environmental Engineering, First Class · University of Agriculture Makurdi (now called Joseph Sarwuan Tarka University Makurdi)",
-          "text": "",
-          "current": false,
-          "hidden": false
-        }
-      ]
-    },
-    {
-      "type": "table",
+      "type": "group",
       "heading": "Recognition",
       "nav_label": "Recognition",
       "id": "recognition",
       "show": true,
       "numbered": true,
-      "subtitle": "Prizes, memberships, and the toolkit behind them.",
-      "lede": "Prizes and scholarships I have won or been nominated for, my professional memberships, and the skills behind them.",
-      "caption": "**Table 1** Awards and honours",
-      "col_year": "Year",
-      "col_item": "Honour",
-      "col_detail": "Awarded by / for",
-      "col_badge": "Type",
-      "rows": [
+      "subtitle": "Prizes, memberships, the skills behind them, and what people say about working with me.",
+      "parts": [
         {
-          "year": "2026",
-          "item": "Delegates' Prize",
-          "detail": "ECR Net Zero Conference 2026 (Supergen), Birmingham — for the poster “Electrochemical Industrial Symbiosis: Turning Carbon and Wastewater into Shared Value”",
-          "badge": "Prize",
-          "highlight": true,
-          "hidden": false
+          "type": "table",
+          "heading": "Prizes, memberships and toolkit",
+          "id": "awards",
+          "lede": "Prizes and scholarships I have won or been nominated for, my professional memberships, and the skills behind them.",
+          "caption": "**Table 1** Awards and honours",
+          "col_year": "Year",
+          "col_item": "Honour",
+          "col_detail": "Awarded by / for",
+          "col_badge": "Type",
+          "rows": [
+            {
+              "year": "2026",
+              "item": "Delegates' Prize",
+              "detail": "ECR Net Zero Conference 2026 (Supergen), Birmingham — for the poster “Electrochemical Industrial Symbiosis: Turning Carbon and Wastewater into Shared Value”",
+              "badge": "Prize",
+              "highlight": true,
+              "hidden": false
+            },
+            {
+              "year": "2026",
+              "item": "First Prize",
+              "detail": "Industry-Led Innovation Sprint, for ERGE Platform",
+              "badge": "Prize",
+              "highlight": true,
+              "hidden": false
+            },
+            {
+              "year": "2026",
+              "item": "Second Place",
+              "detail": "Startup Factory Scotland, for ERGE Platform",
+              "badge": "Prize",
+              "highlight": true,
+              "hidden": false
+            },
+            {
+              "year": "2026",
+              "item": "Scottish Borders Campus Champion Award",
+              "detail": "Heriot-Watt University",
+              "badge": "Nominee",
+              "highlight": false,
+              "hidden": false
+            },
+            {
+              "year": "2025",
+              "item": "Principal's Award for Outstanding Contribution to the Student Community",
+              "detail": "Heriot-Watt University",
+              "badge": "Nominee",
+              "highlight": false,
+              "hidden": false
+            },
+            {
+              "year": "2025",
+              "item": "MSc with Distinction",
+              "detail": "Global Sustainability Engineering, Heriot-Watt University",
+              "badge": "Degree",
+              "highlight": false,
+              "hidden": false
+            },
+            {
+              "year": "2023",
+              "item": "PTDF Overseas Scholarship",
+              "detail": "Petroleum Technology Development Fund, Nigeria (UK MSc)",
+              "badge": "Scholarship",
+              "highlight": true,
+              "hidden": false
+            },
+            {
+              "year": "2019",
+              "item": "BEng, First Class Honours",
+              "detail": "Agricultural & Environmental Engineering, University of Agriculture Makurdi (now called Joseph Sarwuan Tarka University Makurdi)",
+              "badge": "Degree",
+              "highlight": false,
+              "hidden": false
+            }
+          ],
+          "groups_caption": "**Credentials & toolkit** Professional memberships, and the skills and methods behind the work.",
+          "groups": [
+            {
+              "title": "Professional memberships",
+              "items": [
+                "Council for the Regulation of Engineering in Nigeria (COREN): registered agricultural engineer, R71623",
+                "Nigerian Society of Engineers (NSE)",
+                "Nigerian Institution of Agricultural Engineers (NIAE)",
+                "Nigerian Institute of Management (Chartered) (NIM)",
+                "International Association of Engineers (IAENG)"
+              ]
+            },
+            {
+              "title": "Sustainability analysis",
+              "items": [
+                "Life cycle assessment (LCA)",
+                "Environmental impact assessment (EIA)",
+                "Net zero & carbon utilisation",
+                "Circular economy",
+                "Climate-smart agriculture"
+              ]
+            },
+            {
+              "title": "Data & reporting",
+              "items": [
+                "Data collection & verification",
+                "Environmental data management",
+                "Performance & impact reporting",
+                "Programme design & evaluation",
+                "Machine performance testing"
+              ]
+            },
+            {
+              "title": "Communication",
+              "items": [
+                "Grant & proposal writing",
+                "Research posters",
+                "Plain-language summaries",
+                "Webinars, video & social media",
+                "Government, academic & community partnerships"
+              ]
+            }
+          ]
         },
         {
-          "year": "2026",
-          "item": "First Prize",
-          "detail": "Industry-Led Innovation Sprint, for ERGE Platform",
-          "badge": "Prize",
-          "highlight": true,
-          "hidden": false
-        },
-        {
-          "year": "2026",
-          "item": "Second Place",
-          "detail": "Startup Factory Scotland, for ERGE Platform",
-          "badge": "Prize",
-          "highlight": true,
-          "hidden": false
-        },
-        {
-          "year": "2026",
-          "item": "Scottish Borders Campus Champion Award",
-          "detail": "Heriot-Watt University",
-          "badge": "Nominee",
-          "highlight": false,
-          "hidden": false
-        },
-        {
-          "year": "2025",
-          "item": "Principal's Award for Outstanding Contribution to the Student Community",
-          "detail": "Heriot-Watt University",
-          "badge": "Nominee",
-          "highlight": false,
-          "hidden": false
-        },
-        {
-          "year": "2025",
-          "item": "MSc with Distinction",
-          "detail": "Global Sustainability Engineering, Heriot-Watt University",
-          "badge": "Degree",
-          "highlight": false,
-          "hidden": false
-        },
-        {
-          "year": "2023",
-          "item": "PTDF Overseas Scholarship",
-          "detail": "Petroleum Technology Development Fund, Nigeria (UK MSc)",
-          "badge": "Scholarship",
-          "highlight": true,
-          "hidden": false
-        },
-        {
-          "year": "2019",
-          "item": "BEng, First Class Honours",
-          "detail": "Agricultural & Environmental Engineering, University of Agriculture Makurdi (now called Joseph Sarwuan Tarka University Makurdi)",
-          "badge": "Degree",
-          "highlight": false,
-          "hidden": false
+          "type": "testimonials",
+          "heading": "Kind words",
+          "id": "kind-words",
+          "lede": "What people say after working with me, in their own words.",
+          "items": [
+            {
+              "quote": "You thought me various subjects during my time at Heriot watt for my MSc. Most importantly was academic writing, this literally changed how I approach academic question and dissect them before attempting to answer them and write on them which made things a lot easier in my academic journey. Community integration and volunteering was another angle we worked on and this was quite impactful in my social interaction journey with Edinburgh.",
+              "name": "Theresa . E",
+              "role": "Student, Heriot watt university Edinburgh"
+            },
+            {
+              "quote": "I first connected with Ash through a scholar platform for PTDF scholars shortly after I arrived in Edinburgh. Since then, he has been incredibly supportive of my academic and career development, particularly through the workshops and webinars he organises, which have helped me better position myself for job and career opportunities. His guidance and the opportunities he shares have made a meaningful difference in my transition into studying and building my career in the UK.",
+              "name": "Miriam Ejimi Uhili",
+              "role": "MSc student, Heriot-Watt university. Edinburgh"
+            },
+            {
+              "quote": "I have had the privilege of knowing and learning from him, both as a colleague in the Faculty of Engineering and as a fellow member of the same faith. He has been a steady source of guidance throughout my scholarship journey, particularly in navigating various scholarship and application processes, and has shared valuable knowledge through several webinars. What I admire most is his generosity with what he knows and his readiness to make himself available to support and empower others. He is genuinely committed to giving back to society and helping others grow.",
+              "name": "Bala I. M.",
+              "role": "PhD Candidate Univesity of KwaZulu-Natal Durba, South Africa"
+            },
+            {
+              "quote": "Having completed same masters program before me, Ash provided invaluable guidance that transformed my understanding of complex coursework and directly boosted my academic performance. Beyond always being available to talk through tough assignments, having a fellow Nigerian to lean on made transitioning into a new university environment feel like home.",
+              "name": "Onyedikachi Precious Onugha",
+              "role": "MSc student, Heriot-Watt University, Edinburgh."
+            },
+            {
+              "quote": "Mr. Ash hosted a stellar webinar on Academic Integrity at Heriot-Watt University that significantly improved my understanding of the UK education system when I had just arrived. He was always available to help with any issue I had at any point in time.",
+              "name": "Amarachi Grace Uzoh",
+              "role": "MSc Student, Heriot-Watt University"
+            },
+            {
+              "quote": "Working alongside you in BIA has been a great experience. Your approach is very proactive and your consistency made a real difference. You take initiative, gets thing's organised without prompting.",
+              "name": "Osato",
+              "role": "Edinburgh"
+            },
+            {
+              "quote": "We worked on using EndNote effectively, particularly for managing references while working on academic projects. Learning how to use it properly has completely changed the way I handle my references. It has made my referencing process much easier and has really improved the way I work on my projects.",
+              "name": "Ubi Omini",
+              "role": "MSc student, Heriot Watt University"
+            },
+            {
+              "quote": "I attended multiple highly informative webinars and seminars relevant to my degree that were hosted by Hycenth. I also had the opportunity of being coached by him on all my courses and this aided me to make As in all of them. Hycenth is a great teacher, selfless and very happy and willing to help others.",
+              "name": "Mary Frank-Okoro",
+              "role": "MSc student, Heriot Watt"
+            },
+            {
+              "quote": "I crossed close paths with Ash in the first few weeks as a student in Heriot Watt. I stumbled into a startup factory challenge and we went ahead to win the regional prize and first runner up in the Nationals. Ash’s stellar presentation style, audience management and attention to detail was a huge impact to our success.",
+              "name": "Troy",
+              "role": "MSc Student / Startup Partner"
+            }
+          ]
         }
       ],
-      "groups_caption": "**Credentials & toolkit** Professional memberships, and the skills and methods behind the work.",
-      "groups": [
-        {
-          "title": "Professional memberships",
-          "items": [
-            "Council for the Regulation of Engineering in Nigeria (COREN): registered agricultural engineer, R71623",
-            "Nigerian Society of Engineers (NSE)",
-            "Nigerian Institution of Agricultural Engineers (NIAE)",
-            "Nigerian Institute of Management (Chartered) (NIM)",
-            "International Association of Engineers (IAENG)"
-          ]
-        },
-        {
-          "title": "Sustainability analysis",
-          "items": [
-            "Life cycle assessment (LCA)",
-            "Environmental impact assessment (EIA)",
-            "Net zero & carbon utilisation",
-            "Circular economy",
-            "Climate-smart agriculture"
-          ]
-        },
-        {
-          "title": "Data & reporting",
-          "items": [
-            "Data collection & verification",
-            "Environmental data management",
-            "Performance & impact reporting",
-            "Programme design & evaluation",
-            "Machine performance testing"
-          ]
-        },
-        {
-          "title": "Communication",
-          "items": [
-            "Grant & proposal writing",
-            "Research posters",
-            "Plain-language summaries",
-            "Webinars, video & social media",
-            "Government, academic & community partnerships"
-          ]
-        }
-      ]
-    },
-    {
-      "type": "links",
-      "heading": "Writing",
-      "nav_label": "Writing",
-      "id": "writing",
-      "show": true,
-      "numbered": true,
-      "subtitle": "Writing for a general audience on climate change and how we talk about it.",
-      "lede": "Articles for a general audience.",
-      "items": [
-        {
-          "link_label": "Read on The Conversation",
-          "hidden": false,
-          "label": "The Conversation · 2026",
-          "title": "Climate communication that resonates must be based on empathy",
-          "url": "https://theconversation.com/climate-communication-that-resonates-must-be-based-on-empathy-294645",
-          "authors": "**Amool, S. H.**",
-          "text": "*The Conversation*, 19 November 2026 · DOI: [10.64628/AAM.3q5mttxcd](https://doi.org/10.64628/AAM.3q5mttxcd)",
-          "summary": "Why climate communication works best when it connects with the realities people live: three ways people come to understand climate change (living through it, learning about it, and relating it to a hardship of their own), and how stories, science and empathy can work together.",
-          "extra_url": "https://doi.org/10.64628/AAM.3q5mttxcd",
-          "extra_label": "DOI",
-          "cite": "Amool, S. H. (2026, November 19). Climate communication that resonates must be based on empathy. The Conversation. https://doi.org/10.64628/AAM.3q5mttxcd"
-        },
-        {
-          "text": "An argument for brain circulation rather than brain drain, and for better ways to measure the return on publicly funded study abroad.",
-          "link_label": "Read",
-          "hidden": true,
-          "label": "Medium · 2026",
-          "title": "PTDF has given us the education. Should it also give us a fair chance to build the experience?",
-          "url": "https://medium.com/@amoolhycent/ptdf-has-given-us-the-education-should-it-also-give-us-a-fair-chance-to-build-the-experience-50ce718a2af9",
-          "authors": "",
-          "plain": "",
-          "takeaway": "",
-          "cite": "",
-          "extra_url": "",
-          "extra_label": ""
-        }
+      "aliases": [
+        "kind-words"
       ]
     },
     {
@@ -1892,7 +1899,7 @@
       "nav_label": "Off the Clock",
       "id": "off-the-clock",
       "show": true,
-      "numbered": true,
+      "numbered": false,
       "subtitle": "What I make away from the lab.",
       "lede": "Poems I write as Ash, gathered under the title *The Ash Remembers*.",
       "groups": [
@@ -1917,7 +1924,8 @@
           ]
         }
       ],
-      "note": "Poems © 2026 Shagbaor Hycent Amool. All rights reserved. They are not covered by the open licences on this website."
+      "note": "Poems © 2026 Shagbaor Hycent Amool. All rights reserved. They are not covered by the open licences on this website.",
+      "nav": false
     }
   ],
   "contact": {
