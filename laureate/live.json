@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "sources": [
   {
    "source": "Opportunities for Africans",
@@ -14,7 +14,7 @@
   {
    "source": "Opportunities Corners",
    "ok": true,
-   "items": 5
+   "items": 4
   },
   {
    "source": "Scholarship Region",
@@ -23,8 +23,8 @@
   },
   {
    "source": "Opportunities for Youth",
-   "ok": false,
-   "error": "HTTP Error 403: Forbidden"
+   "ok": true,
+   "items": 2
   },
   {
    "source": "Commonwealth Scholarship Commission",
@@ -145,6 +145,28 @@
    "ids": [],
    "summary": "Applications are now open for the Fully Funded Summer Peacebuilding Institute (SPI) 2027 at Eastern Mennonite University (EMU) in the United States. This international programme welcomes participants…",
    "seen": "2026-12-19"
+  },
+  {
+   "title": "The Ford Family Foundation Visual Arts Funding 2026–2027: Grants, Fellowships and Artist Support Opportunities Worth Up to $50,000 in Oregon, USA",
+   "link": "https://opportunitiesforyouth.org/2026/12/18/the-ford-family-foundation-visual-arts-funding-2026-2027-grants-fellowships-and-artist-support-opportunities-worth-up-to-50000-in-oregon-usa/",
+   "date": "2026-12-18",
+   "source": "Opportunities for Youth",
+   "official": false,
+   "ids": [],
+   "summary": "Are you a visual artist looking for financial support, professional development opportunities, and recognition for your artistic work? Are you interested in expanding your creative practice, exhibiti…",
+   "seen": "2026-12-20"
+  },
+  {
+   "title": "Erasmus Mundus Human Response Joint Master Scholarship 2027–2029 in Europe and Africa – Fully Funded, €1,400 Monthly Stipend",
+   "link": "https://opportunitiesforyouth.org/2026/12/18/erasmus-mundus-human-response-joint-master-scholarship-2027-2029-in-europe-and-africa-fully-funded-e1400-monthly-stipend/",
+   "date": "2026-12-18",
+   "source": "Opportunities for Youth",
+   "official": false,
+   "ids": [
+    "erasmus"
+   ],
+   "summary": "The Erasmus Mundus Joint Master in Coordinated Humanitarian Response, Health and Displacement (Human Response) is now accepting applications for its 2027–2029 edition. This international master’s pro…",
+   "seen": "2026-12-20"
   },
   {
    "title": "AIM Safety Fellowship 2027",
@@ -1680,26 +1702,6 @@
    "official": false,
    "ids": [],
    "summary": "Applications are now open for the CoRE-MH Migration and Health Workshop 2027, a fully funded five-day training and policy dialogue in Addis Ababa, Ethiopia. The workshop brings together around 20 you…",
-   "seen": "2026-12-08"
-  },
-  {
-   "title": "2027 University College Dublin UCD Global Excellence Scholarships | How To Apply",
-   "link": "https://www.scholarshipregion.com/ucd-global-excellence-scholarship/",
-   "date": "2026-12-08",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "The UCD Global Excellence Scholarships are annually offered by the University College Dublin to international students who have an interest in pursuing a degree program at UCD. The University College…",
-   "seen": "2026-12-08"
-  },
-  {
-   "title": "China Student Visa Requirements for Africans (2027)",
-   "link": "https://www.scholarshipregion.com/china-student-visa/",
-   "date": "2026-12-08",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "China is an increasingly popular study destination, offering international students diverse academic programmes, affordable education and scholarship opportunities. According to China’s Ministry of E…",
    "seen": "2026-12-08"
   }
  ]
