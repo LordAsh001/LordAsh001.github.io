@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "sources": [
   {
    "source": "Opportunities for Africans",
@@ -8,8 +8,8 @@
   },
   {
    "source": "Opportunity Desk",
-   "ok": true,
-   "items": 5
+   "ok": false,
+   "error": "The read operation timed out"
   },
   {
    "source": "Opportunities Corners",
@@ -18,13 +18,13 @@
   },
   {
    "source": "Scholarship Region",
-   "ok": false,
-   "error": "not well-formed (invalid token): line 1, column 119"
+   "ok": true,
+   "items": 8
   },
   {
    "source": "Opportunities for Youth",
    "ok": true,
-   "items": 2
+   "items": 6
   },
   {
    "source": "Commonwealth Scholarship Commission",
@@ -56,6 +56,96 @@
   }
  ],
  "items": [
+  {
+   "title": "OHCHR Minorities Fellowship 2027 in Switzerland (Fully Funded)",
+   "link": "https://opportunitiescorners.com/ohchr-minorities-fellowship-2027/",
+   "date": "2026-12-21",
+   "source": "Opportunities Corners",
+   "official": false,
+   "ids": [],
+   "summary": "Applications are now open for the OHCHR Minorities Fellowship 2027. It is a Fully Funded fellowship for candidates from around the world. The OHCHR Minorities Fellowship Program lasts four to five we…",
+   "seen": "2026-12-21"
+  },
+  {
+   "title": "Global Disability Fund Humanitarian Grant 2027: Apply for Up to $450,000 to Strengthen Disability-Inclusive Humanitarian Services in Nine Countries",
+   "link": "https://opportunitiesforyouth.org/2026/12/21/global-disability-fund-humanitarian-grant-2027-apply-for-up-to-450000-to-strengthen-disability-inclusive-humanitarian-services-in-nine-countries/",
+   "date": "2026-12-21",
+   "source": "Opportunities for Youth",
+   "official": false,
+   "ids": [],
+   "summary": "The Global Disability Fund (GDF) has announced a new funding opportunity under its Humanitarian Funding Window, inviting eligible humanitarian organisations and implementing partners to submit propos…",
+   "seen": "2026-12-21"
+  },
+  {
+   "title": "UN Women Regional AI School Call for Proposals 2027: Funding of Up to US$150,000 for Civil Society Organisations Advancing Gender-Responsive AI",
+   "link": "https://opportunitiesforyouth.org/2026/12/21/un-women-regional-ai-school-call-for-proposals-2027-funding-of-up-to-us150000-for-civil-society-organisations-advancing-gender-responsive-ai/",
+   "date": "2026-12-21",
+   "source": "Opportunities for Youth",
+   "official": false,
+   "ids": [],
+   "summary": "Civil society organisations working at the intersection of gender equality, women’s rights, technology and digital innovation have an opportunity to submit proposals for the establishment and impleme…",
+   "seen": "2026-12-21"
+  },
+  {
+   "title": "DELTAS Africa Platform 2027: Apply for Up to US$6 Million in Research Grants to Advance African-Led Scientific Innovation, Health Research and Institutional Development",
+   "link": "https://opportunitiesforyouth.org/2026/12/21/deltas-africa-platform-2027-apply-for-up-to-us6-million-in-research-grants-to-advance-african-led-scientific-innovation-health-research-and-institutional-development/",
+   "date": "2026-12-21",
+   "source": "Opportunities for Youth",
+   "official": false,
+   "ids": [],
+   "summary": "1. Overview of the DELTAS Africa Platform Funding Opportunity The DELTAS Africa Platform is a major pan-African research funding initiative intended to expand African-led scientific research, strengt…",
+   "seen": "2026-12-21"
+  },
+  {
+   "title": "Sheikh Saud bin Saqr Al Qasimi Foundation 2027 Research Grants: Apply for Funding of Up to USD 136,000 for Research Projects Worldwide",
+   "link": "https://opportunitiesforyouth.org/2026/12/21/sheikh-saud-bin-saqr-al-qasimi-foundation-2027-research-grants-apply-for-funding-of-up-to-usd-136000-for-research-projects-worldwide/",
+   "date": "2026-12-21",
+   "source": "Opportunities for Youth",
+   "official": false,
+   "ids": [],
+   "summary": "Researchers, faculty members and doctoral scholars looking for substantial funding to support impactful academic research have an exciting opportunity to explore through the Sheikh Saud bin Saqr Al Q…",
+   "seen": "2026-12-21"
+  },
+  {
+   "title": "Boston New Urban Mechanics Summer Fellowship 2027: Applications Now Open for a 10-Week Civic Innovation and Public Service Opportunity",
+   "link": "https://opportunitiesforyouth.org/2026/12/21/boston-new-urban-mechanics-summer-fellowship-2027-applications-now-open-for-a-10-week-civic-innovation-and-public-service-opportunity/",
+   "date": "2026-12-21",
+   "source": "Opportunities for Youth",
+   "official": false,
+   "ids": [],
+   "summary": "The City of Boston has officially opened applications for the 2027 New Urban Mechanics (MONUM) Summer Fellowship, offering an exciting opportunity for creative, curious, innovative, and entrepreneuri…",
+   "seen": "2026-12-21"
+  },
+  {
+   "title": "TACEF JAMB Sponsorship and Full University Scholarship | How To Apply",
+   "link": "https://www.scholarshipregion.com/tacef-jamb-sponsorship-scholarship/",
+   "date": "2026-12-20",
+   "source": "Scholarship Region",
+   "official": false,
+   "ids": [],
+   "summary": "The TACEF JAMB Sponsorship pays the JAMB registration of 100 secondary school students in Nigeria, and the top 2 also win a full university scholarship. It is offered by The Adult Child Empowerment F…",
+   "seen": "2026-12-21"
+  },
+  {
+   "title": "Ike Obiora Law School Scholarship for Nigerian Students 2027 | Apply Now",
+   "link": "https://www.scholarshipregion.com/ike-obiora-law-school-scholarship/",
+   "date": "2026-12-20",
+   "source": "Scholarship Region",
+   "official": false,
+   "ids": [],
+   "summary": "The Ike Obiora Law School Scholarship is a fully funded award that helps law graduates pay for their year at the Nigerian Law School. Now in its fourth edition (Scholarship 4.0), it is offered every …",
+   "seen": "2026-12-21"
+  },
+  {
+   "title": "IIASA Young Scientists Summer Program (YSSP) 2027: Fully Funded Research Grants Worth Approximately €5,100 Available for International PhD Students",
+   "link": "https://opportunitiesforyouth.org/2026/12/20/iiasa-young-scientists-summer-program-yssp-2027-fully-funded-research-grants-worth-approximately-e5100-available-for-international-phd-students/",
+   "date": "2026-12-20",
+   "source": "Opportunities for Youth",
+   "official": false,
+   "ids": [],
+   "summary": "Are you a PhD student looking to advance your doctoral research, collaborate with internationally recognised scientists, and gain valuable research experience in an international academic environment…",
+   "seen": "2026-12-21"
+  },
   {
    "title": "WiDS Scholarship and CGAI Fellowship 2027",
    "link": "https://opportunitydesk.org/2026/12/18/wids-scholarship-and-cgai-fellowship-2027/",
@@ -167,6 +257,68 @@
    ],
    "summary": "The Erasmus Mundus Joint Master in Coordinated Humanitarian Response, Health and Displacement (Human Response) is now accepting applications for its 2027–2029 edition. This international master’s pro…",
    "seen": "2026-12-20"
+  },
+  {
+   "title": "Dr Fola Aina Fellowship Programme for Nigerians (Cohort 3) | How To Apply",
+   "link": "https://www.scholarshipregion.com/dr-fola-aina-fellowship-programme/",
+   "date": "2026-12-18",
+   "source": "Scholarship Region",
+   "official": false,
+   "ids": [],
+   "summary": "Applications are now open for the Dr Fola Aina Fellowship Programme Cohort 3, a leadership and mentorship programme for young Nigerians aged twenty-one to thirty-five years. The Triola Aina Foundatio…",
+   "seen": "2026-12-21"
+  },
+  {
+   "title": "Israel Ezeadiruo Foundation (ISEF) Scholarship For Undergraduates 2026 | How To Apply",
+   "link": "https://www.scholarshipregion.com/israel-ezeadiruo-foundation-isef-scholarship/",
+   "date": "2026-12-18",
+   "source": "Scholarship Region",
+   "official": false,
+   "ids": [],
+   "summary": "Israel Ezeadiruo Foundation (ISEF) has announced applications for its 2026 scholarships for Nigerian undergraduate students. The ISEF Scholarship pays the tuition fees of university, polytechnic and …",
+   "seen": "2026-12-21"
+  },
+  {
+   "title": "SOAS University of London CAMHRA Scholarship in UK 2027 | Fully Funded",
+   "link": "https://www.scholarshipregion.com/soas-university-of-london-camhra-scholarship/",
+   "date": "2026-12-18",
+   "source": "Scholarship Region",
+   "official": false,
+   "ids": [],
+   "summary": "The SOAS University of London CAMHRA Scholarship covers full tuition fees for a master’s degree in the anthropology of mental health in London. It is offered by the Centre for Anthropology and Mental…",
+   "seen": "2026-12-21"
+  },
+  {
+   "title": "2027 Erasmus Mundus SPOT Scholarship in Europe | Fully Funded",
+   "link": "https://www.scholarshipregion.com/erasmus-mundus-spot-scholarship/",
+   "date": "2026-12-18",
+   "source": "Scholarship Region",
+   "official": false,
+   "ids": [
+    "erasmus"
+   ],
+   "summary": "The Erasmus Mundus SPOT Scholarship fully funds a two-year master’s in Social Psychology of Transformation across Europe. Scholars receive €1,400 every month for up to 24 months, a total of €33,600, …",
+   "seen": "2026-12-21"
+  },
+  {
+   "title": "2027 BTH Unggul Scholarship For International Students | Fully Funded",
+   "link": "https://www.scholarshipregion.com/bth-unggul-scholarship/",
+   "date": "2026-12-18",
+   "source": "Scholarship Region",
+   "official": false,
+   "ids": [],
+   "summary": "The BTH Unggul Scholarship is a fully funded undergraduate award for international students at Universitas Bakti Tunas Husada (UBTH) in Indonesia. It pays full tuition, accommodation with utilities a…",
+   "seen": "2026-12-21"
+  },
+  {
+   "title": "2027 DKU Global Leaders Full Scholarship For International Students | Apply Now",
+   "link": "https://www.scholarshipregion.com/dku-global-leaders-full-scholarship/",
+   "date": "2026-12-18",
+   "source": "Scholarship Region",
+   "official": false,
+   "ids": [],
+   "summary": "The DKU Global Leaders Full Scholarship is a fully funded undergraduate award at Duke Kunshan University (DKU) in China for brilliant international students with full financial need. It pays for four…",
+   "seen": "2026-12-21"
   },
   {
    "title": "AIM Safety Fellowship 2027",
@@ -1547,162 +1699,6 @@
    "ids": [],
    "summary": "Deadline: January 7, 2027 The Call for Applications for the UN DESA Fellowships Programme for Technical Cooperation Capacity Building and Human Resources Development 2026 edition is now open. This ro…",
    "seen": "2026-12-09"
-  },
-  {
-   "title": "Norway International Summer School 2027 (Fully Funded)",
-   "link": "https://opportunitiescorners.com/norway-international-summer-school-2027/",
-   "date": "2026-12-09",
-   "source": "Opportunities Corners",
-   "official": false,
-   "ids": [],
-   "summary": "Applications are now open for the Norway International Summer School 2027 at the University of Oslo, Norway. The International Summer School (ISS) is a four-week academic programme designed for Bache…",
-   "seen": "2026-12-09"
-  },
-  {
-   "title": "Global Youth Convention 2027 in Germany (300 Scholarships)",
-   "link": "https://opportunitiescorners.com/global-youth-convention-2027-in-germany/",
-   "date": "2026-12-09",
-   "source": "Opportunities Corners",
-   "official": false,
-   "ids": [],
-   "summary": "Applications are now open for the Global Youth Convention 2027 in Berlin, Germany, an international youth leadership gathering organized by the HISA – Public Policy Research Institute. The four-day c…",
-   "seen": "2026-12-09"
-  },
-  {
-   "title": "9 Erasmus Mundus Scholarship Without IELTS (2027)",
-   "link": "https://www.scholarshipregion.com/erasmus-mundus-scholarship-2/",
-   "date": "2026-12-09",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [
-    "erasmus"
-   ],
-   "summary": "The Erasmus Mundus Joint Masters (EMJM) is a European Union-funded scholarship that allows international students to pursue master’s degrees through partnerships between universities in different cou…",
-   "seen": "2026-12-09"
-  },
-  {
-   "title": "2027 University of Galway Government of Ireland Scholarships | Fully Funded",
-   "link": "https://www.scholarshipregion.com/galway-government-of-ireland-scholarship/",
-   "date": "2026-12-09",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "Applications for the 2027 Government of Ireland Scholarships are now open for international students at the University of Galway. The University of Galway Government of Ireland Scholarships (PhD) cov…",
-   "seen": "2026-12-09"
-  },
-  {
-   "title": "Malardalen University Scholarship in Sweden 2027 | Step-by-Step Guide",
-   "link": "https://www.scholarshipregion.com/malardalen-university-scholarship-sweden/",
-   "date": "2026-12-09",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "The Malardalen University Scholarship provides a full opportunity in Sweden for international students seeking to pursue Master’s degrees. The Malardalen University Sweden Scholarship is an opportuni…",
-   "seen": "2026-12-09"
-  },
-  {
-   "title": "MEXT Scholarship in Japan at Tohoku Gateway College 2027 | How To Apply",
-   "link": "https://www.scholarshipregion.com/tohoku-university-gateway-college-scholarship/",
-   "date": "2026-12-09",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [
-    "mext"
-   ],
-   "summary": "Applications are now open for the MEXT Scholarship at Tohoku University’s Gateway College, a fully funded Japanese Government scholarship for international students starting an English-taught bachelo…",
-   "seen": "2026-12-09"
-  },
-  {
-   "title": "Cambridge Digital Minds Fellowship in the UK 2027 | How To Apply",
-   "link": "https://www.scholarshipregion.com/cambridge-digital-minds-fellowship/",
-   "date": "2026-12-09",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "Applications are open for the Cambridge Digital Minds Fellowship 2027, a paid 12-week summer research fellowship at the University of Cambridge in the United Kingdom. Fellows earn a weekly stipend of…",
-   "seen": "2026-12-09"
-  },
-  {
-   "title": "2027 David Sainsbury Scholarship in UK (University of East Anglia) | Fully Funded",
-   "link": "https://www.scholarshipregion.com/david-sainsbury-scholarship/",
-   "date": "2026-12-09",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "The David Sainsbury Scholarship offers students from developing countries the prestigious opportunity for a Master’s degree at the University of East Anglia. The 2027 University of East Anglia (UEA) …",
-   "seen": "2026-12-09"
-  },
-  {
-   "title": "Erasmus Mundus EACH Scholarship 2027 in France, Sweden, Finland | Fully Funded",
-   "link": "https://www.scholarshipregion.com/erasmus-mundus-each-scholarship/",
-   "date": "2026-12-09",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [
-    "erasmus"
-   ],
-   "summary": "The Erasmus Mundus EACH Scholarship is one of the fully funded programs sponsored by the EU consortium for international students seeking Masters degrees in Europe. The Erasmus Mundus Masters Scholar…",
-   "seen": "2026-12-09"
-  },
-  {
-   "title": "EU-CONEXUS Joint Master Programme in Marine Biotechnology: Learning Community",
-   "link": "https://www.eu-conexus.eu/en/marine-biotechnology/",
-   "date": "2026-12-08",
-   "source": "Erasmus Mundus catalogue (EACEA)",
-   "official": true,
-   "ids": [],
-   "summary": "JMPMB Community - Project overview https://erasmus-plus.ec.europa.eu/projects/search/details/101325655",
-   "seen": "2026-12-08"
-  },
-  {
-   "title": "IWMF Alicia C. Shepard Legacy Fellowship 2027 (up to $3,500)",
-   "link": "https://opportunitydesk.org/2026/12/08/iwmf-alicia-c-shepard-legacy-fellowship-2027/",
-   "date": "2026-12-08",
-   "source": "Opportunity Desk",
-   "official": false,
-   "ids": [],
-   "summary": "Deadline: January 11, 2027 Applications are open for the IWMF Alicia C. Shepard Legacy Fellowship 2027. Alicia “Lisa” Cobb Shepard believed in asking difficult questions, taking chances, and helping …",
-   "seen": "2026-12-08"
-  },
-  {
-   "title": "University of Nottingham Developing Solutions Masters Scholarship 2027-2028",
-   "link": "https://opportunitydesk.org/2026/12/08/university-of-nottingham-developing-solutions-masters-scholarship-2027-2028/",
-   "date": "2026-12-08",
-   "source": "Opportunity Desk",
-   "official": false,
-   "ids": [],
-   "summary": "Deadline: April 14, 2027 Applications are open for the University of Nottingham Developing Solutions Masters Scholarship 2027-2028. Developing Solutions is University of Nottingham’s flagship master’…",
-   "seen": "2026-12-08"
-  },
-  {
-   "title": "International Dialogue on Peace and Leadership 2027 Switzerland (Fully Funded)",
-   "link": "https://opportunitiescorners.com/international-dialogue-on-peace-and-leadership-2027-switzerland/",
-   "date": "2026-12-08",
-   "source": "Opportunities Corners",
-   "official": false,
-   "ids": [],
-   "summary": "Applications are now open for the Fully Funded International Dialogue on Peace and Leadership Switzerland 2027, an international gathering bringing together emerging leaders, diplomats, policymakers,…",
-   "seen": "2026-12-08"
-  },
-  {
-   "title": "Islamic Development Bank IsDB Scholarship 2027 (Fully Funded)",
-   "link": "https://opportunitiescorners.com/islamic-development-bank-isdb-scholarship-2027/",
-   "date": "2026-12-08",
-   "source": "Opportunities Corners",
-   "official": false,
-   "ids": [],
-   "summary": "The applications are now open for the Islamic Development Bank (IsDB) Scholarship 2027. It is fully funded and one of the largest scholarship programs to pursue a Bachelor’s, Master’s, PhD, or Postdo…",
-   "seen": "2026-12-08"
-  },
-  {
-   "title": "CoRE-MH Migration and Health Workshop 2027 for Young Africans | Apply Now",
-   "link": "https://www.scholarshipregion.com/core-mh-migration-and-health-workshop/",
-   "date": "2026-12-08",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "Applications are now open for the CoRE-MH Migration and Health Workshop 2027, a fully funded five-day training and policy dialogue in Addis Ababa, Ethiopia. The workshop brings together around 20 you…",
-   "seen": "2026-12-08"
   }
  ]
 }
