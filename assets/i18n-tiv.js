@@ -190,7 +190,7 @@
   else PAGE = (PATH.match(/^\/([a-z0-9-]+)\//) || [])[1] || '';
   var MAIN = !PAGE || PAGE === 'index' || /^(research|publications|resources|experience|recognition|contact|off-the-clock|work|teaching|path|writing|kind-words)$/.test(PAGE);
   /* Pages that have a Tiv word list. Add a page here once its list exists. */
-  var READY = {terms:1, privacy:1, reuse:1, book:1, '404':1, sustainatable:1, 'waste-atlas':1, '1stpaper':1, 'energy-atlas':1, 'health-atlas':1, 'literature-landscape':1};
+  var READY = {terms:1, privacy:1, reuse:1, book:1, '404':1, sustainatable:1, 'waste-atlas':1, '1stpaper':1, 'energy-atlas':1, 'health-atlas':1, 'literature-landscape':1, symbiosis:1};
   var OWN = {'market-atlas':'/market-atlas/tiv.js'}; /* LARA keeps its Tiv in lara/i18n-tiv.js, inside its own language system */
   window.__tivPage = PAGE;
 
@@ -201,6 +201,7 @@
     for(k in (d.blocks || {})) if(d.blocks.hasOwnProperty(k)) BLOCKS[k] = d.blocks[k];
     for(k in (d.text || {})) if(d.text.hasOwnProperty(k)) TEXT[k] = d.text[k];
     if(d.title) document.title = d.title;
+    if(d.patterns) PATS = PATS.concat(d.patterns);
     if(started && document.body) walk(document.body);
   };
   /* Text that shows only in one language: class="tiv-only" or "en-only" */
@@ -228,6 +229,8 @@
     return c;
   };
 
+  /* page word lists can add patterns: [regex, function(match){ return text or null }] */
+  var PATS = [];
   function key(s){ return s.replace(/\s+/g,' ').trim(); }
   function look(k){
     if(TEXT.hasOwnProperty(k)) return TEXT[k];
@@ -240,12 +243,13 @@
     var k = key(raw); if(!k) return null;
     var r = look(k); if(r !== null) return r;
     var m;
+    for(var pi = 0; pi < PATS.length; pi++){ if((m = k.match(PATS[pi][0]))){ r = PATS[pi][1](m, tr); if(r !== null && r !== undefined) return r; } }
     if((m = k.match(/^(.*\S)\s*([→↗])$/))){ r = tr(m[1]); return r === null ? null : r + ' ' + m[2]; }
     if((m = k.match(/^Showing all (\d+) tools$/))) return 'I tese akaa a tom cii ' + m[1];
     if((m = k.match(/^Showing (\d+) of (\d+) tools$/))) return 'I tese akaa a tom ' + m[1] + ' ken ' + m[2];
     if((m = k.match(/^Search (\d+) tools…$/))) return 'Keren ken akaa a tom ' + m[1] + '…';
     if((m = k.match(/^UN Sustainable Development Goal (\d+)$/))) return 'Kwagh u Ishima u Mzough u Ityar ' + m[1];
-    if((m = k.match(/^For (.+)$/))) return 'Sha ci u ' + m[1];
+    if((m = k.match(/^For (.+)$/))){ r = tr(m[1]); if(r !== null || /^[A-Z]/.test(m[1])) return 'Sha ci u ' + (r === null ? m[1] : r); }
     if((m = k.match(/^(?:(\d{1,2}) )?(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]* (\d{4})$/))) return (m[1] ? 'Iyange ' + m[1] + ', ' : '') + MONTHS[m[2]] + ' ' + m[3];
     if((m = k.match(/^([←])\s*(.+)$/))){ r = tr(m[2]); return r === null ? null : m[1] + ' ' + r; }
     if((m = k.match(/^(\d+) free tools$/))) return 'akaa a tom a gratis ' + m[1];
