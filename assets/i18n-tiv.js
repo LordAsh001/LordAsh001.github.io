@@ -1,7 +1,8 @@
 /* Tiv interface for shagbaor.com.
    Approved by Shagbaor Hycent Amool, 22 Dec 2026.
    To change a translation, edit the right-hand side of a line below.
-   Only the menu, headings and buttons are translated; other text stays in English. */
+   Only the menu, headings and buttons are translated; other text stays in English.
+   Spelling follows the Tiv Bible. Technical terms are described in Tiv, not borrowed. */
 (function(){
   var STR = {
     /* Menu */
@@ -28,8 +29,8 @@
     /* Buttons and labels */
     'Language':'Zwa',
     'Search':'Keren',
-    'Search the site':'Keren kwagh ken website ne',
-    'Search the site (Ctrl+K)':'Keren kwagh ken website ne (Ctrl+K)',
+    'Search the site':'Keren kwagh ken ijiir ne',
+    'Search the site (Ctrl+K)':'Keren kwagh ken ijiir ne (Ctrl+K)',
     'Search (Ctrl+K)':'Keren (Ctrl+K)',
     'No results. Try another word.':'I zua a kwagh ga. Nôngo ishember igen.',
     'Open menu':'Bugh ajiir',
@@ -55,16 +56,16 @@
     'Pause':'Mem',
     'Reset':'Hide sha hiihii',
     'Book a meeting':'Ver shighe u zuan',
-    'Get email updates':'Ngohol ahura sha imel',
-    'Email updates':'Ngohol ahura sha imel',
-    'Your email address':'Imel you',
-    'Please enter a valid email address.':'Nger imel you u mimi.',
+    'Get email updates':'Ngohol ahura sha washika',
+    'Email updates':'Ngohol ahura sha washika',
+    'Your email address':'Ape i tindin u washika',
+    'Please enter a valid email address.':'Nger ape i tindin u washika sha mimi.',
     'Subscribe':'Ngohol ahura',
-    'Download CV':'Tôô CV',
-    'Copy':'Kopi',
-    'Copied':'I kopi kure',
-    'Copy citation':'Kopi iti i ngeren ne',
-    'View as image':'Nenge er foto',
+    'Download CV':'Tôô takerada u pasen tom wam',
+    'Copy':'Nger ugen',
+    'Copied':'I nger ugen kure',
+    'Copy citation':'Nger iti i ngeren ne ugen',
+    'View as image':'Nenge er ikyav',
     'Open licences':'Ian i yaren tom a akaa'
   };
   var HTML = {
