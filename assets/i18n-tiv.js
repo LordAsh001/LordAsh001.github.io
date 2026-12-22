@@ -1,4 +1,5 @@
-/* Tiv interface for shagbaor.com.
+/* Tiv interface for shagbaor.com and its tools.
+   Word lists for each tool or page live in /assets/tiv-<page>.js (LARA and the Market Atlas keep theirs in their own folders).
    Approved by Shagbaor Hycent Amool, 22 Dec 2026.
    To change a translation, edit the right-hand side of a line below.
    Only the menu, headings and buttons are translated; other text stays in English.
@@ -172,7 +173,7 @@
   var HTML = {
     'Turning wastewater into materials worth keeping.':'Gemen mngerem ma bo hingir <em>akaa</em> a doo u koson.'
   };
-  var ATTRS = ['aria-label','placeholder','title'];
+  var ATTRS = ['aria-label','placeholder','title','alt'];
 
   function pick(){
     var q = (location.search.match(/[?&]lang=(en|tiv)\b/) || [])[1];
@@ -181,9 +182,39 @@
   }
   var LANG = window.__lang = pick() === 'tiv' ? 'tiv' : 'en';
 
-  /* In Tiv, load the translated site content and swap it in before the page is drawn. */
-  if(LANG === 'tiv' && document.readyState === 'loading'){
-    document.write('<script src="/assets/i18n-tiv-content.js?v=1"><\/script>');
+  /* Which page is this? The main site, or a tool or stand-alone page with its own word list. */
+  var PATH = location.pathname, PAGE = '';
+  var meta = document.querySelector('meta[name="tiv-page"]');
+  if(meta) PAGE = meta.getAttribute('content');
+  else if((PAGE = (PATH.match(/^\/([a-z0-9-]+)\.html$/) || [])[1] || '')) {}
+  else PAGE = (PATH.match(/^\/([a-z0-9-]+)\//) || [])[1] || '';
+  var MAIN = !PAGE || PAGE === 'index' || /^(research|publications|resources|experience|recognition|contact|off-the-clock|work|teaching|path|writing|kind-words)$/.test(PAGE);
+  /* Pages that have a Tiv word list. Add a page here once its list exists. */
+  var READY = {terms:1, privacy:1, reuse:1, book:1, '404':1};
+  var OWN = {lara:'/lara/tiv.js', 'market-atlas':'/market-atlas/tiv.js'};
+  window.__tivPage = PAGE;
+
+  /* Word lists for tools and pages: blocks (whole paragraphs, matched on their HTML) and text. */
+  var BLOCKS = {}, TEXT = {}, started = false;
+  window.__tivAdd = function(d){
+    var k; d = d || {};
+    for(k in (d.blocks || {})) if(d.blocks.hasOwnProperty(k)) BLOCKS[k] = d.blocks[k];
+    for(k in (d.text || {})) if(d.text.hasOwnProperty(k)) TEXT[k] = d.text[k];
+    if(d.title) document.title = d.title;
+    if(started && document.body) walk(document.body);
+  };
+  /* Text that shows only in one language: class="tiv-only" or "en-only" */
+  (function(){ var st = document.createElement('style'); st.textContent = '.tiv-only{display:none!important}.lang-tiv .tiv-only{display:revert!important}.lang-tiv .en-only{display:none!important}'; (document.head || document.documentElement).appendChild(st); })();
+
+  if(LANG === 'tiv'){
+    if(MAIN && document.readyState === 'loading'){
+      /* the main site: swap the translated content in before the page is drawn */
+      document.write('<script src="/assets/i18n-tiv-content.js?v=1"><\/script>');
+    } else if(!MAIN && (READY[PAGE] || OWN[PAGE])){
+      var src = (OWN[PAGE] || '/assets/tiv-' + PAGE + '.js') + '?v=1';
+      if(document.readyState === 'loading') document.write('<script src="' + src + '"><\/script>');
+      else { var sc = document.createElement('script'); sc.src = src; document.head.appendChild(sc); }
+    }
   }
   window.__tivTranslate = function(c){
     var M = window.__tivContent; if(LANG !== 'tiv' || !M) return c;
@@ -197,6 +228,7 @@
 
   function key(s){ return s.replace(/\s+/g,' ').trim(); }
   function look(k){
+    if(TEXT.hasOwnProperty(k)) return TEXT[k];
     if(STR.hasOwnProperty(k)) return STR[k];
     var C = window.__tivContent; if(C && C.hasOwnProperty(k)) return C[k];
     return null;
@@ -256,20 +288,48 @@
     var k = key(el.textContent);
     if(HTML.hasOwnProperty(k)){ el.innerHTML = HTML[k]; el.setAttribute('lang','tiv'); }
   }
+  var BLOCK = /^(P|LI|H1|H2|H3|H4|H5|H6|TD|TH|DT|DD|FIGCAPTION|LABEL|BUTTON|SUMMARY|CAPTION|LEGEND|A|SPAN|DIV|SMALL|STRONG|B|EM|OPTION)$/;
+  function doBlock(el){
+    if(!BLOCK.test(el.nodeName) || !el.firstElementChild || el.hasAttribute('data-tiv-done') || el.childElementCount > 40) return false;
+    var h = el.innerHTML; if(h.length > 8000) return false;
+    var k = key(h); if(!BLOCKS.hasOwnProperty(k)) return false;
+    el.innerHTML = BLOCKS[k]; el.setAttribute('data-tiv-done',''); el.setAttribute('lang','tiv');
+    el.querySelectorAll('[aria-label],[placeholder],[title],[alt]').forEach(doAttrs);
+    return true;
+  }
   function walk(root){
     if(root.nodeType === 3){ doText(root); return; }
     if(root.nodeType !== 1) return;
     if(root.closest && root.closest('.site-lang')) return;
+    if(doBlock(root)) return;
     doHtml(root); doAttrs(root); doLang(root);
     var tw = document.createTreeWalker(root, NodeFilter.SHOW_ELEMENT|NodeFilter.SHOW_TEXT), list = [], n;
     while((n = tw.nextNode())) list.push(n);
     list.forEach(function(x){
       if(x.closest ? x.closest('.site-lang') : (x.parentNode && x.parentNode.closest && x.parentNode.closest('.site-lang'))) return;
-      if(x.nodeType === 3) doText(x); else { doHtml(x); doAttrs(x); doLang(x); }
+      if(x.nodeType === 3){ if(x.parentNode && x.parentNode.isConnected !== false) doText(x); }
+      else if(x.isConnected !== false && !(x.parentElement && x.parentElement.closest('[data-tiv-done]'))){ if(!doBlock(x)){ doHtml(x); doAttrs(x); doLang(x); } }
     });
   }
 
+  /* On tools and stand-alone pages: add a small English | Tiv switch if the page has none. */
+  function mountSwitch(){
+    if(MAIN || document.querySelector('.site-lang')) return;
+    var st = document.createElement('style');
+    st.textContent = '.tiv-sw{display:inline-flex;border:1px solid currentColor;border-radius:999px;overflow:hidden;font:600 12.5px/1 system-ui,-apple-system,"Segoe UI",sans-serif;vertical-align:middle}' +
+      '.tiv-sw button{background:transparent;color:inherit;border:0;padding:0 11px;min-height:32px;cursor:pointer;font:inherit}' +
+      '.tiv-sw button[aria-pressed="true"]{background:#0F6E56;color:#fff}' +
+      '.tiv-sw-float{position:fixed;left:12px;bottom:12px;z-index:2147482000;background:Canvas;color:CanvasText;box-shadow:0 2px 10px rgba(0,0,0,.18)}' +
+      '@media print{.tiv-sw{display:none}}';
+    document.head.appendChild(st);
+    var sw = document.createElement('span');
+    sw.className = 'site-lang tiv-sw'; sw.setAttribute('role','group'); sw.setAttribute('aria-label','Language · Zwa');
+    sw.innerHTML = '<button type="button" data-site-lang="en" lang="en">English</button><button type="button" data-site-lang="tiv" lang="tiv">Tiv (Zwa Tiv)</button>';
+    var spot = document.querySelector('[data-tiv-switch]');
+    if(spot) spot.appendChild(sw); else { sw.classList.add('tiv-sw-float'); document.body.appendChild(sw); }
+  }
   function wire(){
+    mountSwitch();
     document.querySelectorAll('.site-lang button').forEach(function(b){
       b.setAttribute('aria-pressed', String(b.getAttribute('data-site-lang') === LANG));
       b.addEventListener('click', function(){
@@ -283,6 +343,7 @@
     if(LANG !== 'tiv') return;
     document.documentElement.classList.add('lang-tiv');
     document.documentElement.setAttribute('lang','tiv');
+    started = true;
     walk(document.body);
     new MutationObserver(function(ms){
       ms.forEach(function(m){
