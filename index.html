@@ -352,6 +352,8 @@ footer{align-items:center}
 .lang button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
 .site-lang{flex:0 0 auto;align-self:center}
 .site-lang button{font-size:12.5px;padding:0 11px;min-height:34px}
+.site-lang .ls-short{display:none}
+@media (max-width:719px){.site-lang .ls-long{display:none}.site-lang .ls-short{display:inline}}
 @media (max-width:480px){.site-lang button{padding:0 7px;letter-spacing:0}}
 @media (max-width:389px){.mark span{display:none}}
 /* welcome video */
@@ -608,7 +610,7 @@ footer a[type]{color:inherit}
   <div class="wrap">
     <a class="mark" href="/" aria-label="S. H. Amool, home"><i aria-hidden="true"></i><span id="wordmark">S. H. Amool</span></a>
     <nav class="nav" id="nav" aria-label="Sections"></nav>
-    <span class="lang site-lang" role="group" aria-label="Language · Zwa"><button type="button" data-site-lang="en" aria-pressed="true" lang="en" title="English">EN</button><button type="button" data-site-lang="tiv" aria-pressed="false" lang="tiv" title="Tiv">TIV</button></span>
+    <span class="lang site-lang" role="group" aria-label="Language · Zwa"><button type="button" data-site-lang="en" aria-pressed="true" lang="en"><span class="ls-long">English</span><span class="ls-short">EN</span></button><button type="button" data-site-lang="tiv" aria-pressed="false" lang="tiv"><span class="ls-long">Tiv (Zwa Tiv)</span><span class="ls-short">TIV</span></button></span>
     <button class="theme-btn search-btn" type="button" id="search-btn" aria-label="Search the site (Ctrl+K)" aria-haspopup="dialog" title="Search (Ctrl+K)"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="7" cy="7" r="4.6"/><path d="m10.5 10.5 3.6 3.6"/></svg></button>
     <button class="theme-btn" type="button" id="theme-btn" aria-label="Switch to light theme"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="8" cy="8" r="3.2"/><path d="M8 1v1.6M8 13.4V15M1 8h1.6M13.4 8H15M3 3l1.1 1.1M11.9 11.9 13 13M3 13l1.1-1.1M11.9 4.1 13 3"/></svg></button>
     <button class="theme-btn nav-btn" type="button" id="nav-btn" aria-expanded="false" aria-controls="nav" aria-label="Open menu"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path class="nb-open" d="M2.5 4.5h11M2.5 8h11M2.5 11.5h11"/><path class="nb-close" d="M4 4l8 8M12 4l-8 8"/></svg></button>
