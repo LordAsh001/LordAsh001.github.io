@@ -194,7 +194,7 @@
   function photoStrips() {
     fetch("/photos.json", { cache: "no-cache" })
       .then(function (r) { return r.ok ? r.json() : null; })
-      .then(function (data) { if (data) placePhotos(data); })
+      .then(function (data) { if (data && window.__tivTranslate) window.__tivTranslate(data); if (data) placePhotos(data); })
       .catch(function () { /* no photos file yet: nothing to do */ });
   }
 
