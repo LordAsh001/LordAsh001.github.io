@@ -190,7 +190,7 @@
   else PAGE = (PATH.match(/^\/([a-z0-9-]+)\//) || [])[1] || '';
   var MAIN = !PAGE || PAGE === 'index' || /^(research|publications|resources|experience|recognition|contact|off-the-clock|work|teaching|path|writing|kind-words)$/.test(PAGE);
   /* Pages that have a Tiv word list. Add a page here once its list exists. */
-  var READY = {terms:1, privacy:1, reuse:1, book:1, '404':1, sustainatable:1, 'waste-atlas':1, '1stpaper':1, 'energy-atlas':1, 'health-atlas':1, 'literature-landscape':1, symbiosis:1, laureate:1, 'diaspora-atlas':1, 'forest-atlas':1, 'water-atlas':1, 'peoples-atlas':1, 'history-atlas':1};
+  var READY = {terms:1, privacy:1, reuse:1, book:1, '404':1, sustainatable:1, 'waste-atlas':1, '1stpaper':1, 'energy-atlas':1, 'health-atlas':1, 'literature-landscape':1, symbiosis:1, laureate:1, 'diaspora-atlas':1, 'forest-atlas':1, 'water-atlas':1, 'peoples-atlas':1, 'history-atlas':1, 'tea-studio':1};
   var OWN = {'market-atlas':'/market-atlas/tiv.js'}; /* LARA keeps its Tiv in lara/i18n-tiv.js, inside its own language system */
   window.__tivPage = PAGE;
 
