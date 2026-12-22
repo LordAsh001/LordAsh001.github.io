@@ -66,6 +66,13 @@ tb.src = "/assets/toolbar.js"; tb.defer = true;
 document.head.appendChild(tb);
 }
 
+/* Tiv language: the English | Tiv switch and each tool's Tiv word list (see i18n-tiv.js) */
+if (!window.__tivPage && TOOL !== "website") {
+var tv = document.createElement("script");
+tv.src = "/assets/i18n-tiv.js"; tv.defer = true;
+document.head.appendChild(tv);
+}
+
 /* legal notices: per-tool disclaimer, footer line, photo credits (see legal.js) */
 var lg = document.createElement("script");
 lg.src = "/assets/legal.js"; lg.defer = true;

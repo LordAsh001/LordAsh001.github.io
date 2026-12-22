@@ -190,7 +190,7 @@
   else PAGE = (PATH.match(/^\/([a-z0-9-]+)\//) || [])[1] || '';
   var MAIN = !PAGE || PAGE === 'index' || /^(research|publications|resources|experience|recognition|contact|off-the-clock|work|teaching|path|writing|kind-words)$/.test(PAGE);
   /* Pages that have a Tiv word list. Add a page here once its list exists. */
-  var READY = {terms:1, privacy:1, reuse:1, book:1, '404':1};
+  var READY = {terms:1, privacy:1, reuse:1, book:1, '404':1, sustainatable:1, 'waste-atlas':1, '1stpaper':1};
   var OWN = {lara:'/lara/tiv.js', 'market-atlas':'/market-atlas/tiv.js'};
   window.__tivPage = PAGE;
 
@@ -211,9 +211,10 @@
       /* the main site: swap the translated content in before the page is drawn */
       document.write('<script src="/assets/i18n-tiv-content.js?v=1"><\/script>');
     } else if(!MAIN && (READY[PAGE] || OWN[PAGE])){
-      var src = (OWN[PAGE] || '/assets/tiv-' + PAGE + '.js') + '?v=1';
-      if(document.readyState === 'loading') document.write('<script src="' + src + '"><\/script>');
-      else { var sc = document.createElement('script'); sc.src = src; document.head.appendChild(sc); }
+      [ '/assets/tiv-common.js?v=1', (OWN[PAGE] || '/assets/tiv-' + PAGE + '.js') + '?v=1' ].forEach(function(src){
+        if(document.readyState === 'loading') document.write('<script src="' + src + '"><\/script>');
+        else { var sc = document.createElement('script'); sc.src = src; document.head.appendChild(sc); }
+      });
     }
   }
   window.__tivTranslate = function(c){
@@ -251,6 +252,12 @@
     if((m = k.match(/^(\d+) items?$/))) return 'akaa ' + m[1];
     if((m = k.match(/^(\d+) roles and projects$/))) return 'ityom ' + m[1];
     if((m = k.match(/^about (\d+) students$/))) return 'ônov mba makeranta er ' + m[1] + ' nahan';
+    if((m = k.match(/^(\d+)\. (.+)$/))){ r = tr(m[2]); return r === null ? null : m[1] + '. ' + r; }
+    if((m = k.match(/^(\d+) of (\d+) tasks done$/))) return 'ityom ' + m[1] + ' ken ' + m[2] + ' i kure';
+    if((m = k.match(/^Step (\d+) of (\d+)$/))) return 'Ityôkyaa ' + m[1] + ' ken ' + m[2];
+    if((m = k.match(/^SDG (\d+), (.+)$/))){ r = tr(m[2]); return r === null ? null : 'SDG ' + m[1] + ', ' + r; }
+    if((m = k.match(/^\((\d+) of (\d+)\)$/))) return '(' + m[1] + ' ken ' + m[2] + ')';
+    if((m = k.match(/^See all (\d+) targets and indicators on the UN website$/))) return 'Nenge akaa a i ver ishima sha mi ' + m[1] + ' cii man ikyav ve sha website u UN';
     if((m = k.match(/^Updated (.+)$/))){ r = tr(m[1]); return 'I gema hemen ' + (r || m[1]); }
     if((m = k.match(/^Last revised (.+?)( ·)?$/))){ r = tr(m[1]); return 'I gema hemen ' + (r || m[1]) + (m[2] || ''); }
     if(k.indexOf(' · ') > 0){
@@ -320,13 +327,20 @@
       '.tiv-sw button{background:transparent;color:inherit;border:0;padding:0 11px;min-height:32px;cursor:pointer;font:inherit}' +
       '.tiv-sw button[aria-pressed="true"]{background:#0F6E56;color:#fff}' +
       '.tiv-sw-float{position:fixed;left:12px;bottom:12px;z-index:2147482000;background:Canvas;color:CanvasText;box-shadow:0 2px 10px rgba(0,0,0,.18)}' +
+      '.tiv-sw button{white-space:nowrap}.tiv-sw .tsw-s{display:none}@media (max-width:719px){.tiv-sw .tsw-l{display:none}.tiv-sw .tsw-s{display:inline}.tiv-sw button{padding:0 8px}}' +
       '@media print{.tiv-sw{display:none}}';
     document.head.appendChild(st);
     var sw = document.createElement('span');
     sw.className = 'site-lang tiv-sw'; sw.setAttribute('role','group'); sw.setAttribute('aria-label','Language · Zwa');
-    sw.innerHTML = '<button type="button" data-site-lang="en" lang="en">English</button><button type="button" data-site-lang="tiv" lang="tiv">Tiv (Zwa Tiv)</button>';
-    var spot = document.querySelector('[data-tiv-switch]');
-    if(spot) spot.appendChild(sw); else { sw.classList.add('tiv-sw-float'); document.body.appendChild(sw); }
+    sw.innerHTML = '<button type="button" data-site-lang="en" lang="en"><span class="tsw-l">English</span><span class="tsw-s">EN</span></button><button type="button" data-site-lang="tiv" lang="tiv"><span class="tsw-l">Tiv (Zwa Tiv)</span><span class="tsw-s">TIV</span></button>';
+    var tries = 0;
+    (function place(){
+      /* a spot the page marks, or the tools bar that every tool has; otherwise a small floating switch */
+      var spot = document.querySelector('[data-tiv-switch]') || document.querySelector('.sitebar-in');
+      if(spot){ sw.classList.remove('tiv-sw-float'); if(spot.classList.contains('sitebar-in')){ sw.style.marginLeft = '8px'; sw.style.flex = 'none'; } spot.appendChild(sw); return; }
+      if(++tries < 25){ setTimeout(place, 150); return; }
+      sw.classList.add('tiv-sw-float'); document.body.appendChild(sw);
+    })();
   }
   function wire(){
     mountSwitch();
@@ -345,6 +359,10 @@
     document.documentElement.setAttribute('lang','tiv');
     started = true;
     walk(document.body);
+    /* page titles that the page itself changes, such as "Step name · Tool" */
+    var tt = document.querySelector('title');
+    function doTitle(){ var t = tr(document.title); if(t !== null && t !== document.title) document.title = t; }
+    if(tt){ doTitle(); new MutationObserver(doTitle).observe(tt, {childList:true, characterData:true, subtree:true}); }
     new MutationObserver(function(ms){
       ms.forEach(function(m){
         if(m.type === 'attributes') doAttrs(m.target);
