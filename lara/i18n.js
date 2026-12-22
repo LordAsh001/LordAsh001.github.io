@@ -1,4 +1,4 @@
-// LARA: interface text in English, French, Portuguese and Arabic.
+// LARA: interface text in English, French, Portuguese and Arabic. Tiv is in i18n-tiv.js.
 // Missing entries fall back to English. {name} marks a value filled in by the page.
 (function () {
   const en = {
@@ -525,10 +525,14 @@
     lt_v_subject: "طلب نسخة من مقالكم لباحث (doi:{doi})", lt_v_body: "حضرة الدكتور/ة {surname} المحترم/ة،\n\nأنا متطوع/ة في LARA (الوصول القانوني إلى البحث العلمي لأفريقيا)، وهي مبادرة تساعد الباحثين الذين لا تستطيع مؤسساتهم تحمّل اشتراكات المجلات على إيجاد نسخ قانونية من الأبحاث.\n\nطلب {rname}، وهو باحث في {rinst}{rcountry}، مقالكم:\n\n«{title}»\nhttps://doi.org/{doi}{policy}\n\nلا تتيح له مؤسسته الوصول إليه. هل تتفضلون بإرسال نسخة منه إليه لبحثه الخاص؟{cc}\n\nشكرًا لوقتكم ولعملكم.\n\nمع خالص التحية،\n{name}\nمتطوع/ة في LARA · {site}", lt_v_cc: "\n\nأضفت {rname} في نسخة من هذه الرسالة، لتتمكنوا من الرد عليه مباشرة.", lt_v_nocc: "\n\nإن وافقتم، يُرجى الرد على هذه الرسالة وسأضعكم على تواصل معه.",
   };
 
-  const DICT = { en, fr, pt, ar };
+  const DICT = { en, fr, pt, ar, tiv: window.LARA_TIV || {} };
   const fill = (s, v) => String(s).replace(/\{(\w+)\}/g, (_, k) => (v && v[k] != null ? v[k] : ""));
   let lang = "en";
-  try { lang = localStorage.getItem("lara_lang") || ""; } catch {}
+  let site = "";
+  try { lang = localStorage.getItem("lara_lang") || ""; site = localStorage.getItem("lang") || ""; } catch {}
+  /* the website's English | Tiv switch: Tiv there means Tiv here; English there ends Tiv here */
+  if (/[?&]lang=tiv\b/.test(location.search) || site === "tiv") lang = "tiv";
+  else if (lang === "tiv" && site === "en") lang = "en";
   if (!DICT[lang]) {
     const nav = (navigator.language || "en").slice(0, 2);
     lang = DICT[nav] ? nav : "en";
@@ -553,7 +557,7 @@
     setLang(l) {
       if (!DICT[l]) return;
       lang = l;
-      try { localStorage.setItem("lara_lang", l); } catch {}
+      try { localStorage.setItem("lara_lang", l); localStorage.setItem("lang", l === "tiv" ? "tiv" : "en"); } catch {}
       api.apply(document);
       document.dispatchEvent(new CustomEvent("lara:lang"));
     },
