@@ -191,7 +191,7 @@
   var MAIN = !PAGE || PAGE === 'index' || /^(research|publications|resources|experience|recognition|contact|off-the-clock|work|teaching|path|writing|kind-words)$/.test(PAGE);
   /* Pages that have a Tiv word list. Add a page here once its list exists. */
   var READY = {terms:1, privacy:1, reuse:1, book:1, '404':1, sustainatable:1, 'waste-atlas':1, '1stpaper':1, 'energy-atlas':1, 'health-atlas':1, 'literature-landscape':1};
-  var OWN = {lara:'/lara/tiv.js', 'market-atlas':'/market-atlas/tiv.js'};
+  var OWN = {'market-atlas':'/market-atlas/tiv.js'}; /* LARA keeps its Tiv in lara/i18n-tiv.js, inside its own language system */
   window.__tivPage = PAGE;
 
   /* Word lists for tools and pages: blocks (whole paragraphs, matched on their HTML) and text. */
@@ -210,8 +210,9 @@
     if(MAIN && document.readyState === 'loading'){
       /* the main site: swap the translated content in before the page is drawn */
       document.write('<script src="/assets/i18n-tiv-content.js?v=1"><\/script>');
-    } else if(!MAIN && (READY[PAGE] || OWN[PAGE])){
-      [ '/assets/tiv-common.js?v=1', (OWN[PAGE] || '/assets/tiv-' + PAGE + '.js') + '?v=1' ].forEach(function(src){
+    } else if(!MAIN){
+      /* every tool gets the shared words; a tool with its own word list gets that too */
+      [ '/assets/tiv-common.js?v=1' ].concat((READY[PAGE] || OWN[PAGE]) ? [ (OWN[PAGE] || '/assets/tiv-' + PAGE + '.js') + '?v=1' ] : []).forEach(function(src){
         if(document.readyState === 'loading') document.write('<script src="' + src + '"><\/script>');
         else { var sc = document.createElement('script'); sc.src = src; document.head.appendChild(sc); }
       });
@@ -330,7 +331,7 @@
     var st = document.createElement('style');
     st.textContent = '.tiv-sw{display:inline-flex;border:1px solid currentColor;border-radius:999px;overflow:hidden;font:600 12.5px/1 system-ui,-apple-system,"Segoe UI",sans-serif;vertical-align:middle}' +
       '.tiv-sw button{background:transparent;color:inherit;border:0;padding:0 11px;min-height:32px;cursor:pointer;font:inherit}' +
-      '.tiv-sw button[aria-pressed="true"]{background:#0F6E56;color:#fff}' +
+      '.tiv-sw button[aria-pressed="true"]{background:#0F6E56!important;color:#fff!important}' +
       '.tiv-sw-float{position:fixed;left:12px;bottom:12px;z-index:2147482000;background:Canvas;color:CanvasText;box-shadow:0 2px 10px rgba(0,0,0,.18)}' +
       '.tiv-sw button{white-space:nowrap}.tiv-sw .tsw-s{display:none}@media (max-width:719px){.tiv-sw .tsw-l{display:none}.tiv-sw .tsw-s{display:inline}.tiv-sw button{padding:0 8px}}' +
       '@media print{.tiv-sw{display:none}}';
@@ -338,6 +339,7 @@
     var sw = document.createElement('span');
     sw.className = 'site-lang tiv-sw'; sw.setAttribute('role','group'); sw.setAttribute('aria-label','Language · Zwa');
     sw.innerHTML = '<button type="button" data-site-lang="en" lang="en"><span class="tsw-l">English</span><span class="tsw-s">EN</span></button><button type="button" data-site-lang="tiv" lang="tiv"><span class="tsw-l">Tiv (Zwa Tiv)</span><span class="tsw-s">TIV</span></button>';
+    bindSwitch(sw);
     var tries = 0;
     (function place(){
       /* a spot the page marks, or the tools bar that every tool has; otherwise a small floating switch */
@@ -347,9 +349,9 @@
       sw.classList.add('tiv-sw-float'); document.body.appendChild(sw);
     })();
   }
-  function wire(){
-    mountSwitch();
-    document.querySelectorAll('.site-lang button').forEach(function(b){
+  function bindSwitch(root){
+    root.querySelectorAll('.site-lang button, button[data-site-lang]').forEach(function(b){
+      if(b.hasAttribute('data-tsw-bound')) return; b.setAttribute('data-tsw-bound','');
       b.setAttribute('aria-pressed', String(b.getAttribute('data-site-lang') === LANG));
       b.addEventListener('click', function(){
         var to = b.getAttribute('data-site-lang'); if(to === LANG) return;
@@ -359,6 +361,10 @@
         location.href = u.toString();
       });
     });
+  }
+  function wire(){
+    mountSwitch();
+    bindSwitch(document);
     if(LANG !== 'tiv') return;
     document.documentElement.classList.add('lang-tiv');
     document.documentElement.setAttribute('lang','tiv');
