@@ -21,6 +21,11 @@ window.__tivAdd({
   "Join the community": "Nyôr ken ikpelaior"
  },
  "text": {
+  "(Version 1.0) [Software and dataset]. Zenodo.": "(Version 1.0) [Akaa a kômputa man akaa a i nger]. Zenodo.",
+  "(Version 1.1) [Software and dataset]. Zenodo.": "(Version 1.1) [Akaa a kômputa man akaa a i nger]. Zenodo.",
+  "How to cite": "Er ú ver iti na yô",
+  "Copy citation": "Nger iti i ngeren ne ugen",
+  "Cite this atlas": "Ver iti i atlas ne",
   "Is it worth building?": "Ka a kuma u maan?",
   "Environmental impact assessment": "Mkaren u mtsera u tom sha tar",
   "One site's waste, another's feedstock": "Kwagh u ijiir môm i kende kera ka kwagh u ijiir igen i yar tom a mi",

@@ -190,7 +190,7 @@
   else PAGE = (PATH.match(/^\/([a-z0-9-]+)\//) || [])[1] || '';
   var MAIN = !PAGE || PAGE === 'index' || /^(research|publications|resources|experience|recognition|contact|off-the-clock|work|teaching|path|writing|kind-words)$/.test(PAGE);
   /* Pages that have a Tiv word list. Add a page here once its list exists. */
-  var READY = {terms:1, privacy:1, reuse:1, book:1, '404':1, sustainatable:1, 'waste-atlas':1, '1stpaper':1};
+  var READY = {terms:1, privacy:1, reuse:1, book:1, '404':1, sustainatable:1, 'waste-atlas':1, '1stpaper':1, 'energy-atlas':1, 'health-atlas':1, 'literature-landscape':1};
   var OWN = {lara:'/lara/tiv.js', 'market-atlas':'/market-atlas/tiv.js'};
   window.__tivPage = PAGE;
 
@@ -255,6 +255,10 @@
     if((m = k.match(/^(\d+)\. (.+)$/))){ r = tr(m[2]); return r === null ? null : m[1] + '. ' + r; }
     if((m = k.match(/^(\d+) of (\d+) tasks done$/))) return 'ityom ' + m[1] + ' ken ' + m[2] + ' i kure';
     if((m = k.match(/^Step (\d+) of (\d+)$/))) return 'Ityôkyaa ' + m[1] + ' ken ' + m[2];
+    if((m = k.match(/^(\d+) of (\d+)$/))) return m[1] + ' ken ' + m[2];
+    if((m = k.match(/^(\d+) more$/))) return m[1] + ' agen';
+    if((m = k.match(/^Show (\d+) more sections$/))) return 'Tese ajiir ' + m[1] + ' agen';
+    if((m = k.match(/^Show (\d+) earlier sections$/))) return 'Tese ajiir ' + m[1] + ' a hemen';
     if((m = k.match(/^SDG (\d+), (.+)$/))){ r = tr(m[2]); return r === null ? null : 'SDG ' + m[1] + ', ' + r; }
     if((m = k.match(/^\((\d+) of (\d+)\)$/))) return '(' + m[1] + ' ken ' + m[2] + ')';
     if((m = k.match(/^See all (\d+) targets and indicators on the UN website$/))) return 'Nenge akaa a i ver ishima sha mi ' + m[1] + ' cii man ikyav ve sha website u UN';
@@ -298,6 +302,7 @@
   var BLOCK = /^(P|LI|H1|H2|H3|H4|H5|H6|TD|TH|DT|DD|FIGCAPTION|LABEL|BUTTON|SUMMARY|CAPTION|LEGEND|A|SPAN|DIV|SMALL|STRONG|B|EM|OPTION)$/;
   function doBlock(el){
     if(!BLOCK.test(el.nodeName) || !el.firstElementChild || el.hasAttribute('data-tiv-done') || el.childElementCount > 40) return false;
+    if(el.querySelector('input,select,textarea,button,canvas,svg')) return false; /* never rebuild live controls */
     var h = el.innerHTML; if(h.length > 8000) return false;
     var k = key(h); if(!BLOCKS.hasOwnProperty(k)) return false;
     el.innerHTML = BLOCKS[k]; el.setAttribute('data-tiv-done',''); el.setAttribute('lang','tiv');
