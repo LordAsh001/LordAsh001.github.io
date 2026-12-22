@@ -353,6 +353,7 @@ footer{align-items:center}
 .site-lang{flex:0 0 auto;align-self:center}
 .site-lang button{font-size:12.5px;padding:0 11px;min-height:34px}
 .site-lang .ls-short{display:none}
+.lang-tiv .lang:not(.site-lang){display:none}
 @media (max-width:719px){.site-lang .ls-long{display:none}.site-lang .ls-short{display:inline}}
 @media (max-width:480px){.site-lang button{padding:0 7px;letter-spacing:0}}
 @media (max-width:389px){.mark span{display:none}}
@@ -1720,6 +1721,7 @@ window.initSim=function(){
         var d=lm?new Date(lm):null;
         if(d&&!isNaN(d)){ c.site=c.site||{}; c.site.last_revised=d.toLocaleDateString('en-GB',{month:'long',year:'numeric'}); }
         return c; }); })
+    .then(function(c){ return window.__tivTranslate ? window.__tivTranslate(c) : c; })
     .then(render).catch(function(e){ console.error(e); fail(); });
 })();
 </script>
