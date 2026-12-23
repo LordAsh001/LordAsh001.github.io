@@ -1908,6 +1908,13 @@
           "collection": "The Ash Remembers (TAR)",
           "items": [
             {
+              "title": "The Inevitable Journey",
+              "year": "2026",
+              "image": "/images/poem-the-inevitable-journey.png",
+              "hidden": false,
+              "text": "You love someone\nWho loves another.\n\nThey love someone\nWho loves another.\n\nSomeone loves you,\nBut you love another.\n\nYou cry at night\nFor a heart that beats for another.\n\nAnd someone cries for you,\nWhile you cry for another.\n\nYou cannot pull a heart back.\nLet it go, and find your peace."
+            },
+            {
               "title": "Nowhere to Go",
               "year": "2026",
               "image": "/images/poem-nowhere-to-go.png",
