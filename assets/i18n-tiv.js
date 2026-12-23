@@ -309,13 +309,34 @@
     if(!BLOCK.test(el.nodeName) || !el.firstElementChild || el.hasAttribute('data-tiv-done') || el.childElementCount > 40) return false;
     if(el.querySelector('input,select,textarea,button,canvas,svg')) return false; /* never rebuild live controls */
     var h = el.innerHTML; if(h.length > 8000) return false;
-    var k = key(h); if(!BLOCKS.hasOwnProperty(k)) return false;
+    var k = key(h);
+    if(!BLOCKS.hasOwnProperty(k) && h.indexOf('class="gl"') > -1){
+      /* a glossary script may have wrapped terms in <abbr class="gl"> before the word list ran: match the text without them */
+      k = key(h.replace(/<abbr class="gl"[^>]*>([^<]*)<\/abbr>/g, '$1'));
+    }
+    if(!BLOCKS.hasOwnProperty(k)) return false;
     el.innerHTML = BLOCKS[k]; el.setAttribute('data-tiv-done',''); el.setAttribute('lang','tiv');
     el.querySelectorAll('[aria-label],[placeholder],[title],[alt]').forEach(doAttrs);
     return true;
   }
+  /* Pages that set window.__tivJoinGl underline glossary terms by splitting a sentence around <abbr class="gl">.
+     Put the sentence back together first, so the word list can match it whole. */
+  function joinGl(a){
+    var p = a.parentNode; if(!p) return null;
+    var prev = a.previousSibling, next = a.nextSibling, t = '';
+    if(prev && prev.nodeType === 3) t += prev.nodeValue; else prev = null;
+    t += a.textContent;
+    if(next && next.nodeType === 3) t += next.nodeValue; else next = null;
+    var n = document.createTextNode(t); p.insertBefore(n, a);
+    if(prev) p.removeChild(prev); if(next) p.removeChild(next); p.removeChild(a);
+    return n;
+  }
   function walk(root){
-    if(root.nodeType === 3){ doText(root); return; }
+    if(window.__tivJoinGl && root.nodeType === 1){
+      if(root.matches && root.matches('abbr.gl')){ var j = joinGl(root); if(j) doText(j); return; }
+      if(root.querySelectorAll) [].forEach.call(root.querySelectorAll('abbr.gl'), joinGl);
+    }
+    if(root.nodeType === 3){ if(!root.parentNode) return; doText(root); return; }
     if(root.nodeType !== 1) return;
     if(root.closest && root.closest('.site-lang')) return;
     if(doBlock(root)) return;

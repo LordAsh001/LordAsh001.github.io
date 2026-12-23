@@ -1,3 +1,5 @@
+/* This atlas splits sentences to underline glossary terms; the engine joins them back before matching (tips are in English). */
+window.__tivJoinGl = true;
 /* Tiv word list for the Nigeria Health Atlas. Left: English as on the page. Right: Tiv. Facility names, places and sources stay in English. */
 window.__tivAdd({
  "title": "Nigeria Health Atlas · Ajiir a been angev ken Naijeria",
@@ -335,4 +337,84 @@ window.__tivAdd({
   "\"Functional\" status is unknown or not recorded for 49% of records; a mapped hospital may not offer 24-hour emergency care.": "I fa aluer ijiir i been angev ngi eren tom shin ngi eren ga ga, shin i nger ga sha 49% u akaa a i nger cii; ya u been angev u a lu sha ikyav i tar yô alaghga ngu been angev ken shighe u ican hwa 24 ga.",
   "The 1 km grid counts people where WorldPop estimates they live; in a country without a census since 2006, these are model estimates.": "Ikyav i kilomita 1 ka i ôr ior ape WorldPop a hen ér ve tile yô; ken tar u i ôr ior ga hiihii sha 2006 yô, iyenge ne ka mhen u i maa sha kômputa."
  }
+});
+
+
+/* Additions after a coverage check: figures the page computes, the state card, the ambulance plan and benchmark notes */
+window.__tivAdd({
+ "text": {
+  "20 km or more": "Kilomita 20 shin i hemban",
+  "Stations for 95% reach": "Ajiir a mato sha u zuan a ior 95%",
+  "About": "Er",
+  ". Corrections and missing facilities are welcome through the contact details on the main website.": ". Ú fatyô u tindin msôron man ajiir a been angev a i nger ga yô sha ape i zuan a mo ken website u hemban.",
+  "Benchmark systems: see links in the Ambulance system table.": "Igbenda i ityar igen: nenge ikyôngo ken tebur u Gbenda u mato a tôôn mbaangev.",
+  "People by distance to a public referral hospital (green = under 5 km, red = over 40 km).": "Ior sha ica ve a ya u been angev u gomoti u i tindin mbaangev hen a mi yô (ikyav i nyian-kpev = kilomita 5 hemban ga, ikyav i nyian = kilomita 40 hemban).",
+  "State boundaries: geoBoundaries (CC BY 4.0), as used in the Nigeria Energy Atlas.": "Akighir a steti: geoBoundaries (CC BY 4.0), er i er tom a mi ken Nigeria Energy Atlas nahan.",
+  "The smallest administrative area used here. Nigeria has about 9,300 wards; each is home to about 25,000 people on average.": "Ijiir i i hembe kpeghen cii i i er tom a mi heen yô. Naijeria ngu a ward er 9,300 nahan; hanma ward ngu a ior er 25,000 ken atô.",
+  "The results use WorldPop's 1 km population grid. The same population counted one point per ward (the first version of this atlas) gives the figures on the right. Distances barely change; the number of stations needed rises at the 1 km detail because scattered rural homes need more stations to reach.": "Akaa a i zua a mi yô ngu sha ikyav i ior i kilomita 1 i WorldPop. Aluer i ôr ior la vea ijiir môm sha hanma ward (er atlas ne yange lu sha hiihii nahan) yô, iyenge i ken uwegh u iyan la ka i due. Ica i gema kpuaa tseegh; iyenge i ajiir a mato a i gbe ishima yô ka i seer sha kilomita 1 sha ci u ayou a ken ityar a a sagher yô a soo ajiir a mato kpishi sha u zuan a ve.",
+  "In 7 states that are enrolled in the scheme, 30% or more of people live 20 km or more (straight line) from a public hospital that can treat an emergency. Funding and enrolment alone would show these states as covered.": "Ken steti 7 i i nyôr ken gbenda la yô, ior 30% shin i hemban ve lu kilomita 20 shin i hemban (sha gbenda u vough) a ya u been angev u gomoti u a fatyô u been angev u shighe u ican yô. Aluer i nenge sha inyaregh man mnyôr tseegh yô, steti ne vea due er i kar ve kure nahan.",
+  "NEMSAS has not published which states run a working service. The status below is compiled from dated public reports; a state marked \"no public report\" may still have a service. As of": "NEMSAS gber steti i i lu a iwasen i i eren tom yô ga. Mlu u ken ijime la i kohol sha ahura a ior cii a a lu a iyange yô; steti u i nger ér \"ahura a ior cii ngu ga\" yô alaghga ngu a iwasen kpa. Sha",
+  "Onboarded, per the Federal Ministry of Health (Aug 2026)": "I nyôr, er Federal Ministry of Health i kaa nahan (Uwer u Anigheni 2026)",
+  "Onboarded, no public report of a working service found": "I nyôr, kpa i zua a ahura a ior cii a iwasen i i eren tom yô ga",
+  "Onboarded and state scheme rolled out Aug 2026": "I nyôr shi steti hii gbenda na ken Uwer u Anigheni 2026",
+  "Not onboarded (as of Aug 2026)": "I nyôr ga (sha Uwer u Anigheni 2026)",
+  "Not participating as of Aug 2026": "Ngu ker ga sha Uwer u Anigheni 2026",
+  "NEMSAS pilot started in the FCT": "I hii mtimen u NEMSAS ken FCT",
+  "Emergency scheme status by state: compiled from TMS News (Aug 2026), Voice of Nigeria (Oct 2025), ThisDay (Oct 2025), Nairametrics (Jun 2025), The Whistler (Jul 2026) and Premium Times (Mar 2026); full list in data/nemsas_states.json.": "Mlu u steti ken gbenda u shighe u ican: i kohol ken TMS News (Uwer u Anigheni 2026), Voice of Nigeria (Uwer u Pue 2025), ThisDay (Uwer u Pue 2025), Nairametrics (Uwer u Ataratar 2025), The Whistler (Uwer u Utaankaruhar 2026) man Premium Times (Uwer u Utar 2026); i nger cii ken data/nemsas_states.json.",
+  "All 70,235 GRID3 v4.0 records with state, LGA, ward, level, ownership, status, coordinates and the referral flags used here (1 = yes). 9.7 MB.": "Akaa a GRID3 v4.0 cii 70,235 a steti, LGA, ward, ityôkyaa, or u a lu a mi yô, mlu, ijiir man ikyav i tindin mbaangev i i er tom a mi heen yô (1 = een). 9.7 MB.",
+  "10,993 ambulances in 35 states and union territories (2024); started with 30 in 2005. Average response 14 min in cities, 31 min rural (2019). Government pays capital and running costs.": "Mato a tôôn mbaangev 10,993 ken steti man ajiir a gomoti 35 (2024); i hii a mato 30 ken 2005. Shighe u mato ka a va yô ken atô ka minti 14 ken agar, minti 31 ken ityar (2019). Gomoti ka i tee mato shi i tee inyaregh i eren tom.",
+  "97.5% of 45,277 calls answered (2021–2025); 26 ambulance points and four bases; 36 mobile ICUs; 196 staff.": "I lumun ifon 97.5% ken ifon 45,277 (2021–2025); ajiir a mato 26 man ajiir a vesen anyiin; ICU u zenden 36; mba tom 196.",
+  "Emergency Medical Care Policy 2020–2030; counties run ambulances; insurer-funded emergency package with a toll-free number.": "Atindi a Ibee Angev i Shighe u Ican 2020–2030; counties ka i hemen mato a tôôn mbaangev; kompani u inshuran ka i tee iwasen i shighe u ican, a ifon u gratis.",
+  "Emergency ambulances for trauma and critical illness; a cheaper obstetric and referral transport fleet linked to PHCs (India 102, Ethiopia).": "Mato a tôôn mbaangev sha ci u ivihi man angev a taver; man mato a a lu kpuaa a tôôn ukasev mba ve lu a iyav man mbaangev mba i tindi ve yô, a a zough a ajiir a been angev i hiihii (India 102, Ethiopia).",
+  "Free national number; private operators run fleets under state contracts; 108 for emergencies, 102 for pregnant women and children.": "Ifon u tar cii u gratis; kompani u or iyol na ka i hemen mato sha mzough a steti; 108 sha ci u shighe u ican, 102 sha ci u ukasev mba ve lu a iyav man ônov.",
+  "More than 300 ambulances nationwide; studies found average journeys of about one hour; digital dispatch and hospital pre-alert now being added.": "Mato a tôôn mbaangev a hembe 300 ken tar cii; mkeren kwagh zua ér mzende ken atô ka hwa môm nahan; i ngu seer tindin mato sha kômputa man pasen ya u been angev hemen.",
+  "National agency with stations across districts; 307 ambulances added in 2020 under “one constituency, one ambulance”.": "Ijiir i gomoti i tar cii i i lu a ajiir a mato ken ajiir cii; i seer mato 307 ken 2020 sha gbenda u “ijiir môm, mato môm”.",
+  "Use the 5% BHCPF emergency line to pay per trip and for maintenance, fuel and crews; contract operators on performance (India, Ghana lesson).": "Er tom a 5% u BHCPF u i ver sha ci u shighe u ican yô sha u teen sha hanma mzende man sha u kuran mato, man mmai man mba tom; na kompani tom sha er ve eren tom yô (kwagh u se hen ken India, Ghana)."
+ },
+ "patterns": [
+  [/^(\d+) in every 100$/, function(m){ return 'ior ' + m[1] + ' ken hanma ior 100'; }],
+  [/^people in (.+?) live 20 km or more from a public hospital that takes emergencies(?:, ([\d.]+) times the national level\. It ranks (\d+)\w\w of 37 for distance to care\.|, well below the national level of (\d+) in 100\.|, close to the national level of (\d+) in 100\.) There is one public referral hospital for every ([\d,]+) people\.$/, function(m){ var t = 'ken ' + m[1] + ' ve lu kilomita 20 shin i hemban a ya u been angev u gomoti u a ngohol mbaangev mba shighe u ican yô'; if(m[2]) t += ', ka er kwagh u tar cii nahan ikyaa ' + m[2] + '. Steti ne ngu sha ' + m[3] + ' ken 37 sha ica i ibee angev.'; else if(m[4]) t += ', i kar ijime i kwagh u tar cii, ior ' + m[4] + ' ken 100 la kpishi.'; else t += ', ikyua a kwagh u tar cii, ior ' + m[5] + ' ken 100.'; return t + ' Ya u been angev u gomoti u i tindin mbaangev hen a mi yô ngu môm sha hanma ior ' + m[6] + '.'; }],
+  [/^([\d.]+) km to a public referral hospital$/, function(m){ return 'Kilomita ' + m[1] + ' zan zan ar ya u been angev u gomoti u i tindin mbaangev hen a mi yô'; }],
+  [/^([\d.]+)% of people$/, function(m){ return m[1] + '% u ior'; }],
+  [/^([\d,]+) mapped with coordinates$/, function(m){ return 'I ver ' + m[1] + ' sha ikyav i tar'; }],
+  [/^(\d+)% of all records$/, function(m){ return m[1] + '% u akaa a i nger cii'; }],
+  [/^([\d,]+) public · ([\d,]+) tertiary$/, function(m){ return m[1] + ' u gomoti · ' + m[2] + ' u sha utar'; }],
+  [/^1 public referral hospital per ([\d,]+) people$/, function(m){ return 'Ya u been angev u gomoti u i tindin mbaangev hen a mi yô môm sha ior ' + m[1]; }],
+  [/^([\d.]+ m) live 40 km\+ away$/, function(m){ return 'Ior ' + m[1] + ' ve lu kilomita 40+ a mi'; }],
+  [/^(\d+)% of Nigerians, ([\d.]+ m) people, live 20 km or more from a public referral hospital$/, function(m){ return m[1] + '% u mba Naijeria, ior ' + m[2] + ', ve lu kilomita 20 shin i hemban a ya u been angev u gomoti u i tindin mbaangev hen a mi yô'; }],
+  [/^In (\d+) states, (\d+)% or more of people live 20 km\+ from a public referral hospital$/, function(m){ return 'Ken steti ' + m[1] + ', ior ' + m[2] + '% shin i hemban ve lu kilomita 20+ a ya u been angev u gomoti u i tindin mbaangev hen a mi yô'; }],
+  [/^([\d.]+ m) people live 20 km or more, in a straight line, from a public hospital that can treat a serious emergency\. In (.+?) it is more than half of all residents\.$/, function(m){ return 'Ior ' + m[1] + ' ve lu kilomita 20 shin i hemban, sha gbenda u vough, a ya u been angev u gomoti u a fatyô u been angev u taver yô. Ken ' + m[2].replace(' and ', ' man ') + ' ka i hembe ior mba ve tile ker la cii atô.'; }],
+  [/^Placed at existing public health facilities, ([\d,]+) stations would put 95 in every 100 Nigerians within about 20 minutes of an ambulance\. The first ([\d,]+) would already reach half the country\.$/, function(m){ return 'Aluer i ver ajiir a mato a tôôn mbaangev ' + m[1] + ' sha ajiir a been angev a gomoti a a lu her yô, ior 95 ken hanma mba Naijeria 100 vea lu minti 20 nahan a mato a tôôn mbaangev. Ajiir ' + m[2] + ' a hiihii la ka a zua a atô u tar je.'; }],
+  [/^([\d,]+) stations put 95% of Nigerians within (\d+) km \(~(\d+) min\) of an ambulance$/, function(m){ return 'Ajiir a mato ' + m[1] + ' ka a ver mba Naijeria 95% ken kilomita ' + m[2] + ' (~minti ' + m[3] + ') a mato a tôôn mbaangev'; }],
+  [/^stations for 95% within (\d+) km \(~(\d+) min\)$/, function(m){ return 'ajiir a mato sha 95% ken kilomita ' + m[1] + ' (~minti ' + m[2] + ')'; }],
+  [/^([\d,]+) stations reach 90%$/, function(m){ return 'ajiir a mato ' + m[1] + ' ka a zua a 90%'; }],
+  [/^Stations for (9[05])% within (\d+) km$/, function(m){ return 'Ajiir a mato sha ' + m[1] + '% ken kilomita ' + m[2]; }],
+  [/^about (\d+) minutes by road$/, function(m){ return 'minti ' + m[1] + ' nahan sha gbenda'; }],
+  [/^reaches ([\d,]+) more people within (\d+) km$/, function(m){ return 'ka a zua a ior ' + m[1] + ' mbagen ken kilomita ' + m[2]; }],
+  [/^Rank ([\d,]+) of ([\d,]+) in the (\d+) km plan\.$/, function(m){ return 'Sha ' + m[1] + ' ken ' + m[2] + ' ken gbenda u kilomita ' + m[3] + '.'; }],
+  [/^Population 2025: ([\d,]+)$/, function(m){ return 'Ior ken 2025: ' + m[1]; }],
+  [/^Host: (.+)$/, function(m){ return 'Ijiir i been angev: ' + (m[1]==='unnamed public facility' ? 'ijiir i gomoti i i lu a iti ga yô' : m[1]); }],
+  [/^(.+) ward$/, function(m){ return 'Ward u ' + m[1]; }],
+  [/^Good access: a public hospital is ([\d.]+) km away\.$/, function(m){ return 'Ibee angev ngi ikyua: ya u been angev u gomoti ngu kilomita ' + m[1] + ' tseegh.'; }],
+  [/^Moderate access: the nearest public hospital is (\d+) km away, (.+) by road\.$/, function(m, tr){ return 'Ibee angev ngi ica kpuaa: ya u been angev u gomoti u a lu ikyua yô ngu kilomita ' + m[1] + ', ' + (tr(m[2]) || m[2]) + ' sha gbenda.'; }],
+  [/^Far from care: the nearest public hospital is (\d+) km away, (.+) by road\. Places like this would gain most from an ambulance service\.$/, function(m, tr){ return 'Ibee angev ngi ica: ya u been angev u gomoti u a lu ikyua yô ngu kilomita ' + m[1] + ', ' + (tr(m[2]) || m[2]) + ' sha gbenda. Ajiir er ne nahan ka a hemba zuan a iwasen sha mato a tôôn mbaangev.'; }],
+  [/^([\d.]+) km away \(straight line\) · (.+) by road$/, function(m, tr){ return 'kilomita ' + m[1] + ' (sha gbenda u vough) · ' + (tr(m[2]) || m[2]) + ' sha gbenda'; }],
+  [/^Point you picked \((.+)\)$/, function(m){ return 'Ijiir i ú tsough yô (' + m[1] + ')'; }],
+  [/^\(([\d,]+) not mapped\)$/, function(m){ return '(' + m[1] + ' ngu sha ikyav i tar ga)'; }]
+ ]
+});
+window.__tivAdd({
+ "text": {
+  "Results for": "Akaa a i zua a mi sha",
+  "Travel times are rough estimates. Call ahead to confirm services.": "Shighe u mzende ka mhen tseegh. Yila hemen sha u fan aluer iwasen ngi her.",
+  "public": "u gomoti", "tertiary": "u sha utar",
+  "status in register": "mlu ken takerada", "Status in GRID3": "Mlu ken GRID3",
+  "Functional": "Ngu eren tom", "Not-Functional": "Ngu eren tom ga", "Partially Functional": "Ngu eren tom kpuaa",
+  "Federal Government": "Gomoti u Tar Cii", "State Government": "Gomoti u Steti", "Local Government": "Gomoti u LGA",
+  "For Profit": "Sha ci u zuan a inyaregh", "Not For Profit": "Sha ci u zuan a inyaregh ga", "Military & Paramilitary Formations": "Ityev man ikpelaior i kuran tar"
+ },
+ "patterns": [
+  [/^about (?:(\d+) h ?)?(?:(\d+) min)?$/, function(m){ return (m[1] ? 'hwa ' + m[1] + (m[2] ? ' man minti ' + m[2] : '') : 'minti ' + m[2]) + ' nahan'; }],
+  [/^(.+) LGA \(centre\), (.+)$/, function(m){ return 'LGA u ' + m[1] + ' (atô), ' + m[2]; }]
+ ]
 });

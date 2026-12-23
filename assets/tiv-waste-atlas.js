@@ -237,3 +237,27 @@ window.__tivAdd({
   [/^([\d,]+) sites? shown(?: in (.+))?$/, function(m){ return 'I tese ajiir ' + m[1] + (m[2] ? ' ken ' + m[2] : ''); }]
  ]
 });
+
+/* Site pop-ups */
+window.__tivAdd({
+ "text": {
+  "Status:": "Mlu:", "Type:": "Inja:", "Size:": "Iyenge:", "Burning:": "Nanden:", "Found by:": "Or u zua a mi:",
+  "Still used:": "I lu yaren tom a i her:", "Waste seen:": "Akaa a i kende kera a i nenge yô:", "Within 100 m of water:": "Ngu ken mita 100 a mngerem:",
+  "Nearest homes:": "Ayou a a lu ikyua yô:", "There for:": "Ngu her ica i:",
+  "Authorised (recognised by ESWAMA)": "I ne ian (ESWAMA i fa)", "Unauthorised, started by residents": "I ne ian ga, ior mba ijiir la hii",
+  "Authorised (ESWAMA)": "I ne ian (ESWAMA)", "Unauthorised": "I ne ian ga",
+  "Mostly roadside and campus collection points, too small for Sentinel-2; use the high-res imagery.": "Kpishi ka ajiir a kohol akaa a i kende kera sha akighir a igbenda man ken makeranta, a kar kpuaa sha ci u Sentinel-2; er tom a ikyav i tar i i lu vough yô.",
+  "Coordinates are given to two decimal places (±~1 km).": "I nger ijiir sha ityôkyaa ahar ken ijime i nomba (±~1 km).",
+  "The tag says landfill, not whether it is still open. Check the imagery.": "Iti la tese ér ka ijiir i kenden akaa kera, kpa i tese aluer i lu yaren tom a i her yô ga. Nenge ikyav i tar.",
+  "Latest Sentinel-2 ↗": "Sentinel-2 u hegen ↗", "Google satellite ↗": "Ikyav i tar i Google ↗",
+  "Photo of the reported site": "Foto u ijiir i i ôr kwagh na yô"
+ },
+ "patterns": [
+  [/^(.+) State · site (\d+) of (\d+)$/, function(m){ return 'Steti u ' + m[1] + ' · ijiir ' + m[2] + ' ken ' + m[3]; }],
+  [/^(.+) State$/, function(m){ return 'Steti u ' + m[1]; }],
+  [/^OpenStreetMap data as of (.+)$/, function(m){ return 'Akaa a OpenStreetMap sha ' + m[1]; }],
+  [/^Reviewed (.+)$/, function(m){ return 'I time sha ' + m[1]; }],
+  [/^Reported (\S*)(?: · approved (.+))?$/, function(m){ return 'I ôr sha ' + m[1] + (m[2] ? ' · i lumun sha ' + m[2] : ''); }],
+  [/^([\d.]+) ha \(measured from satellite\)$/, function(m){ return m[1] + ' ha (i tôô iyenge sha ikyav i tar)'; }]
+ ]
+});
