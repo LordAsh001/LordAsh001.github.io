@@ -38,7 +38,7 @@ window.LARA_TIV = {
   jg_s9: "<b>I kende i? Za hemen.</b> Yar tom a mkaanem ma ve ôr la, seer takerada wou a doon, maa tindi i hen takerada i mbakeren kwagh i hemen ken takerada wou. Ityakerada kpishi i i nger kera yô, i kende i ape ugen hiihii.",
   jg_s10: "<b>I lumun!</b> Kar takerada i masejime dedoo. Maa tese ior tom wou: ver takerada i i lumun la ape takerada i mbakeren kwagh ia lumun yô, man ver i ken ORCID wou.",
   jg_fees: "<b>Sha ci u inyaregh i ngeren.</b> Takerada i mbakeren kwagh i hanma or nana ôr gratis kpishi ka i pine inyaregh sha u ngeren. Cii man u na inyaregh môm ga yô, kar aluer takerada la ia de inyaregh shin ia kpeghe i yô: kpishi ka i er nahan sha ci u mbangeren mba ken uutar mba inyaregh i lu kpeghee yô. Shi umbur ér takerada i mbakeren kwagh i ior ve teen sha u ôron yô kpishi ka i pine inyaregh sha u ngeren ga.",
-  tab_request: "Zua a takerada", tab_refs: "Takerada i ityakerada", tab_board: "Ijiir i mpin", tab_mine: "Mpin wam", tab_impact: "Mtsera", tab_profile: "Kwagh u pasen mo", tab_rules: "Atindi", tab_admin: "Ortamen",
+  aria_route: "Er i eren tom sha mpin yô", tab_request: "Zua a takerada", tab_refs: "Takerada i ityakerada", tab_board: "Ijiir i mpin", tab_mine: "Mpin wam", tab_impact: "Mtsera", tab_profile: "Kwagh u pasen mo", tab_rules: "Atindi", tab_admin: "Ortamen",
   step1_n: "ITYÔKYAA 1", step2_n: "ITYÔKYAA 2", step3_n: "ITYÔKYAA 3", step4_n: "ITYÔKYAA 4",
   step1_t: "Takerada i gratis sha gbenda u tindi", step1_d: "Se kar Unpaywall, OpenAlex, CORE, Europe PMC, Semantic Scholar, arXiv, Zenodo man agen.",
   step2_d: "Kar gbenda u makeranta wou i lu a mi sha u ôron takerada i mbakeren kwagh gratis shin sha inyaregh kpeghee yô.",
