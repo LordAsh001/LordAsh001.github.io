@@ -326,3 +326,13 @@ window.__tivAdd({
   "Show me where": "Tesem ape"
  }
 });
+
+/* Additions after a coverage check */
+window.__tivAdd({
+ "text": {
+  "Facilities in the national register by level of care. Primary care is a clinic or health centre; secondary and tertiary are hospitals.": "Ajiir a been angev ken takerada u gomoti u tar cii sha ityôkyaa i ibee angev. Ibee angev i hiihii ka kiriki shin ijiir i been angev; i sha uhar man i sha utar yô ka ya u been angev.",
+  "Not an official survey: boundaries and locations are approximate, from open data, and not for land, legal, navigation or engineering use. Not a directory for emergencies: in an emergency call 112. Facility records are GRID3's and may be out of date; ambulance figures are planning estimates.": "Ka mtimen u gomoti ga: akighir man ajiir ngu vough vough ga, i dugh a ken akaa a i nger a i bugh a bugh, man i ka sha ci u tar, atindi, zenden sha gbenda shin tom u injinia ga. Ka takerada u yaren tom a mi ken shighe u ican ga: ken shighe u ican yila 112. Akaa a ajiir a been angev ka a GRID3, shi alaghga a kera a lu sha mimi hegen ga; iyenge i mato a tôôn mbaangev ka mhen u veren gbenda tseegh.",
+  "\"Functional\" status is unknown or not recorded for 49% of records; a mapped hospital may not offer 24-hour emergency care.": "I fa aluer ijiir i been angev ngi eren tom shin ngi eren ga ga, shin i nger ga sha 49% u akaa a i nger cii; ya u been angev u a lu sha ikyav i tar yô alaghga ngu been angev ken shighe u ican hwa 24 ga.",
+  "The 1 km grid counts people where WorldPop estimates they live; in a country without a census since 2006, these are model estimates.": "Ikyav i kilomita 1 ka i ôr ior ape WorldPop a hen ér ve tile yô; ken tar u i ôr ior ga hiihii sha 2006 yô, iyenge ne ka mhen u i maa sha kômputa."
+ }
+});

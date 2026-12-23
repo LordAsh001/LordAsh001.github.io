@@ -226,3 +226,14 @@ window.__tivAdd({
  },
  "title": "Nigeria Waste Sites Atlas · Ajiir a i kenden akaa kera ken Naijeria"
 });
+
+/* Additions after a coverage check */
+window.__tivAdd({
+ "text": {
+  "⬇ Download GIS data": "⬇ Tôô akaa a GIS",
+  "Documented in studies, location not yet pinned (": "I nger ken mkeren kwagh, kpa i ver ijiir i vough sha ikyav i tar ga hegen ("
+ },
+ "patterns": [
+  [/^([\d,]+) sites? shown(?: in (.+))?$/, function(m){ return 'I tese ajiir ' + m[1] + (m[2] ? ' ken ' + m[2] : ''); }]
+ ]
+});

@@ -309,3 +309,16 @@ window.__tivAdd({
   "Partnership family": "Akumaor a Mzough"
  }
 });
+
+/* Additions after a coverage check */
+window.__tivAdd({
+ "text": {
+  "How wastewater engineering and resource recovery touch each goal: 9 goals directly, 8 indirectly. Select a goal for details.": "Er injinia u mngerem ma bo man mkoson u akaa a dugh ken mngerem ma bo a zough a hanma kwagh u ishima yô: akaa a ishima 9 sha gbenda u vough, 8 sha gbenda ugen. Tsough kwagh u ishima sha u nengen akaa a ker.",
+  "Select a goal to see which goals it tends to reinforce (+) and where it can pull against them (−). Goals marked ± can do both.": "Tsough kwagh u ishima sha u nengen akaa a ishima a u wasen (+) man ape u fatyô u vihin a (−) yô. Akaa a ishima a i ver ± yô ka a er ahar cii."
+ },
+ "patterns": [
+  [/^(synergy|trade-off)\s*$/, function(m){ return m[1]==='synergy' ? 'mzough u wasen' : 'mkposo u vihin'; }],
+  [/^trade-off\s+Select a goal to begin\.$/, function(){ return 'mkposo u vihin \u00a0 Tsough kwagh u ishima sha u hiin.'; }],
+  [/^Open full profile of SDG (\d+)$/, function(m){ return 'Bugh akaa cii a SDG ' + m[1]; }]
+ ]
+});

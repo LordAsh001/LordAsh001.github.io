@@ -82,3 +82,15 @@ window.__tivAdd({
   "For learning and research: built-in values are general guidance, not professional advice. Check the laws, standards and sources that apply to you.": "Sha ci u ihenen man tom u keren kwagh: akaa a i ver ker hiihii ka i tesen gbenda tseegh, ka kwaghwan u mbafanyô ga. Kar atindi, akaa a i soo man ajiir a a lu sha tom wou yô."
  }
 });
+
+/* Additions after a coverage check: map controls and archive notes shared by several tools */
+window.__tivAdd({
+ "text": {
+  "Zoom in": "Kporom ikyua",
+  "Zoom out": "Kar ica",
+  "Layers": "Ajiir a ikyav i tar"
+ },
+ "patterns": [
+  [/^Archived on Zenodo with a DOI; the DOI (?:above )?always resolves to the latest archived version\. Live (atlas|tool): (\S+)$/, function(m){ return 'I koso sha Zenodo a DOI; DOI la ka u tese hanma shighe sha kwagh u i koso hegen yô. ' + (m[1]==='atlas' ? 'Atlas' : 'Kwagh ne') + ' sha intanet: ' + m[2]; }]
+ ]
+});
