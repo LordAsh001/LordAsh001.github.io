@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "sources": [
   {
    "source": "Opportunities for Africans",
@@ -8,8 +8,8 @@
   },
   {
    "source": "Opportunity Desk",
-   "ok": true,
-   "items": 5
+   "ok": false,
+   "error": "The read operation timed out"
   },
   {
    "source": "Opportunities Corners",
@@ -19,12 +19,12 @@
   {
    "source": "Scholarship Region",
    "ok": true,
-   "items": 7
+   "items": 8
   },
   {
    "source": "Opportunities for Youth",
    "ok": true,
-   "items": 5
+   "items": 6
   },
   {
    "source": "Commonwealth Scholarship Commission",
@@ -56,6 +56,70 @@
   }
  ],
  "items": [
+  {
+   "title": "Dubai Business Associates Program 2027 (Fully Funded)",
+   "link": "https://opportunitiescorners.com/dubai-business-associates-program-2027/",
+   "date": "2026-12-23",
+   "source": "Opportunities Corners",
+   "official": false,
+   "ids": [],
+   "summary": "The Dubai Business Associates Program 2027 (DBA Year 13) is now accepting applications from talented graduates and early-career professionals worldwide. This is a fully funded nine-month professional…",
+   "seen": "2026-12-23"
+  },
+  {
+   "title": "Youth Ambassadors Program 2027: Fully Funded International Exchange Opportunities for U.S. High School Students and Adult Mentors",
+   "link": "https://opportunitiesforyouth.org/2026/12/23/youth-ambassadors-program-2027-fully-funded-international-exchange-opportunities-for-u-s-high-school-students-and-adult-mentors/",
+   "date": "2026-12-23",
+   "source": "Opportunities for Youth",
+   "official": false,
+   "ids": [],
+   "summary": "The Youth Ambassadors Program – U.S.A. 2027 is offering exciting, fully funded international and domestic cultural exchange opportunities for American high school students aged 15–17 and adult mentor…",
+   "seen": "2026-12-23"
+  },
+  {
+   "title": "UNIQLO Global Management Program 2027 in Japan: Fully Funded Six-Day Leadership Programme for Undergraduate and Postgraduate Students Worldwide",
+   "link": "https://opportunitiesforyouth.org/2026/12/23/uniqlo-global-management-program-2027-in-japan-fully-funded-six-day-leadership-programme-for-undergraduate-and-postgraduate-students-worldwide/",
+   "date": "2026-12-23",
+   "source": "Opportunities for Youth",
+   "official": false,
+   "ids": [],
+   "summary": "Are you an undergraduate or postgraduate student aspiring to become a global business leader? Would you like to gain first-hand experience in international business, interact with senior executives o…",
+   "seen": "2026-12-23"
+  },
+  {
+   "title": "EMILDAI 2027–2029 Scholarships: Study for a Master’s Degree in Europe with a Fully Funded Erasmus Mundus Scholarship Worth €1,400 Monthly",
+   "link": "https://opportunitiesforyouth.org/2026/12/23/emildai-2027-2029-scholarships-study-for-a-masters-degree-in-europe-with-a-fully-funded-erasmus-mundus-scholarship-worth-e1400-monthly/",
+   "date": "2026-12-23",
+   "source": "Opportunities for Youth",
+   "official": false,
+   "ids": [
+    "erasmus"
+   ],
+   "summary": "Are you an ambitious graduate looking to pursue an international master’s degree in Europe, develop advanced expertise in digital technologies, data governance or cybersecurity, and gain exposure to …",
+   "seen": "2026-12-23"
+  },
+  {
+   "title": "Fully Funded PhD Studentship in Public Leadership and Social Enterprise at The Open University, UK – 2027/2028",
+   "link": "https://opportunitiesforyouth.org/2026/12/23/fully-funded-phd-studentship-in-public-leadership-and-social-enterprise-at-the-open-university-uk-2027-2028/",
+   "date": "2026-12-23",
+   "source": "Opportunities for Youth",
+   "official": false,
+   "ids": [],
+   "summary": "Are you an aspiring researcher interested in public leadership, social entrepreneurship, inclusion, entrepreneurial identity, and the role of business in addressing social inequalities? The Open Univ…",
+   "seen": "2026-12-23"
+  },
+  {
+   "title": "Introducing our new Commonwealth Scholarship Commissioners",
+   "link": "https://cscuk.fcdo.gov.uk/introducing-our-new-commonwealth-scholarship-commissioners/",
+   "date": "2026-12-22",
+   "source": "Commonwealth Scholarship Commission",
+   "official": true,
+   "ids": [
+    "csc-masters"
+   ],
+   "summary": "We are delighted to announce that six new Commissioners will be joining the Commonwealth Scholarship Commission in the UK from 1 January 2027. The new Commissioners have been appointed by Kirsty McNe…",
+   "seen": "2026-12-23"
+  },
   {
    "title": "International Volunteer Fellowship Azerbaijan 2027 | Fully Funded",
    "link": "https://opportunitiescorners.com/international-volunteer-fellowship-azerbaijan/",
@@ -145,6 +209,96 @@
    "ids": [],
    "summary": "The United Nations Educational, Scientific and Cultural Organization (UNESCO) has officially opened the 2026/2027 call for nominations for the prestigious UNESCO Kalinga Prize for the Popularization …",
    "seen": "2026-12-22"
+  },
+  {
+   "title": "GREAT Scholarship at Anglia Ruskin University 2027 | How To Apply",
+   "link": "https://www.scholarshipregion.com/anglia-ruskin-great-scholarship/",
+   "date": "2026-12-22",
+   "source": "Scholarship Region",
+   "official": false,
+   "ids": [],
+   "summary": "Applications are now open for the 2027 GREAT Scholarship at Anglia Ruskin University. The GREAT Scholarship at Anglia Ruskin University gives £10,000 towards the tuition fees of a master’s student fr…",
+   "seen": "2026-12-23"
+  },
+  {
+   "title": "Barcelona School of Economics Masters Scholarships 2027 | Fully Funded",
+   "link": "https://www.scholarshipregion.com/barcelona-school-of-economics-masters/",
+   "date": "2026-12-22",
+   "source": "Scholarship Region",
+   "official": false,
+   "ids": [],
+   "summary": "Applications are now open for the 2027 Barcelona School of Economics Scholarships. The Barcelona School of Economics Scholarships offer tuition waivers of up to 100% and a limited number of fully fun…",
+   "seen": "2026-12-23"
+  },
+  {
+   "title": "KU Leuven Scholarship for African Students in Belgium 2027 | Fully Funded",
+   "link": "https://www.scholarshipregion.com/ku-leuven-scholarship-for-africa/",
+   "date": "2026-12-22",
+   "source": "Scholarship Region",
+   "official": false,
+   "ids": [],
+   "summary": "Applications are now open for the 2027 KU Leuven Scholarship for Africa. The KU Leuven Scholarship for Africa is a fully funded master’s award for an outstanding African student at KU Leuven, Belgium…",
+   "seen": "2026-12-23"
+  },
+  {
+   "title": "KI Global Masters Scholarships for International Students 2027 | How To Apply",
+   "link": "https://www.scholarshipregion.com/ki-global-scholarship/",
+   "date": "2026-12-22",
+   "source": "Scholarship Region",
+   "official": false,
+   "ids": [],
+   "summary": "Applications are now open for the 2027 KI Global Masters Scholarship. The KI Global Masters Scholarship pays the full tuition fees of international students admitted to Karolinska Institutet’s global…",
+   "seen": "2026-12-23"
+  },
+  {
+   "title": "Nottingham Trent University Scholarships for International Students 2027 | How To Apply",
+   "link": "https://www.scholarshipregion.com/nottingham-trent-university-scholarship/",
+   "date": "2026-12-22",
+   "source": "Scholarship Region",
+   "official": false,
+   "ids": [],
+   "summary": "Applications are now open for the 2027 Nottingham Trent University Scholarships for international students. The Nottingham Trent University Scholarships offer from £2,000 up to 50% off tuition fees f…",
+   "seen": "2026-12-23"
+  },
+  {
+   "title": "Geneva Graduate Institute Scholarships in Switzerland 2027 | Apply Now",
+   "link": "https://www.scholarshipregion.com/geneva-graduate-institute-scholarships/",
+   "date": "2026-12-22",
+   "source": "Scholarship Region",
+   "official": false,
+   "ids": [],
+   "summary": "Applications are now open for the 2027 Geneva Graduate Institute Scholarships. The Geneva Graduate Institute Scholarships provide full and partial funding to international students admitted to master…",
+   "seen": "2026-12-23"
+  },
+  {
+   "title": "All Nations Fellowship International Scholarship 2027 | Step-by-Step Guide",
+   "link": "https://www.scholarshipregion.com/all-nations-fellowship-international-scholarship/",
+   "date": "2026-12-22",
+   "source": "Scholarship Region",
+   "official": false,
+   "ids": [],
+   "summary": "The All Nations Fellowship International Scholarship supports full-time undergraduate students who are born-again Christians and actively serve in their church. It is offered by the ANFI Foundation, …",
+   "seen": "2026-12-23"
+  },
+  {
+   "title": "Harvard Kennedy School Carr-Ryan Center Fellowship 2027–2028: Apply for a Human Rights Research Fellowship at Harvard University",
+   "link": "https://opportunitiesforyouth.org/2026/12/22/harvard-kennedy-school-carr-ryan-center-fellowship-2027-2028-apply-for-a-human-rights-research-fellowship-at-harvard-university/",
+   "date": "2026-12-22",
+   "source": "Opportunities for Youth",
+   "official": false,
+   "ids": [],
+   "summary": "The Carr-Ryan Center for Human Rights at Harvard Kennedy School is inviting applications for its 2027–2028 Carr-Ryan Center Fellowship, an academic and professional affiliation designed for scholars,…",
+   "seen": "2026-12-23"
+  },
+  {
+   "title": "Constellations Fellowship 2027: Apply for Paid Remote Climate Change Fellowships Worldwide and Earn a $1,000 Stipend",
+   "link": "https://opportunitiesforyouth.org/2026/12/22/constellations-fellowship-2027-apply-for-paid-remote-climate-change-fellowships-worldwide-and-earn-a-1000-stipend/",
+   "date": "2026-12-22",
+   "source": "Opportunities for Youth",
+   "official": false,
+   "ids": [],
+   "summary": "Are you a student or recent graduate looking for an international fellowship that will allow you to gain practical professional experience, develop valuable career skills, contribute to climate actio…",
+   "seen": "2026-12-23"
   },
   {
    "title": "OHCHR Minorities Fellowship 2027 in Switzerland (Fully Funded)",
@@ -1539,164 +1693,6 @@
    "ids": [],
    "summary": "Are you a young African working to promote peace, prevent conflicts, encourage intercultural understanding or strengthen relationships between different religious and cultural communities? Do you lea…",
    "seen": "2026-12-11"
-  },
-  {
-   "title": "Youth Climate Grants 2026: Get Up to $1,000 for Your Climate Action Project",
-   "link": "https://opportunitiesforyouth.org/2026/12/11/youth-climate-grants-2026-get-up-to-1000-for-your-climate-action-project/",
-   "date": "2026-12-11",
-   "source": "Opportunities for Youth",
-   "official": false,
-   "ids": [],
-   "summary": "Have a climate solution for your community? Youth climate grants of up to US$1,000 are open until December 31, 2026. The Global Youth Climate Action Fund (GYCAF) will select up to five youth-led proj…",
-   "seen": "2026-12-11"
-  },
-  {
-   "title": "Erasmus Mundus Groundwater Masters Scholarship 2027 (€1,400 Monthly) | How To Apply",
-   "link": "https://www.scholarshipregion.com/groundwatch-erasmus-mundus-scholarship/",
-   "date": "2026-12-11",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [
-    "erasmus"
-   ],
-   "summary": "Applications are open for the Erasmus Mundus Groundwater Masters Scholarship 2027 (GroundwatCh), a fully funded two-year master’s in Groundwater and Global Change offered in Portugal, the Netherlands…",
-   "seen": "2026-12-12"
-  },
-  {
-   "title": "FIPDes Erasmus Mundus Scholarship 2027 for International Students | Step-by-Step",
-   "link": "https://www.scholarshipregion.com/fipdes-erasmus-mundus-scholarship/",
-   "date": "2026-12-11",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [
-    "erasmus"
-   ],
-   "summary": "Applications are open for the FIPDes Erasmus Mundus Scholarship 2027, a fully funded two-year master’s in Food Innovation and Product Design across France, Italy, Sweden, Ireland and Ghana. Each scho…",
-   "seen": "2026-12-12"
-  },
-  {
-   "title": "IMSISS Erasmus Mundus Scholarship 2027 for International Students | How To Apply",
-   "link": "https://www.scholarshipregion.com/imsiss-erasmus-mundus-scholarship/",
-   "date": "2026-12-11",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [
-    "erasmus"
-   ],
-   "summary": "Applications are open for the IMSISS Erasmus Mundus Scholarship 2027, a fully funded two-year master’s in Security, Intelligence and Strategic Studies led by the University of Glasgow. Scholars study…",
-   "seen": "2026-12-12"
-  },
-  {
-   "title": "2027 Stipendium Hungaricum Scholarships for International Students | Fully Funded",
-   "link": "https://www.scholarshipregion.com/stipendium-hungaricum-scholarship/",
-   "date": "2026-12-11",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [
-    "hungaricum"
-   ],
-   "summary": "Applications for the 2027/28 Stipendium Hungaricum Scholarships are now open for international students. The Government of Hungary Scholarships cover tuition, accommodation, monthly stipends, and hea…",
-   "seen": "2026-12-12"
-  },
-  {
-   "title": "Hope Nation Scholarship: ₦250K Award, Laptops & Internship",
-   "link": "https://www.scholarshipregion.com/hope-nation-scholarship/",
-   "date": "2026-12-11",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "The Hope Nation Scholarship is a scholarship, discipleship and mentorship programme for the University of Lagos students, from The Hope Nation Church. This year, four students will receive support to…",
-   "seen": "2026-12-12"
-  },
-  {
-   "title": "2027 TKA Solid Foundation Scholarship for University/Polytechnic Students (APPLY)",
-   "link": "https://www.scholarshipregion.com/tka-solid-foundation-scholarship/",
-   "date": "2026-12-11",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "The Timothy Kolawole Adebanjo (TKA) Solid Foundation is pleased to welcome applications for its 2027 Nigerian College/University Scholarship Program. The TKA Solid Foundation Scholarship includes tui…",
-   "seen": "2026-12-12"
-  },
-  {
-   "title": "Great Ife Alumni Association Scholarship For Undergraduates 2026 | How To Apply",
-   "link": "https://www.scholarshipregion.com/great-ife-alumni-association-scholarship/",
-   "date": "2026-12-11",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "The DFW Branch of the Great Ife Alumni Association Inc., USA, is offering its annual scholarship to undergraduate students of Obafemi Awolowo University (OAU), Ile-Ife, Nigeria. The scholarship suppo…",
-   "seen": "2026-12-12"
-  },
-  {
-   "title": "2027 IEHF Scholarship (Issele-Mkpitime Empowerment Hub Foundation): ₦750,000 Awards",
-   "link": "https://www.scholarshipregion.com/iehf-scholarship/",
-   "date": "2026-12-11",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "Issele-Mkpitime Empowerment Hub Foundation (IEHF) welcomes applications for the 2026/2027 scholarship programme. The iEHF Scholarship guidance and mentoring alongside financial support of up to ₦750,…",
-   "seen": "2026-12-12"
-  },
-  {
-   "title": "2027 HillCity Foundation Scholarship – Educational Support Programme (ESP) For Nigerians | How To Apply",
-   "link": "https://www.scholarshipregion.com/hillcity-foundation-scholarship/",
-   "date": "2026-12-11",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "HillCity Foundation Scholarship is welcoming applications for the 2027 Educational Foundation Support Programme (ESP) for Nigerian undergraduate students. The HillCity Foundation Educational Support …",
-   "seen": "2026-12-12"
-  },
-  {
-   "title": "2026/27 Abdulkabir Aliu Foundation Scholarship | Step-by-Step Process",
-   "link": "https://www.scholarshipregion.com/abdulkabir-aliu-foundation-scholarship/",
-   "date": "2026-12-11",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "The Abdulkabir Aliu Foundation Scholarship offers full scholarship opportunities for undergraduate and postgraduate students to study in Nigeria and abroad. The AAF Scholarship 2026 includes a ₦350,0…",
-   "seen": "2026-12-12"
-  },
-  {
-   "title": "AI Research Fellowship 2027: CFI Invites Global Researchers and Policy Professionals to Apply for Up to US$50,000",
-   "link": "https://opportunitiesforyouth.org/2026/12/11/ai-research-fellowship-2027-cfi-invites-global-researchers-and-policy-professionals-to-apply-for-up-to-us50000/",
-   "date": "2026-12-11",
-   "source": "Opportunities for Youth",
-   "official": false,
-   "ids": [],
-   "summary": "The Center for Financial Inclusion (CFI) AI Research Fellows Program 2027 is offering an exciting opportunity for experienced researchers and policy professionals to contribute to important global di…",
-   "seen": "2026-12-12"
-  },
-  {
-   "title": "Celebrating the impact of Commonwealth Alumni in Nigeria",
-   "link": "https://cscuk.fcdo.gov.uk/celebrating-the-impact-of-commonwealth-alumni-in-nigeria/",
-   "date": "2026-12-10",
-   "source": "Commonwealth Scholarship Commission",
-   "official": true,
-   "ids": [],
-   "summary": "UK alumni in Nigeria came together at the British High Commissioner’s Residence in Abuja on 03 December to renew professional ties and celebrate the contributions of UK scholarship and fellowship alu…",
-   "seen": "2026-12-10"
-  },
-  {
-   "title": "European Master's in Sexology",
-   "link": "https://www.emsex.eu/",
-   "date": "2026-12-10",
-   "source": "Erasmus Mundus catalogue (EACEA)",
-   "official": true,
-   "ids": [],
-   "summary": "EMSEX - Project overview https://erasmus-plus.ec.europa.eu/projects/search/details/101325621",
-   "seen": "2026-12-10"
-  },
-  {
-   "title": "10 Scholarship Opportunities Currently Open – December 10, 2026",
-   "link": "https://opportunitydesk.org/2026/12/10/10-scholarship-opportunities-currently-open-december-10-2026/",
-   "date": "2026-12-10",
-   "source": "Opportunity Desk",
-   "official": false,
-   "ids": [],
-   "summary": "1. University of Nottingham Developing Solutions Masters Scholarship 2027-2028The University of Nottingham Developing Solutions Masters Scholarship supports international students from Africa, India …",
-   "seen": "2026-12-10"
   }
  ]
 }
