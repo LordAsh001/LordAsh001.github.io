@@ -1908,6 +1908,13 @@
           "collection": "The Ash Remembers (TAR)",
           "items": [
             {
+              "title": "They Come Anyway",
+              "year": "2026",
+              "image": "/images/poem-they-come-anyway.png",
+              "hidden": false,
+              "text": "You wake up in the morning,\nAnd all seems well.\n\nThe day starts full of hope,\nThen bad news rings the bell.\n\n“Why today?”\nYou ask again.\n\nGood news knocks so rarely;\nBad news just walks in.\n\nReady or not, good or bad,\nThey come anyway."
+            },
+            {
               "title": "The Inevitable Journey",
               "year": "2026",
               "image": "/images/poem-the-inevitable-journey.png",
