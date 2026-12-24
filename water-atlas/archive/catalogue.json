@@ -173,10 +173,10 @@
    "source": "GloFAS, Copernicus Emergency Management Service",
    "licence": "Copernicus licence; free with attribution",
    "update": "Daily",
-   "rows": 3564,
+   "rows": 3634,
    "first": "2026-10-10",
-   "last": "2026-12-23",
-   "bytes": 502533,
+   "last": "2026-12-24",
+   "bytes": 512364,
    "fields": [
     {
      "name": "date",
@@ -593,5 +593,5 @@
   }
  ],
  "citation": "Amool, S. H. (2026). Nigeria Water Resources Atlas: data archive [Data set]. https://shagbaor.com/water-atlas/archive/",
- "generated": "2026-12-23T18:02Z"
+ "generated": "2026-12-24T03:34Z"
 }
