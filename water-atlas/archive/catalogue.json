@@ -458,10 +458,10 @@
    "source": "Nigerian Meteorological Agency (NiMet) Weather API",
    "licence": "Credit NiMet",
    "update": "Daily",
-   "rows": 10395,
+   "rows": 10560,
    "first": "2026-10-10",
-   "last": "2026-12-23",
-   "bytes": 818420,
+   "last": "2026-12-24",
+   "bytes": 831356,
    "fields": [
     {
      "name": "issued",
@@ -593,5 +593,5 @@
   }
  ],
  "citation": "Amool, S. H. (2026). Nigeria Water Resources Atlas: data archive [Data set]. https://shagbaor.com/water-atlas/archive/",
- "generated": "2026-12-24T11:48Z"
+ "generated": "2026-12-24T23:42Z"
 }
