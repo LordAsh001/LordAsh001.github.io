@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "sources": [
   {
    "source": "Opportunities for Africans",
@@ -9,7 +9,7 @@
   {
    "source": "Opportunity Desk",
    "ok": true,
-   "items": 2
+   "items": 6
   },
   {
    "source": "Opportunities Corners",
@@ -19,7 +19,7 @@
   {
    "source": "Scholarship Region",
    "ok": true,
-   "items": 8
+   "items": 6
   },
   {
    "source": "Opportunities for Youth",
@@ -56,6 +56,66 @@
   }
  ],
  "items": [
+  {
+   "title": "Hospital Partnerships Alliance Global Innovation Challenge 2027 (up to €1.5 million in seed funding)",
+   "link": "https://opportunitydesk.org/2026/12/25/hospital-partnerships-alliance-global-innovation-challenge-2027/",
+   "date": "2026-12-25",
+   "source": "Opportunity Desk",
+   "official": false,
+   "ids": [],
+   "summary": "Deadline: January 17, 2027 Applications are open for the Hospital Partnerships Alliance Global Innovation Challenge 2027. Healthcare is entering a period of profound transformation. Demographic shift…",
+   "seen": "2026-12-25"
+  },
+  {
+   "title": "Elevate Africa Fellowship 2027 for African Professionals",
+   "link": "https://opportunitydesk.org/2026/12/25/elevate-africa-fellowship-2027/",
+   "date": "2026-12-25",
+   "source": "Opportunity Desk",
+   "official": false,
+   "ids": [],
+   "summary": "Deadline: January 3, 2027 Applications are open for the Elevate Africa Fellowship 2027. The Elevate Africa Fellowship (EAF) is a prestigious mid‑career pan‑African leadership program for professional…",
+   "seen": "2026-12-25"
+  },
+  {
+   "title": "Physical AI Fellowship 2027 for Startups",
+   "link": "https://opportunitydesk.org/2026/12/25/physical-ai-fellowship-2027/",
+   "date": "2026-12-25",
+   "source": "Opportunity Desk",
+   "official": false,
+   "ids": [],
+   "summary": "Deadline: January 29, 2027 Applications are invited for the Physical AI Fellowship 2027. The Physical AI Fellowship, powered by AWS, NVIDIA, and MassRobotics, is an 8-week virtual program designed to…",
+   "seen": "2026-12-25"
+  },
+  {
+   "title": "Constellations Fellowship Spring 2027 ($1,000 stipend)",
+   "link": "https://opportunitydesk.org/2026/12/25/constellations-fellowship-spring-2027/",
+   "date": "2026-12-25",
+   "source": "Opportunity Desk",
+   "official": false,
+   "ids": [],
+   "summary": "Deadline: January 3, 2027 Applications for the Constellations Fellowship Spring 2027 are open. The Constellations Fellowship offers 12-14 weeks of 100% remote, entry-level career experience in the fi…",
+   "seen": "2026-12-25"
+  },
+  {
+   "title": "AIJN Investigative Story Grants & Mentorship Programme 2027 (up to $10,000)",
+   "link": "https://opportunitydesk.org/2026/12/25/aijn-investigative-story-grants-mentorship-programme-2027/",
+   "date": "2026-12-25",
+   "source": "Opportunity Desk",
+   "official": false,
+   "ids": [],
+   "summary": "Deadline: January 25, 2027 Applications are open for the AIJN Investigative Story Grants & Mentorship Programme 2027. The African Investigative Journalism Network is offering grants for collaborative…",
+   "seen": "2026-12-25"
+  },
+  {
+   "title": "BlueDot Impact Deep Field Fellowship 2027 (Funded trip to San Francisco + $10,000 stipend)",
+   "link": "https://opportunitydesk.org/2026/12/25/bluedot-impact-deep-field-fellowship-2027/",
+   "date": "2026-12-25",
+   "source": "Opportunity Desk",
+   "official": false,
+   "ids": [],
+   "summary": "Deadline: January 24, 2027 Applications for the BlueDot Impact Deep Field Fellowship 2027 are now open. AI companies are trying to build machines that are more capable than all humans at all tasks. I…",
+   "seen": "2026-12-25"
+  },
   {
    "title": "World Learning Youth Ambassadors U.S.A Program 2027 (Fully-funded)",
    "link": "https://opportunitydesk.org/2026/12/24/youth-ambassadors-usa-program-2027/",
@@ -149,6 +209,36 @@
    "ids": [],
    "summary": "Are you a British Muslim planning to pursue a Master’s degree at a UK university? The Aziz Foundation Masters Scholarships 2027/28 offer an opportunity to receive 100% tuition fee funding to study se…",
    "seen": "2026-12-24"
+  },
+  {
+   "title": "European Youth Assembly 2027 in the Netherlands (Fully Funded)",
+   "link": "https://opportunitiescorners.com/european-youth-assembly-2027-in-the-netherlands/",
+   "date": "2026-12-24",
+   "source": "Opportunities Corners",
+   "official": false,
+   "ids": [],
+   "summary": "Europe’s Largest International Youth Conference. Applications are now open for the European Youth Assembly 2027 in Amsterdam, the Netherlands. The four-day international youth event will bring togeth…",
+   "seen": "2026-12-25"
+  },
+  {
+   "title": "UNU-IAS Scholarships 2027 in Japan: Apply for MSc and PhD Programmes in Sustainability at United Nations University",
+   "link": "https://opportunitiesforyouth.org/2026/12/24/unu-ias-scholarships-2027-in-japan-apply-for-msc-and-phd-programmes-in-sustainability-at-united-nations-university/",
+   "date": "2026-12-24",
+   "source": "Opportunities for Youth",
+   "official": false,
+   "ids": [],
+   "summary": "Applications are now open for the September 2027 intake of the postgraduate degree programmes offered by the United Nations University Institute for the Advanced Study of Sustainability (UNU-IAS) in …",
+   "seen": "2026-12-25"
+  },
+  {
+   "title": "BlueDot Impact Deep Field Fellowship 2027 in the USA: Fully Funded AI Safety Fellowship with $10,000 Stipend, Flights and Accommodation",
+   "link": "https://opportunitiesforyouth.org/2026/12/24/bluedot-impact-deep-field-fellowship-2027-in-the-usa-fully-funded-ai-safety-fellowship-with-10000-stipend-flights-and-accommodation/",
+   "date": "2026-12-24",
+   "source": "Opportunities for Youth",
+   "official": false,
+   "ids": [],
+   "summary": "The BlueDot Impact Deep Field Fellowship 2027 is an intensive, eight-week, fully funded, in-person fellowship in San Francisco, United States, designed for individuals who want to build a career in a…",
+   "seen": "2026-12-25"
   },
   {
    "title": "Dubai Business Associates Program 2027 (Fully Funded)",
@@ -1597,102 +1687,6 @@
    "ids": [],
    "summary": "Deadline: January 18, 2027 Applications are open for the FCDO Senior Research Fellowships 2027. On behalf of the Foreign, Commonwealth & Development Office (FCDO), the Global Research and Technology …",
    "seen": "2026-12-12"
-  },
-  {
-   "title": "United Nations Convention to Combat Desertification (UNCCD) Land Hero 2027-2028 ($1,000 grant)",
-   "link": "https://opportunitydesk.org/2026/12/12/unccd-land-hero-2027-2028/",
-   "date": "2026-12-12",
-   "source": "Opportunity Desk",
-   "official": false,
-   "ids": [],
-   "summary": "Deadline: January 15, 2027 Applications are open for the UNCCD Land Hero 2027-2028. Are you a young person or part of a youth organization working to restore land, build resilience to drought or make…",
-   "seen": "2026-12-12"
-  },
-  {
-   "title": "Yenching Global Symposium 2027 in China (Fully Funded)",
-   "link": "https://opportunitiescorners.com/yenching-global-symposium-2027-in-china/",
-   "date": "2026-12-12",
-   "source": "Opportunities Corners",
-   "official": false,
-   "ids": [],
-   "summary": "Are you ready to apply for one of the biggest Conferences happening in China, with no application fees? YGS 2027 is back. The applications are now open for the Yenching Global Symposium 2027. This Fu…",
-   "seen": "2026-12-12"
-  },
-  {
-   "title": "Yenching Global Symposium 2027: Fully Funded International Conference in China – Applications Open to All Nationalities",
-   "link": "https://opportunitiesforyouth.org/2026/12/12/yenching-global-symposium-2027-fully-funded-international-conference-in-china-applications-open-to-all-nationalities/",
-   "date": "2026-12-12",
-   "source": "Opportunities for Youth",
-   "official": false,
-   "ids": [],
-   "summary": "Applications are now open for the Yenching Global Symposium (YGS) 2027, an international conference bringing together outstanding students and young professionals from around the world to explore Chi…",
-   "seen": "2026-12-12"
-  },
-  {
-   "title": "UNESCO-Equatorial Guinea Fellowship Programme 2027 for Young Women Scientists in Africa: Receive a $25,000 Research Grant to Advance Your Scientific Career",
-   "link": "https://opportunitiesforyouth.org/2026/12/12/unesco-equatorial-guinea-fellowship-programme-2027-for-young-women-scientists-in-africa-receive-a-25000-research-grant-to-advance-your-scientific-career/",
-   "date": "2026-12-12",
-   "source": "Opportunities for Youth",
-   "official": false,
-   "ids": [],
-   "summary": "Applications are now open for the 2027 UNESCO-Equatorial Guinea Fellowship Programme for Young Women Scientists in Africa, an initiative designed to support outstanding African women researchers work…",
-   "seen": "2026-12-12"
-  },
-  {
-   "title": "COASTHazar Erasmus Mundus Master’s Scholarship 2027–2029: Study Coastal Hazards, Climate Change and Risk Adaptation in Spain, the Netherlands and Portugal",
-   "link": "https://opportunitiesforyouth.org/2026/12/12/coasthazar-erasmus-mundus-masters-scholarship-2027-2029-study-coastal-hazards-climate-change-and-risk-adaptation-in-spain-the-netherlands-and-portugal/",
-   "date": "2026-12-12",
-   "source": "Opportunities for Youth",
-   "official": false,
-   "ids": [
-    "erasmus"
-   ],
-   "summary": "Applications are now open for the 2027–2029 edition of the International Master of Science in Coastal Hazards, Risks, Climate Change Impacts and Adaptation (COASTHazar), an international postgraduate…",
-   "seen": "2026-12-12"
-  },
-  {
-   "title": "The Dana Foundation Funding Opportunity: Supporting Locally Led Development Initiatives to Address Poverty and Strengthen Communities",
-   "link": "https://opportunitiesforyouth.org/2026/12/12/the-dana-foundation-funding-opportunity-supporting-locally-led-development-initiatives-to-address-poverty-and-strengthen-communities/",
-   "date": "2026-12-12",
-   "source": "Opportunities for Youth",
-   "official": false,
-   "ids": [],
-   "summary": "The Dana Foundation is an organisation dedicated to supporting locally led development initiatives that tackle poverty and its interconnected challenges. Through its funding programme, the foundation…",
-   "seen": "2026-12-12"
-  },
-  {
-   "title": "2027 Commonwealth Youth Awards: Nominations Open for Young Changemakers Across 56 Commonwealth Countries",
-   "link": "https://opportunitiesforyouth.org/2026/12/12/2027-commonwealth-youth-awards-nominations-open-for-young-changemakers-across-56-commonwealth-countries/",
-   "date": "2026-12-12",
-   "source": "Opportunities for Youth",
-   "official": false,
-   "ids": [],
-   "summary": "Summary: Nominations are now open for the 2027 Commonwealth Youth Awards for Excellence in Development Work, recognising outstanding young changemakers aged 15–29 across the Commonwealth’s 56 member …",
-   "seen": "2026-12-12"
-  },
-  {
-   "title": "EMLex Erasmus Mundus Scholarship 2027 for International Students | Step-by-Step",
-   "link": "https://www.scholarshipregion.com/emlex-erasmus-mundus-scholarship/",
-   "date": "2026-12-12",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [
-    "erasmus"
-   ],
-   "summary": "Applications are open for the EMLex Erasmus Mundus Scholarship 2027, a fully funded European Master in Lexicography taught in English and German across universities in Spain, Portugal, Hungary, Germa…",
-   "seen": "2026-12-13"
-  },
-  {
-   "title": "Erasmus Mundus Flood Risk Management Scholarship 2027 | Fully Funded",
-   "link": "https://www.scholarshipregion.com/flood-risk-management-erasmus-mundus-scholarship/",
-   "date": "2026-12-12",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [
-    "erasmus"
-   ],
-   "summary": "Applications are open for the Erasmus Mundus Flood Risk Management Scholarship 2027, a fully funded two-year master’s taught in English across the Netherlands, Germany, Spain and Slovenia. Winners pa…",
-   "seen": "2026-12-13"
   }
  ]
 }
