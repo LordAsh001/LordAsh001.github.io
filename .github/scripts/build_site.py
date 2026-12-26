@@ -108,6 +108,52 @@ def jsonld_for(sid, s, c):
     return '<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False) + "</script>"
 
 
+LISTS = ("parts", "steps", "cards", "groups", "items", "rows", "columns", "entries", "questions", "bullets")
+
+
+def prerender(label, s, limit=4000):
+    """Plain HTML of a section's own words, put where the page shows "Loading…".
+    Search engines that read the page before its script runs see what makes this page different
+    from the other section pages. The page script replaces it as soon as it builds the section."""
+    parts, size = [], [0]
+    def add(tag, text):
+        t = plain(text)
+        if not t or size[0] > limit:
+            return
+        size[0] += len(t)
+        parts.append("<%s>%s</%s>" % (tag, html.escape(t), tag))
+    add("h1", label)
+    add("p", s.get("subtitle"))
+    add("p", s.get("lede"))
+    add("p", s.get("body"))
+    def walk(x, depth=0):
+        if size[0] > limit or depth > 6:
+            return
+        if isinstance(x, dict):
+            if x.get("hidden") or x.get("show") is False:
+                return
+            for k in ("title", "heading", "name", "item", "label"):
+                if isinstance(x.get(k), str):
+                    add("h2" if depth <= 2 else "h3", x[k])
+                    break
+            for k in ("plain", "text", "body", "summary", "quote", "detail"):
+                if isinstance(x.get(k), str):
+                    add("p", x[k])
+                    break
+            add("p", x.get("lede"))
+            for k in LISTS:
+                if isinstance(x.get(k), list):
+                    for i in x[k]:
+                        walk(i, depth + 1)
+        elif isinstance(x, str) and depth > 0:
+            add("p", x)
+    for k in LISTS:
+        if isinstance(s.get(k), list):
+            for i in s[k]:
+                walk(i, 1)
+    return '<div class="prerender" style="padding-block:40px">' + "".join(parts) + "</div>"
+
+
 def build_sections(c, template):
     site = c.get("site", {})
     site_title = site.get("title") or "Shagbaor Hycent Amool"
@@ -130,6 +176,9 @@ def build_sections(c, template):
         p = set_meta(p, "og:type", "website")
         p = set_meta(p, "twitter:title", title, "name")
         p = set_meta(p, "twitter:description", desc, "name")
+        own = contact if sid == "contact" else s
+        if own:
+            p = p.replace('<p class="loading mono">Loading…</p>', prerender(label, own), 1)
         ld = jsonld_for(sid, s, c)
         p = p.replace("</head>", (ld + "\n" if ld else "") + GEN_MARK + "\n</head>", 1)
         out = ROOT / sid / "index.html"
