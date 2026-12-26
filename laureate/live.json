@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "sources": [
   {
    "source": "Opportunities for Africans",
@@ -19,7 +19,7 @@
   {
    "source": "Scholarship Region",
    "ok": true,
-   "items": 6
+   "items": 7
   },
   {
    "source": "Opportunities for Youth",
@@ -115,6 +115,36 @@
    "ids": [],
    "summary": "Deadline: January 24, 2027 Applications for the BlueDot Impact Deep Field Fellowship 2027 are now open. AI companies are trying to build machines that are more capable than all humans at all tasks. I…",
    "seen": "2026-12-25"
+  },
+  {
+   "title": "BlueDot Impact Deep Field Fellowship in USA 2027 | Fully Funded",
+   "link": "https://www.scholarshipregion.com/bluedot-impact-deep-field-fellowship/",
+   "date": "2026-12-25",
+   "source": "Scholarship Region",
+   "official": false,
+   "ids": [],
+   "summary": "Applications are open for the 2027 BlueDot Impact Deep Field Fellowship. The BlueDot Impact Deep Field Fellowship is a fully funded, eight-week AI safety programme in San Francisco. It covers flights…",
+   "seen": "2026-12-26"
+  },
+  {
+   "title": "Open University Funded PhD Studentship in UK 2027 | How To Apply",
+   "link": "https://www.scholarshipregion.com/open-university-funded-phd-studentship/",
+   "date": "2026-12-25",
+   "source": "Scholarship Region",
+   "official": false,
+   "ids": [],
+   "summary": "Applications are open for the 2027 Open University Funded PhD Studentship. The Open University Funded PhD Studentship funds a PhD in public leadership and social enterprise starting in October 2027. …",
+   "seen": "2026-12-26"
+  },
+  {
+   "title": "University of Newcastle Industry PhD Scholarship 2027 | Fully Funded",
+   "link": "https://www.scholarshipregion.com/university-of-newcastle-industry-phd/",
+   "date": "2026-12-25",
+   "source": "Scholarship Region",
+   "official": false,
+   "ids": [],
+   "summary": "Applications are open for the 2027 University of Newcastle Industry PhD Scholarship. The University of Newcastle Industry PhD Scholarship fully funds a PhD in health financing, working with NSW Healt…",
+   "seen": "2026-12-26"
   },
   {
    "title": "World Learning Youth Ambassadors U.S.A Program 2027 (Fully-funded)",
@@ -1657,36 +1687,6 @@
    "ids": [],
    "summary": "The Public Interest Fellowship (TPIF) is inviting applications from highly qualified recent college graduates and young professionals interested in developing careers in public policy, politics, cons…",
    "seen": "2026-12-13"
-  },
-  {
-   "title": "2027 Richard C. Longworth Media Fellowships for Chicago and Midwestern Journalists – Up to $15,000 in Funding",
-   "link": "https://opportunitiesforyouth.org/2026/12/13/2027-richard-c-longworth-media-fellowships-for-chicago-and-midwestern-journalists-up-to-15000-in-funding/",
-   "date": "2026-12-13",
-   "source": "Opportunities for Youth",
-   "official": false,
-   "ids": [],
-   "summary": "The 2027 Richard C. Longworth Media Fellowships are now accepting applications from journalists interested in pursuing international reporting projects that explore global issues affecting Chicago an…",
-   "seen": "2026-12-13"
-  },
-  {
-   "title": "L’Oréal Paris Women for Worth Awards 2027",
-   "link": "https://opportunitydesk.org/2026/12/12/loreal-paris-women-for-worth-awards-2027/",
-   "date": "2026-12-12",
-   "source": "Opportunity Desk",
-   "official": false,
-   "ids": [],
-   "summary": "Deadline: December 31, 2026 Applications are open for the L’Oréal Paris Women for Worth Awards 2027. The awards bring L’Oréal Paris commitment to women’s self-worth to life by recognising and support…",
-   "seen": "2026-12-12"
-  },
-  {
-   "title": "FCDO Senior Research Fellowships 2027",
-   "link": "https://opportunitydesk.org/2026/12/12/fcdo-senior-research-fellowships-2027/",
-   "date": "2026-12-12",
-   "source": "Opportunity Desk",
-   "official": false,
-   "ids": [],
-   "summary": "Deadline: January 18, 2027 Applications are open for the FCDO Senior Research Fellowships 2027. On behalf of the Foreign, Commonwealth & Development Office (FCDO), the Global Research and Technology …",
-   "seen": "2026-12-12"
   }
  ]
 }
