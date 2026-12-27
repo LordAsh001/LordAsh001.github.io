@@ -171,7 +171,7 @@
   for(var mk in MORE){ if(MORE.hasOwnProperty(mk)) STR[mk]=MORE[mk]; }
   var MONTHS = {Jan:'Uwer u Hiihii',Feb:'Uwer u Uhar',Mar:'Uwer u Utar',Apr:'Uwer u Unyiin',May:'Uwer u Utaan',Jun:'Uwer u Ataratar',Jul:'Uwer u Utaankaruhar',Aug:'Uwer u Anigheni',Sep:'Uwer u Utaankarunyiin',Oct:'Uwer u Pue',Nov:'Uwer u Pue kar Môm',Dec:'Uwer u Pue kar Uhar'};
   var HTML = {
-    'Turning wastewater into materials worth keeping.':'Gemen mngerem ma bo hingir <em>akaa</em> a doo u koson.'
+    'Turning wastewater into materials worth keeping.':'Geman mngerem ma bo hingir <em>akaa</em> a doo u koson.'
   };
   var ATTRS = ['aria-label','placeholder','title','alt'];
 

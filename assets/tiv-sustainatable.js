@@ -295,7 +295,7 @@ window.__tivAdd({
   "What you can do": "Kwagh u ú fatyô u eren yô",
   "View connections": "Nenge mzough",
   "Close": "Kusu",
-  "Synergies and trade-offs are qualitative, literature-informed judgements and can vary by context. See \"How the connections were chosen\" below the table.": "Mzough u wasen man mkposo u vihin ka mkaanem ma i ôr sha mhen man sha ityakerada, man a fatyô u gemen sha er akaa a lu nahan. Nenge \"Er i tsua mzough la yô\" ken ijime i tebur la.",
+  "Synergies and trade-offs are qualitative, literature-informed judgements and can vary by context. See \"How the connections were chosen\" below the table.": "Mzough u wasen man mkposo u vihin ka mkaanem ma i ôr sha mhen man sha ityakerada, man a fatyô u geman sha er akaa a lu nahan. Nenge \"Er i tsua mzough la yô\" ken ijime i tebur la.",
   "Selected targets": "Akaa a i ver ishima sha mi a i tsough",
   "Key targets": "Akaa a hemban a i ver ishima sha mi",
   "Light mode": "Iwanger",
