@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "sources": [
   {
    "source": "Opportunities for Africans",
@@ -14,17 +14,17 @@
   {
    "source": "Opportunities Corners",
    "ok": true,
-   "items": 5
+   "items": 4
   },
   {
    "source": "Scholarship Region",
-   "ok": true,
-   "items": 7
+   "ok": false,
+   "error": "not well-formed (invalid token): line 1, column 119"
   },
   {
    "source": "Opportunities for Youth",
    "ok": true,
-   "items": 6
+   "items": 5
   },
   {
    "source": "Commonwealth Scholarship Commission",
@@ -56,6 +56,36 @@
   }
  ],
  "items": [
+  {
+   "title": "FuSEP Summer Research Program 2027 in China (Fully Funded)",
+   "link": "https://opportunitiescorners.com/fusep-summer-research-program-2027/",
+   "date": "2026-12-27",
+   "source": "Opportunities Corners",
+   "official": false,
+   "ids": [],
+   "summary": "Applications are now open for the FuSEP Summer Research Program 2027. It is a Fully Funded Summer internship at the University of Science and Technology (USTC). The Program is open to Undergraduate a…",
+   "seen": "2026-12-27"
+  },
+  {
+   "title": "Commonwealth Young Leaders Fellowship 2027: Eligibility, Benefits and How to Apply",
+   "link": "https://opportunitiesforyouth.org/2026/12/27/commonwealth-young-leaders-fellowship-2027-eligibility-benefits-and-how-to-apply/",
+   "date": "2026-12-27",
+   "source": "Opportunities for Youth",
+   "official": false,
+   "ids": [],
+   "summary": "The Commonwealth Young Leaders Fellowship provides knowledge, networks and practical experience for exceptional young leaders from across the Commonwealth. London immersion week: From 8 March 2027 Wh…",
+   "seen": "2026-12-27"
+  },
+  {
+   "title": "The British Council Study UK GREAT Scholarships 2027/2028 for postgraduate study in the United Kingdom (£10,000 towards their tuition fee)",
+   "link": "https://www.opportunitiesforafricans.com/the-british-council-study-uk-great-scholarships-2027-2028/",
+   "date": "2026-12-26",
+   "source": "Opportunities for Africans",
+   "official": false,
+   "ids": [],
+   "summary": "Application Deadline: Varying by Institutions Applications are now open for the 2027/2028 British Council Study UK GREAT Scholarships. GREAT Scholarships offer students from 19 countries the opportun…",
+   "seen": "2026-12-27"
+  },
   {
    "title": "Hospital Partnerships Alliance Global Innovation Challenge 2027 (up to €1.5 million in seed funding)",
    "link": "https://opportunitydesk.org/2026/12/25/hospital-partnerships-alliance-global-innovation-challenge-2027/",
@@ -1656,36 +1686,6 @@
    "official": false,
    "ids": [],
    "summary": "Applications are now open for the European Diplomacy Summit 2027 in Brussels, Belgium, an international gathering bringing together aspiring diplomats, young leaders, students, professionals, policym…",
-   "seen": "2026-12-13"
-  },
-  {
-   "title": "DESY Summer Student Program 2027 in Germany (Fully Funded)",
-   "link": "https://opportunitiescorners.com/desy-summer-student-program-2027/",
-   "date": "2026-12-13",
-   "source": "Opportunities Corners",
-   "official": false,
-   "ids": [],
-   "summary": "The applications are now open for the DESY Summer Student Program 2027. This Fully Funded summer program is for Bachelor’s and Master’s students. Each year, DESY invites up to 100 students from aroun…",
-   "seen": "2026-12-13"
-  },
-  {
-   "title": "Lund University PhD Positions in Political Science and Sustainability Science 2027 – Fully Funded 4-Year Doctoral Opportunities in Sweden",
-   "link": "https://opportunitiesforyouth.org/2026/12/13/lund-university-phd-positions-in-political-science-and-sustainability-science-2027-fully-funded-4-year-doctoral-opportunities-in-sweden/",
-   "date": "2026-12-13",
-   "source": "Opportunities for Youth",
-   "official": false,
-   "ids": [],
-   "summary": "The Lund University PhD Positions in Political Science and Sustainability Science 2027 are inviting applications from qualified graduates and prospective researchers interested in pursuing doctoral s…",
-   "seen": "2026-12-13"
-  },
-  {
-   "title": "The Public Interest Fellowship (TPIF) 2026–2027: Two-Year Fellowship Programme for Recent Graduates and Young Professionals in Washington, DC and New York",
-   "link": "https://opportunitiesforyouth.org/2026/12/13/the-public-interest-fellowship-tpif-2026-2027-two-year-fellowship-programme-for-recent-graduates-and-young-professionals-in-washington-dc-and-new-york/",
-   "date": "2026-12-13",
-   "source": "Opportunities for Youth",
-   "official": false,
-   "ids": [],
-   "summary": "The Public Interest Fellowship (TPIF) is inviting applications from highly qualified recent college graduates and young professionals interested in developing careers in public policy, politics, cons…",
    "seen": "2026-12-13"
   }
  ]
