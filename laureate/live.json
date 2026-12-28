@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "sources": [
   {
    "source": "Opportunities for Africans",
@@ -14,12 +14,12 @@
   {
    "source": "Opportunities Corners",
    "ok": true,
-   "items": 4
+   "items": 5
   },
   {
    "source": "Scholarship Region",
-   "ok": false,
-   "error": "not well-formed (invalid token): line 1, column 119"
+   "ok": true,
+   "items": 8
   },
   {
    "source": "Opportunities for Youth",
@@ -57,6 +57,36 @@
  ],
  "items": [
   {
+   "title": "St Andrews Blue Carbon Summer Course 2027 in Scotland (Fully Funded)",
+   "link": "https://opportunitiescorners.com/st-andrews-blue-carbon-summer-course-2027/",
+   "date": "2026-12-28",
+   "source": "Opportunities Corners",
+   "official": false,
+   "ids": [],
+   "summary": "Are you ready to attend a Summer program in the UK? Applications are now open for the University of St Andrews Blue Carbon Summer Course 2027 in Scotland. It is a Fully Funded Summer Program for Inte…",
+   "seen": "2026-12-28"
+  },
+  {
+   "title": "Qedway JAMB UTME Scholarship 2027 | How To Apply",
+   "link": "https://www.scholarshipregion.com/qedway-jamb-utme-scholarship/",
+   "date": "2026-12-28",
+   "source": "Scholarship Region",
+   "official": false,
+   "ids": [],
+   "summary": "Applications are open for the Qedway JAMB UTME Scholarship 2027. The Qedway JAMB UTME Scholarship gives financial support to Nigerian students preparing for the 2027 JAMB UTME. It is offered by the Q…",
+   "seen": "2026-12-28"
+  },
+  {
+   "title": "Onovemia Foundation Empowering Lives Initiative Grant 2027 | How To Apply",
+   "link": "https://www.scholarshipregion.com/onovemia-foundation-empowering-lives/",
+   "date": "2026-12-28",
+   "source": "Scholarship Region",
+   "official": false,
+   "ids": [],
+   "summary": "Applications are open for the 2027 Onovemia Foundation Empowering Lives Initiative Grant. The Onovemia Foundation Empowering Lives Initiative Grant will give four Nigerians ₦500,000 each, from a tota…",
+   "seen": "2026-12-28"
+  },
+  {
    "title": "FuSEP Summer Research Program 2027 in China (Fully Funded)",
    "link": "https://opportunitiescorners.com/fusep-summer-research-program-2027/",
    "date": "2026-12-27",
@@ -75,6 +105,26 @@
    "ids": [],
    "summary": "The Commonwealth Young Leaders Fellowship provides knowledge, networks and practical experience for exceptional young leaders from across the Commonwealth. London immersion week: From 8 March 2027 Wh…",
    "seen": "2026-12-27"
+  },
+  {
+   "title": "AYFN Japan Spring Culture Camp 2027 (Fully Funded)",
+   "link": "https://opportunitiescorners.com/ayfn-japan-spring-culture-camp-2027/",
+   "date": "2026-12-27",
+   "source": "Opportunities Corners",
+   "official": false,
+   "ids": [],
+   "summary": "This is your once-in-a-lifetime opportunity to experience the Culture Camp in Japan in Spring 2027 and enjoy the pleasant weather, Cherry Blossoms, and Beautiful Scenery. The ASEAN Youth Friendship N…",
+   "seen": "2026-12-28"
+  },
+  {
+   "title": "The British Council GREAT Scholarships 2027-28: Fully Funded Study in the UK",
+   "link": "https://opportunitiesforyouth.org/2026/12/27/the-british-council-great-scholarships-2025-26-fully-funded-study-in-the-uk/",
+   "date": "2026-12-27",
+   "source": "Opportunities for Youth",
+   "official": false,
+   "ids": [],
+   "summary": "The British Council GREAT Scholarships 2027-28 offer outstanding international students the opportunity to pursue postgraduate studies at top universities in the United Kingdom. These scholarships, a…",
+   "seen": "2026-12-28"
   },
   {
    "title": "The British Council Study UK GREAT Scholarships 2027/2028 for postgraduate study in the United Kingdom (£10,000 towards their tuition fee)",
@@ -1637,56 +1687,6 @@
    "ids": [],
    "summary": "Young people working to address climate change often have innovative research ideas, policy proposals and community-based initiatives but lack the financial resources to develop and implement them. A…",
    "seen": "2026-12-14"
-  },
-  {
-   "title": "NOVA Fellows Program 2027: Apply for a $100,000 Game Development Grant, Industry Mentorship and Global Recognition",
-   "link": "https://opportunitiesforyouth.org/2026/12/14/nova-fellows-program-2027-apply-for-a-100000-game-development-grant-industry-mentorship-and-global-recognition/",
-   "date": "2026-12-14",
-   "source": "Opportunities for Youth",
-   "official": false,
-   "ids": [],
-   "summary": "Emerging game creators with an original vision now have an opportunity to turn their ideas into reality through the NOVA Fellows Program 2027, an international initiative of the Nova Games Foundation…",
-   "seen": "2026-12-14"
-  },
-  {
-   "title": "Copper Rose Zambia Youth Leadership Program 2027: Applications Open for Young Graduates | Fully Funded Training, Digital Skills and Six-Month Community Placement",
-   "link": "https://opportunitiesforyouth.org/2026/12/14/copper-rose-zambia-youth-leadership-program-2027-applications-open-for-young-graduates-fully-funded-training-digital-skills-and-six-month-community-placement/",
-   "date": "2026-12-14",
-   "source": "Opportunities for Youth",
-   "official": false,
-   "ids": [],
-   "summary": "Young graduates in Zambia have an opportunity to develop their leadership, digital, entrepreneurship, and community development skills through the Copper Rose Zambia Youth Leadership Program 2027. Th…",
-   "seen": "2026-12-14"
-  },
-  {
-   "title": "10 Fellowship Opportunities Currently Open – December 14, 2026",
-   "link": "https://opportunitydesk.org/2026/12/14/10-fellowship-opportunities-currently-open-december-14-2026/",
-   "date": "2026-12-14",
-   "source": "Opportunity Desk",
-   "official": false,
-   "ids": [],
-   "summary": "1. Govern for America Fellowship 2027 (Paid)The Govern for America Fellowship is a two-year paid opportunity for recent graduates to serve in high-impact roles in state and local governments across t…",
-   "seen": "2026-12-16"
-  },
-  {
-   "title": "How to Craft a Compelling Scholarship Application Story",
-   "link": "https://opportunitydesk.org/2026/12/14/how-to-craft-a-compelling-scholarship-application-story/",
-   "date": "2026-12-14",
-   "source": "Opportunity Desk",
-   "official": false,
-   "ids": [],
-   "summary": "A successful scholarship application goes beyond academic excellence and impressive achievements. It is about telling a compelling story that connects your experiences, aspirations and potential to t…",
-   "seen": "2026-12-16"
-  },
-  {
-   "title": "European Diplomacy Summit 2027 in Belgium (Fully Funded)",
-   "link": "https://opportunitiescorners.com/european-diplomacy-summit-2027/",
-   "date": "2026-12-13",
-   "source": "Opportunities Corners",
-   "official": false,
-   "ids": [],
-   "summary": "Applications are now open for the European Diplomacy Summit 2027 in Brussels, Belgium, an international gathering bringing together aspiring diplomats, young leaders, students, professionals, policym…",
-   "seen": "2026-12-13"
   }
  ]
 }
