@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tar Tiv</title>
+<meta name="claude:search" content="Tar Tiv, a proposed official website for the palace of the Tor Tiv, in English and Tiv, awaiting palace approval. Built like a royal household site. Visitors browse the Tor Tiv throne, council, a history timeline, lineages, traditions, arts and museum pieces, heritage places, a palace office with request forms, a checklist of what the palace will supply, culture, language, a calendar of dates, news and a children's page, with live search and reading options. Black and white a'nger cloth stripes with camwood red.">
+<meta name="description" content="Tar Tiv: proposed official website of the Tor Tiv’s palace. History, council, culture, language and calendar, in English and Tiv.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700&family=Gloock&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#131212);--ink:light-dark(#141212,#f4f2f1);--dim:light-dark(#575252,#b9b2b0);--soft:light-dark(#efeeee,#201e1e);--line:light-dark(#141212,#6b6463);--cam:light-dark(#96191d,#ff8f80);--field:light-dark(#96191d,#7c1518);--g:max(5vw,16px);--hf:Gloock,Georgia,serif;--lh:1.6}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root.big{font-size:19px}:root.huge{font-size:22px}:root.wide{--lh:2;letter-spacing:.03em;word-spacing:.1em}:root.plain{--hf:Verdana,Arial,sans-serif}:root.plain body{font-family:Verdana,Arial,sans-serif}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:150px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Figtree,system-ui,sans-serif;font-size:1.0625rem;line-height:var(--lh);overflow-x:clip}
+h1,h2,h3{font-family:var(--hf);font-weight:400;line-height:1.1;margin:0 0 .5em;text-wrap:balance;overflow-wrap:break-word}
+h1{font-size:clamp(2.1rem,5vw,3.25rem)}h2{font-size:clamp(1.75rem,3.6vw,2.5rem)}h3{font-size:1.4rem}
+p{margin:0 0 1em;max-width:66ch}a{color:var(--cam);text-underline-offset:3px}
+.in{max-width:1240px;margin:auto}.band{padding:clamp(36px,5vw,72px) var(--g)}.soft{background:var(--soft)}
+.red{background:var(--field);color:#fff}.blk{background:#141212;color:#fff}.red a,.blk a{color:#fff}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:clamp(20px,5vw,72px)}
+.cloth{height:26px;background:repeating-linear-gradient(90deg,#141212 0 26px,#fff 26px 52px,#141212 52px 60px,#fff 60px 68px,#141212 68px 76px,#fff 76px 102px)}
+.lead{font-size:1.25rem}.dim{color:var(--dim)}.small{font-size:.9rem}.tt{display:block;font-size:.88em;opacity:.8;margin-top:.25em;font-style:italic}
+button{font:inherit;color:inherit;cursor:pointer;letter-spacing:inherit}.b{min-height:46px;padding:4px 20px;border:2px solid currentColor;background:none;border-radius:4px}.b[aria-pressed=true]{background:var(--field);border-color:var(--field);color:#fff}.b:disabled{opacity:.4;cursor:default}.row{display:flex;flex-wrap:wrap;gap:8px}
+:focus-visible{outline:3px solid var(--cam);outline-offset:3px}.red :focus-visible,.blk :focus-visible{outline-color:#fff}
+.js .view{display:none}.js .view.on{display:block}.view h1:focus{outline:0}.skip{position:absolute;left:-999px;z-index:9;background:var(--field);color:#fff;padding:14px 20px}.skip:focus{left:0}
+:root.still *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media print{header,footer,.note,.jump,.row{display:none!important}}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#content" id="skip" data-c data-t="Yem ken atô u website ne">Skip to content</a>
+
+<style>
+.note{background:#141212;color:#fff;font-size:.875rem;padding:7px var(--g);text-align:center;line-height:1.5}.note a{color:#fff}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--line);padding:0 var(--g)}
+.top{display:flex;align-items:center;gap:10px;min-height:70px}.brand{display:flex;align-items:center;gap:12px;color:var(--ink);text-decoration:none;margin-right:auto;min-height:44px}.brand svg{width:42px;height:42px;flex:none}.brand b{font:400 1.75rem/1 var(--hf);display:block}.brand span span{font-size:.875rem;color:var(--dim);display:block;line-height:1.2;margin-top:3px}
+.ic{min-width:46px;min-height:46px;border:0;background:none;border-radius:4px;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:0 10px}.ic:hover{background:var(--soft)}.ic svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;flex:none}
+.lang{display:flex;border:2px solid var(--line);border-radius:4px;overflow:hidden}.lang button{border:0;background:none;min-height:42px;padding:0 13px}.lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+nav{display:flex;gap:0 18px;flex-wrap:wrap}nav a[hidden],footer a[hidden]{display:none!important}nav a{color:var(--ink);text-decoration:none;min-height:44px;display:flex;align-items:center;border-bottom:3px solid transparent}nav a:hover,nav a[aria-current]{border-color:var(--cam)}
+#menu{display:none}
+@media(max-width:1180px){.js #menu{display:inline-flex}.js nav{display:none;padding-bottom:12px;max-height:70vh;overflow:auto}.js nav.open{display:grid;grid-template-columns:1fr 1fr}.ic span{display:none}}
+@media(max-width:480px){.brand span span{display:none}.brand b{font-size:1.4rem}.brand svg{width:34px;height:34px}.brand{gap:8px}.top{gap:3px}.ic{min-width:44px;padding:0 6px}.lang button{padding:0 9px}}
+dialog{width:min(680px,calc(100vw - 24px));max-height:84vh;border:0;padding:0;background:var(--bg);color:var(--ink);border-radius:6px;margin-top:8vh}dialog::backdrop{background:rgba(0,0,0,.65)}.dh{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 20px 0}.dh h2{font-size:1.6rem;margin:0}.db{padding:14px 20px 24px}
+#q{width:100%;min-height:54px;font:1.15rem Figtree,sans-serif;padding:0 14px;border:2px solid var(--line);border-radius:4px;background:var(--bg);color:var(--ink)}#res{list-style:none;margin:12px 0 0;padding:0}#res button{display:block;width:100%;text-align:left;border:0;border-top:1px solid var(--line);background:none;padding:12px 4px}#res button:hover{background:var(--soft)}#res b{font:400 1.25rem/1.2 var(--hf);display:block}
+.slots{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:26px}[data-slot]:only-child{max-width:600px}.slot{border:2px dashed var(--line);display:flex;flex-direction:column;background:var(--bg);color:var(--ink)}.slot>svg{width:100%;aspect-ratio:16/9;display:block;background:#e3dcda}.slot>div{padding:18px 20px 20px}.slot h3{margin:0 0 6px}.slot p{margin:0}.tag{display:inline-block;background:var(--field);color:#fff;font-size:.875rem;padding:3px 10px;margin-bottom:10px;border-radius:3px}
+.form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px 26px;max-width:900px}.form label{font-weight:700}.form .full{grid-column:1/-1}.form input,.form textarea,.form select{display:block;width:100%;min-height:50px;font:1rem Figtree,sans-serif;padding:10px 14px;margin-top:6px;border:2px solid var(--line);border-radius:4px;background:var(--bg);color:var(--ink)}.form textarea{min-height:120px}
+.fi{display:block;width:min(100%,420px);min-height:50px;font:1.1rem Figtree,sans-serif;padding:0 14px;border:2px solid var(--line);border-radius:4px;background:var(--bg);color:var(--ink);margin:6px 0 8px}.tools{display:flex;gap:8px;margin:0 0 20px}.tools .b{min-height:44px;font-size:.95rem}#top{position:fixed;right:16px;bottom:16px;z-index:4;background:var(--ink);color:var(--bg);border-color:var(--bg)}#top[hidden]{display:none}
+fieldset{border:0;padding:0;margin:0 0 18px}legend{font-weight:700;margin-bottom:8px;padding:0}
+</style>
+<div class="note"><span data-c data-t="Ka website u i soo ér a hingir u ya u Tor Tiv yô. Ya u Tor Tiv lumun a mi ker ga.">Proposed official website of the Tor Tiv’s palace. Draft for the palace’s review, not yet approved.</span> <a href="#about" data-c data-t="Sha kwagh u website ne">About this site</a><span id="pv0"> · <a href="#checklist" data-c data-t="Akaa a ya la una na yô">Palace checklist</a></span><span id="tdraft" hidden> · Tiv translation also in draft</span></div>
+<header><div class="in"><div class="top">
+<a class="brand" href="#home"><svg viewBox="0 0 40 40" aria-hidden="true"><defs><clipPath id="lc"><circle cx="20" cy="20" r="18"/></clipPath></defs><g clip-path="url(#lc)"><path fill="#fff" d="M0 0h40v40H0z"/><path fill="#141212" d="M3 0h8v40H3zM14 0h3v40h-3zM23 0h3v40h-3zM29 0h8v40h-8z"/></g><circle cx="20" cy="20" r="18" fill="none" stroke="#96191d" stroke-width="3"/></svg><span><b>Tar Tiv</b><span data-c data-t="Ya u Tor Tiv, Gboko">Palace of the Tor Tiv, Gboko</span></span></a>
+<button class="ic" id="bs" aria-label="Search · Keren"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5.5 5.5"/></svg><span data-c data-t="Keren">Search</span></button>
+<button class="ic" id="br" aria-label="Reading options · Er u soo u ôron"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 19 8 5l6 14M4 15h8M15 19l3.500-8 3.500 8M16.500 16.500h4"/></svg><span data-c data-t="Er u soo u ôron">Reading</span></button>
+<div class="lang" role="group" aria-label="Language · Zwa"><button data-l="en" lang="en" aria-label="English">EN</button><button data-l="tiv" lang="tiv" aria-label="Zwa Tiv">TIV</button></div>
+<button class="ic" id="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div>
+<nav id="nav" aria-label="Main"><a href="#throne" data-c data-t="Tor Tiv">The throne</a><a href="#council" data-c data-t="Ijir Tamen">Council</a><a href="#history" data-c data-t="Kwagh u tsuaa">History</a><a href="#people" data-c data-t="Ior Tiv">People</a><a href="#traditions" data-c data-t="Akaa a uter">Traditions</a><a href="#culture" data-c data-t="Aeren a Tiv">Culture</a><a href="#arts" data-c data-t="Tom u uwegh">Arts</a><a href="#places" data-c data-t="Ajiir">Places</a><a href="#language" data-c data-t="Zwa Tiv">Language</a><a href="#calendar" data-c data-t="Kalenda">Calendar</a><a href="#news" data-c data-t="Abaver">News</a><a href="#palace" data-c data-t="Ofishi">Palace</a><a href="#children" data-c data-t="Mbayev">Children</a><a href="#about" data-c data-t="Kwagh u website ne">About</a></nav>
+</div></header>
+
+<main id="content">
+<section class="view on" id="v-home">
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);min-height:min(620px,74vh)}.hero>div{padding:clamp(28px,5vw,64px) var(--g);align-self:center;max-width:680px;justify-self:end}
+#robe{width:100%;height:100%;display:block;min-height:320px;background:#ddd}
+.go{display:inline-flex;align-items:center;min-height:48px;padding:4px 22px;background:var(--field);color:#fff;text-decoration:none;border-radius:4px;font-weight:700;margin:6px 14px 6px 0}.go.alt{background:none;color:var(--ink);box-shadow:inset 0 0 0 2px var(--line)}
+@media(max-width:640px){.hero{grid-template-columns:minmax(0,1fr)}.hero svg{order:-1;height:270px;min-height:0}.hero>div{justify-self:start}}
+.king{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(20px,5vw,72px);align-items:center}.num{font:clamp(120px,24vw,250px)/.9 var(--hf);text-align:center}
+@media(max-width:640px){.king{grid-template-columns:minmax(0,1fr)}.num{text-align:left}}
+.hd{display:flex;justify-content:space-between;align-items:end;gap:12px 24px;flex-wrap:wrap;margin-bottom:18px}.hd h2{margin:0}
+.reel{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding-bottom:14px}.card{flex:0 0 min(84%,360px);scroll-snap-align:start;background:var(--bg);border-top:8px solid var(--field);padding:20px 22px;display:flex;flex-direction:column}.card h3{margin:6px 0 8px}.card p{flex:1}
+.day{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(20px,5vw,64px);align-items:center}.date{background:var(--field);color:#fff;text-align:center;padding:16px 26px;min-width:150px}.date b{font:400 5rem/1 var(--hf);display:block}
+@media(max-width:560px){.day{grid-template-columns:minmax(0,1fr)}.date{justify-self:start}}
+.doors{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:0 40px}.doors a{display:block;color:var(--ink);text-decoration:none;border-top:2px solid var(--line);padding:20px 0 26px}.doors a:hover h3{color:var(--cam)}.doors h3{font-size:1.7rem;margin-bottom:6px}.doors p{margin:0}
+.prov{font:clamp(1.9rem,4.6vw,3.4rem)/1.15 var(--hf);max-width:22ch;margin:0 0 .4em}
+</style>
+<div class="hero"><div>
+<h1 tabindex="-1" data-t="M sugh u za van hen ya u Tor Tiv">Welcome to the Palace of the Tor Tiv</h1>
+<p class="lead" data-t="Ya u Tor Tiv ngu ken Gboko. Ior Tiv kar miliôn utaan. Ve lu a ter môm, zwa môm man Tor môm. Ape yô, ú nenge kwagh ve, kwagh u Tor Tiv, man aeren a Tiv.">The palace in Gboko is the seat of the Tiv throne. About five million people share one ancestor, one language and one paramount ruler. Their land is Tar Tiv.</p>
+<a class="go" href="#throne" data-c data-t="Nenge Tor Tiv">Meet the Tor Tiv</a><a class="go alt" href="#people" data-c data-t="Ôr kwagh u ior Tiv">Read our history</a>
+</div><svg id="robe" viewBox="0 0 900 900" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Drawing of folded black and white a’nger cloth with strings of black and white beads"></svg></div>
+<div class="band soft" data-band><div class="in"><h2 data-t="Kwagh u Tor Tiv a kaa a we yô">A welcome from the Tor Tiv</h2><div class="slots" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))"><div data-slot="portrait"></div><div data-slot="welcome"></div></div></div></div>
+<div class="band red"><div class="in king"><div class="num" aria-hidden="true">V</div><div>
+<h2>Orchivirigh Prof. James Ortese Iorzua Ayatse, CFR</h2>
+<p data-t="Ka nan ka Tor Tiv u sha utaan ye. I ver nan tor ken Gboko, iyange i 4, uwer u 3, inyom i 2017. Kwase na ka Felicia Hembadoon Ayatse.">He is the fifth Tor Tiv. He was crowned in Gboko on 4 March 2017, after a career as a professor of biochemistry and head of two federal universities. He is married to Felicia Hembadoon Ayatse.</p>
+<p data-t="I yer Tor Tiv ér &lt;b&gt;Begha u Tiv&lt;/b&gt;. Ka nan nan kohol Tiv cii hingir môm ye.">The Tor Tiv is also called <b lang="tiv">Begha u Tiv</b>, the Lion of the Tiv. He is the symbol of Tiv unity.</p>
+<a href="#throne" data-c data-t="Nenge Utor mba Tiv cii">See all five holders of the throne</a></div></div></div>
+<div class="band soft"><div class="in"><div class="hd"><h2 data-t="Abaver a he">Latest news</h2><div class="row"><button class="b" id="np" aria-label="Previous news">←</button><button class="b" id="nn" aria-label="More news">→</button></div></div><div class="reel" id="reel" tabindex="0" role="region" aria-label="News"></div></div></div>
+<div class="band"><div class="in day"><div class="date" id="ddate"></div><div><p class="dim" id="dwhen" style="margin:0"></p><h2 id="dtitle"></h2><a href="#calendar" data-c data-t="Nenge kalenda cii">Open the full calendar</a></div></div></div>
+<div class="band blk"><div class="in"><h2 class="small" style="font-size:1.1rem" data-t="Injakwagh i nyian">Proverb of the day</h2><p class="prov" id="pv" lang="tiv"></p><p id="pm"></p></div></div>
+<div class="band"><div class="in"><h2 data-t="Nenge kwagh u gen">Explore</h2><div class="doors" id="doors"></div></div></div>
+</section>
+
+<section class="view" id="v-throne">
+<style>
+.jump{display:flex;gap:4px 22px;overflow-x:auto;border-bottom:2px solid var(--line);padding:0 var(--g)}.jump button{border:0;background:none;color:var(--cam);text-decoration:underline;text-underline-offset:4px;min-height:48px;flex:none;padding:0}
+.lane{display:grid;grid-template-columns:92px minmax(0,1fr);align-items:center;margin-bottom:10px}.track{position:relative;height:72px;background:var(--bg)}.track button{position:absolute;top:0;bottom:0;border:0;padding:0;background:var(--ink);color:var(--bg);font:26px var(--hf);letter-spacing:0}.track button[aria-pressed=true]{background:var(--field);color:#fff}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:24px 40px}.figs b{font:400 clamp(3.4rem,7vw,5.4rem)/1 var(--hf);display:block}
+.ax{position:relative;height:28px;margin-left:92px;font-size:.875rem;letter-spacing:0}.ax span{position:absolute;transform:translateX(-50%)}
+dl{display:grid;grid-template-columns:120px minmax(0,1fr);gap:8px 16px;margin:0 0 20px}dt{font-weight:700}dd{margin:0}
+.items{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:0 40px}.items>div{border-top:2px solid var(--line);padding:16px 0 20px}.items h3{margin:0 0 4px}.items p{margin:0}
+</style>
+<div class="cloth"></div><div class="jump" data-j="throne"></div>
+<div class="band"><div class="in two"><div><h1 tabindex="-1" data-t="Tor Tiv">The throne of the Tor Tiv</h1><p class="lead" data-t="Tiv hii u lun a Tor ga. Sha ayange a tsuaa yô, ka mbatamen ve hemen hanma ya man hanma kuraior ye.">The throne is younger than the people. For centuries the Tiv had no king. Elders led each family and clan.</p></div>
+<div><p data-t="Ityav i tar cii i sha uhar bee yô, mbashoja mba Tiv hide hen ya, ve kaa ér Tiv gba u lun a tor môm. Sha inyom i 1946 yô, i ver Makir Zakpe Tor Tiv u hiihii.">That changed after the Second World War. Tiv soldiers came home and asked for one leader who could speak for all. The colonial government created the office in 1946, and Makir Zakpe became the first Tor Tiv.</p><p data-t="Ya u Tor Tiv ngu ken Gboko, ken Steti u Benue. Tor Tiv ka a ôr ijir, a hemen Ijir Tamen, shi a hemen utor mba ken Benue cii.">The seat is in Gboko, Benue State. The Tor Tiv settles disputes, heads the Tiv council and chairs the Benue State Council of Chiefs.</p></div></div></div>
+<div class="band soft"><div class="in"><h2 data-t="Utor mba Tiv: Ipusu man Ichongo">The line of the Tor Tiv</h2><p data-t="Tartor u Tiv ka u ya môm tseegh ga. Tindi kaa ér, Ipusu ka i ya tor, maa Ichongo kpa i ya. Tsua Tor môm u ôr kwagh na.">This is not one royal family. By law, the throne rotates between the houses of Tiv’s two sons, Ipusu and Ichongo. Choose a holder to read about him.</p><div id="lanes"></div><div class="ax" id="ax" aria-hidden="true"></div></div></div>
+<div class="band red"><div class="in king"><div class="num" id="rn" aria-hidden="true"></div><div><div id="ruler" aria-live="polite"></div><div class="row"><button class="b" id="prev" data-c data-t="U tsuaa">Previous</button><button class="b" id="next" data-c data-t="U dondon">Next</button></div></div></div></div>
+<div class="band"><div class="in two"><div><h2 data-t="Er i tsuan Tor Tiv yô">How a Tor Tiv is chosen</h2><p data-t="Utor mba vesen ka ve kohol ken Ijir Tamen, ken Gboko, ve tsua or ken ya u i kum ve yô.">Senior chiefs act as kingmakers. They meet as Ijir Tamen in Gboko and vote for a candidate from the house whose turn it is.</p></div><div><p data-t="Sha uwer u 12, inyom i 2016 yô, James Ayatse zua a mtsua 39 ken atô u mtsua 46. Sha uwer u 3, inyom i 2017, gomna na nan kwar u tor.">In December 2016, James Ayatse won 39 of 46 votes. At his coronation in March 2017, the state governor gave him the staff of office.</p><p data-t="Nan bum sha Icighan Bibilo. Tor Tiv u sha unyiin yange bum sha Swem.">He took his oath on the Bible. His predecessor swore by Swem, the ancestral oath of the Tiv.</p></div></div></div>
+<div class="band soft"><div class="in"><h2 data-t="Tom u Tor Tiv">What the Tor Tiv does</h2><div class="items" id="duty"></div><p class="dim" style="margin-top:18px" data-t="Yange yô, Tor Tiv ngôhôr kpandegh, shi nan lu orôron ijir u tamen. Hegen yô, nan ngôhôr kpandegh ga.">Then and now: under colonial rule, the Tor Tiv also collected poll tax and sat as chief judge of the division.</p></div></div>
+<div class="band"><div class="in"><h2 data-t="Tartor u hegen sha ayange">The present reign in dates</h2><ol class="tl" id="reign"></ol></div></div>
+<div class="band red"><div class="in"><h2 data-t="Tartor sha iyenge">The throne in numbers</h2><div class="figs" id="figs"></div></div></div>
+<div class="band"><div class="in two"><div><h2 data-t="Er i yilan Tor Tiv yô">How to address the Tor Tiv</h2><p data-t="Iti na i cih cii ka ne:">His full style, as used in public:</p><p class="prov" style="font-size:clamp(1.5rem,3vw,2.2rem)">His Royal Majesty, Begha u Tiv, Orchivirigh Prof. James Ortese Iorzua Ayatse, CFR</p></div><dl style="grid-template-columns:minmax(110px,150px) minmax(0,1fr);align-content:start" id="addr"></dl></div></div>
+<div class="band soft"><div class="in"><h2 data-t="Tindi">The throne in law</h2><p data-t="Tindi u Steti u Benue u 2016 pase kwagh u utor man ijir ve. Vegher u 16 kaa ér, Ipusu man Ichongo ka ve musan ayol a ve.">A Benue State law of 2016 sets up the Council of Chiefs and the traditional councils. Section 16 provides for the throne to rotate between Ipusu and Ichongo. The state updated the law in 2023.</p></div></div>
+<div class="band"><div class="in"><h2 data-t="Ikyav i tartor">Symbols of the throne</h2><div class="items" id="sym"></div></div></div>
+<div class="band soft" data-band><div class="in"><h2 data-t="Ikyav, tuta man icam i Tiv">Emblem, flag and anthem</h2><div class="slots"><div data-slot="emblem"></div><div data-slot="flag"></div><div data-slot="anthem"></div></div></div></div>
+</section>
+
+<section class="view" id="v-council">
+<style>
+.rank{display:grid;gap:6px}.rank div{background:var(--ink);color:var(--bg);padding:14px 20px;display:flex;flex-wrap:wrap;gap:2px 20px;justify-content:space-between;margin-inline:auto;width:100%;min-width:min(100%,290px)}.rank b{font:400 1.4rem/1.3 var(--hf)}.rank div:first-child{background:var(--field);color:#fff}
+.lg{display:flex;flex-wrap:wrap;gap:6px 28px;font:clamp(1.5rem,3.4vw,2.2rem)/1.2 var(--hf);margin:20px 0 16px;padding:0;list-style:none}
+</style>
+<div class="cloth"></div><div class="jump" data-j="council"></div>
+<div class="band"><div class="in two"><div><h1 tabindex="-1" data-t="Ijir Tamen">Ijir Tamen, the great council</h1><p class="lead" data-t="Utor mba Tiv cii mba ken Ijir Tamen. Tor Tiv ka nan hemen i ye. Hanma inyom ka ve tema kwa môm shin a hemba nahan.">Every chief in Tiv land belongs to one council. The Tor Tiv leads it, and it sits at least once a year.</p></div><div><p data-t="Ka Ijir Tamen i tsuan kwagh u Tiv cii vea eren yô ye.">The council is the highest policy-making body of the Tiv. Its formal name is the Tiv Area Traditional Council.</p><p data-t="I hemen LGA 14 ken Steti u Benue. Tiv mba ken usteti mbagenev man ken tar u Kamerun kpaa.">It covers 14 local government areas in Benue State. Tiv communities also live in other states and in Cameroon.</p></div></div></div>
+<div class="band soft"><div class="in"><h2 data-t="Hii sha Tor Tiv zan zan hen Ortar">From the throne to the kindred</h2><div class="rank" id="rank"></div></div></div>
+<div class="band"><div class="in"><h2 data-t="Ajiir a ateratar">The six areas</h2><p data-t="Hanma ijiir ngi a Tor na. Tsua ijiir môm.">Each area has its own first class chief, called a Tor. Choose an area.</p><div class="row" id="atabs"></div><div id="area" aria-live="polite"></div></div></div>
+<div class="band red"><div class="in"><div class="two"><h2 data-t="Ati a icivir">Titles of honour</h2><p data-t="Ijir Tamen ka i lumun ati ne, Tor Tiv nan na ior mba ve er Tiv kwagh u dedoo yô.">The council approves honorary titles and the Tor Tiv confers them. They thank people who have served the Tiv. The custom began under Tor Tiv IV.</p></div><div class="items" id="hon" style="margin-top:20px"></div></div></div>
+<div class="band"><div class="in two"><div><h2 data-t="Ayatutu Ka Se Foundation">Working for the Tiv nation</h2><p data-t="Tor Tiv ka nan hemen foundation ne ye. Utor mba ajiir a ateratar mba ker imôngo a na.">The Ayatutu Ka Se Foundation in Gboko supports development in Tiv land. The Tor Tiv chairs its board, and the six area chiefs sit on it.</p><a href="https://www.ayatutukasefoundation.org/" data-c data-t="Nenge website u foundation la">Visit the foundation</a></div><div><p data-t="Tom na: sule, igbenda man mngerem, zwa Tiv man aeren a Tiv, makeranta, kasua, kua iwasen i agumaior man kasev.">Its programmes cover farming, rural infrastructure, Tiv language and arts, education, enterprise, and support for young people and women.</p></div></div></div>
+<div class="band soft" data-band><div class="in"><h2 data-t="Utor mba hegen">The chiefs today</h2><div class="slots"><div data-slot="chiefs"></div></div></div></div>
+</section>
+
+<section class="view" id="v-history">
+<style>
+#hills{display:block;width:100%;height:clamp(200px,32vw,380px)}
+.tl{list-style:none;margin:26px 0 0;padding:0;border-left:6px solid var(--field)}.tl li{display:grid;grid-template-columns:170px minmax(0,1fr);gap:4px 28px;padding:0 0 28px 26px;position:relative}.tl li::before{content:"";position:absolute;left:-14px;top:5px;width:22px;height:22px;border-radius:50%;background:var(--bg);border:6px solid var(--ink)}.tl b{font:400 1.7rem/1.1 var(--hf)}.tl h3{margin:0 0 4px}.tl p{margin:0}.tl li[hidden]{display:none}@media(max-width:640px){.tl li{grid-template-columns:minmax(0,1fr)}}
+</style>
+<svg id="hills" viewBox="0 0 1200 380" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Drawing of people walking in a line past granite hills at dawn">
+<defs><linearGradient id="h1" x2="0" y2="1"><stop stop-color="#5a1518"/><stop offset="1" stop-color="#f0a070"/></linearGradient><linearGradient id="h2"><stop stop-color="#6d5a58"/><stop offset="1" stop-color="#2e2424"/></linearGradient></defs>
+<path fill="url(#h1)" d="M0 0h1200v380H0z"/><circle cx="820" cy="215" r="60" fill="#ffe0b8"/><path fill="#a5503f" d="M0 260q140-70 260-20t300-30 280 20 360-30v180H0z"/>
+<path fill="url(#h2)" d="M70 320C90 170 150 90 230 84s120 70 150 120 60 20 90 60 40 56 60 60zM880 326c20-90 60-150 120-156s100 50 130 90 60 50 70 66z"/><path fill="#8d7774" d="M150 170c20-50 50-78 80-82 16 20-20 50-40 90s-30 60-60 60 6-40 20-68zM960 226c10-30 24-48 44-54 8 20-14 40-20 64s-30 20-24-10z"/>
+<path fill="#1f1512" d="M0 322q300-24 600 0t600-4v62H0z"/><g fill="#1f1512" id="walk"></g></svg>
+<div class="jump" data-j="history"></div>
+<div class="band"><div class="in two"><div><h1 tabindex="-1" data-t="Kwagh u Tiv u tsuaa">A people on the move</h1><p class="lead" data-t="Kwagh u Tiv ka zende. Ve due ken Swem, ve va tema ken tar u Benue.">Tiv history is a journey: from Swem to the Benue valley, and from many elders to one throne.</p></div><div><p data-t="Akaa a tsuaa la, ka mbatamen ve ôr ye. Nahan anyom la ka mhen tseegh.">The oldest dates come from oral tradition and are approximate. Tellings differ, and archaeologists are still at work.</p><p data-t="Tsua shighe môm, shin nenge akaa cii.">Choose a period, or follow the whole story.</p></div></div>
+<div class="in"><div class="row" data-f="tl" style="margin-top:18px"></div><ol class="tl" id="tl"></ol></div></div>
+<div class="band red"><div class="in two"><div><h2 data-t="Swem">Swem, the place and the oath</h2><p data-t="Swem ka ya u Tiv u tsuaa. Mbafantakerada fa ijiir la vough ga her.">Swem is the ancestral home of the Tiv. It lies in the hills towards Cameroon, but scholars do not agree on the exact spot.</p></div><div><p data-t="Swem shi ka ibumun. Ka i ver akaa ken ityegh, or nana bum sha mi ér nana er kwagh u bo la ga.">Swem is also an oath. It was sworn on a specially prepared pot to prove innocence and restore peace to the land.</p><p data-t="Nyian yô, ka ior kpuaa tseegh ve bumun sha Swem ye.">Few communities still use the oath today, so recording it matters.</p></div></div></div>
+</section>
+
+
+<section class="view" id="v-people">
+<style>
+#land{display:block;width:100%;height:clamp(230px,38vw,440px)}
+.jr{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:28px}.jr>div{border-top:6px solid var(--field);padding-top:14px}
+.tree{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:16px 40px}.root{background:var(--field);color:#fff;text-align:center;font:36px/1 var(--hf);padding:20px;margin-bottom:16px}.house>h3{background:var(--ink);color:var(--bg);padding:14px 18px;margin:0;font-size:1.6rem}
+details{border-bottom:2px solid var(--line)}summary{min-height:52px;display:flex;align-items:center;justify-content:space-between;gap:16px;cursor:pointer;padding:8px 18px;font-weight:700;list-style:none}summary::-webkit-details-marker{display:none}summary::after{content:"+";font-size:24px;line-height:1}details[open] summary::after{content:"–"}details p{padding:0 18px 14px;margin:0}
+</style>
+<svg id="land" viewBox="0 0 1200 440" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Drawing of an ate, the round thatched reception hut, beside a river valley with hills">
+<defs><linearGradient id="sk" x2="0" y2="1"><stop stop-color="#e8705a"/><stop offset="1" stop-color="#ffd9b0"/></linearGradient><linearGradient id="rf"><stop stop-color="#d9a452"/><stop offset="1" stop-color="#6e4320"/></linearGradient><linearGradient id="rv" x2="0" y2="1"><stop stop-color="#ffcfa3"/><stop offset="1" stop-color="#c46a58"/></linearGradient></defs>
+<path fill="url(#sk)" d="M0 0h1200v440H0z"/><circle cx="330" cy="190" r="52" fill="#fff1d6"/>
+<path fill="#c77062" d="M0 250C120 170 220 180 330 235S560 170 690 220s260-70 510 10v210H0z"/><path fill="#8f4540" d="M0 290c180-60 320-20 460 0s300-60 460-20 200-10 280 0v170H0z"/>
+<path fill="url(#rv)" d="M520 296c-160 14-90 34-220 52S60 380 0 440h460c10-60 170-60 150-92-14-22-60-26-90-52z"/>
+<path fill="#4c5a2b" d="M610 348c120-34 380-44 590-24v116H460c10-50 120-60 150-92z"/><path fill="#36421f" d="M700 400c160-30 340-30 500-16v56H680z"/>
+<g><ellipse cx="900" cy="398" rx="240" ry="16" fill="#1c2410" opacity=".6"/><path fill="#2a1710" d="M735 250h330v140H735z"/><g fill="#7a4c2a"><path d="M728 236h16v160h-16zM806 240h16v160h-16zM892 240h16v162h-16zM978 240h16v160h-16zM1056 236h16v160h-16z"/></g><path fill="#b58a5a" d="M836 356h42v10h-4v30h-6v-30h-22v30h-6v-30h-4zM924 356h42v10h-4v30h-6v-30h-22v30h-6v-30h-4z"/>
+<path fill="url(#rf)" d="M900 52C850 140 760 210 672 262c70 24 386 24 456 0C1040 210 950 140 900 52z"/><g fill="none" stroke="#4a2b14" stroke-width="3" opacity=".45"><path d="M842 138c40 12 76 12 116 0M772 200c80 22 176 22 256 0M716 236c110 26 258 26 368 0M896 60 780 270M900 60l-20 218M902 60l52 216M905 62l130 206"/></g><path fill="#4a2b14" d="M892 34h16l8 34h-32z"/></g>
+<g fill="#2b331a"><path d="M118 300h14l4 100h-22z"/><ellipse cx="125" cy="270" rx="92" ry="52"/><ellipse cx="70" cy="292" rx="56" ry="32"/><ellipse cx="184" cy="290" rx="58" ry="32"/></g></svg>
+<div class="band"><div class="in two"><div><h1 tabindex="-1" data-t="Ter môm, ônov uhar, ior môm">One ancestor, two sons, one people</h1><p class="lead" data-t="Ter u Tiv cii iti na yange lu Tiv. A mar ônov mba nomso uhar: Ipusu man Ichongo.">The Tiv trace their family to one man, called Tiv. His two sons, Ipusu and Ichongo, gave their names to the two great lines.</p></div><div><p data-t="Tiv kar miliôn utaan. Ve lu ken Naijeria man Kamerun. Ken Naijeria yô, ve lu ken Benue, Taraba, Nasarawa, Plateau man Cross River.">About five million Tiv live in Nigeria and Cameroon. In Nigeria, most live in Benue, Taraba, Nasarawa, Plateau and Cross River.</p><p data-t="Ior mba ve lu ya môm yô, ka ve tema imôngo ken &lt;b&gt;tar&lt;/b&gt; ve. Tiv ka mbakahan sule. Ka ve kaha iyough, alogo, ikyuleke, alev man ishwa.">Families of one line live together on land called <b lang="tiv">tar</b>. The Tiv are farmers. Their yams, cassava, maize, beans and sesame help to feed Nigeria.</p></div></div></div>
+<div class="band"><div class="in"><h2 data-t="Ityô i Tiv">The family tree</h2><p data-t="Bugh ityô môm u nenge mba ve lu ker yô. Alaghga ne fa i yen kposo.">Open a branch to see the lines within it. This is one published version. Families may know theirs differently.</p><div class="root">Tiv</div><div class="tree" id="tree"></div></div></div>
+<div class="band red" data-band><div class="in"><h2 data-t="Kasev ken kwagh u Tiv">Women in Tiv history</h2><div class="slots"><div data-slot="women"></div></div></div></div>
+</section>
+
+<section class="view" id="v-traditions">
+<style>.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:24px;list-style:none;margin:24px 0 0;padding:0;counter-reset:n}.steps li{border-top:8px solid var(--field);padding-top:14px;counter-increment:n}.steps li::before{content:counter(n);font:400 3.4rem/1 var(--hf);color:var(--cam);display:block;margin-bottom:8px}.steps p{margin:0}</style>
+<div class="cloth"></div><div class="jump" data-j="traditions"></div>
+<div class="band"><div class="in two"><div><h1 tabindex="-1" data-t="Akaa a uter ase">Traditions that hold us together</h1><p class="lead" data-t="Ayatutu ka uno? Ka se! Kwagh ne tese ér Tiv ka môm.">“Ayatutu ka uno?” someone calls. “Ka se!” the crowd answers. Unity runs through every Tiv custom.</p></div><div><p data-t="Tiv ka ve er kwagh imôngo: ivaan, iniongo, man ku.">Families mark weddings, harvests and farewells together. Details differ from one area to another.</p></div></div></div>
+<div class="band soft"><div class="in"><h2 data-t="Kem kwase">Kem kwase: a Tiv marriage</h2><p data-t="Ivaan ka i kohol ayou ahar. Ior kaa ér kem kwase ka u been ga.">A marriage joins two families, not only two people. Elders say that kem kwase never truly ends.</p><ol class="steps" id="mar"></ol></div></div>
+<div class="band"><div class="in"><h2 data-t="Iniongo">Festivals</h2><div class="items" id="fest"></div></div></div>
+<div class="band red"><div class="in two"><div><h2 data-t="Mbatamen man ijir">Elders and justice</h2><p data-t="Cii ve Tiv lu a Tor yô, orya nan hemen ya, mbatamen ve ôr ijir.">Before there was a throne, the eldest man, the orya, led each family group. Elders met to settle disputes.</p></div><div><p data-t="Tor Tiv ngu eren kwagh la zan zan nyian. Nan ôr ijir sha mimi, nan sange or ga.">That duty lives on. By tradition, the Tor Tiv judges every case fairly, whether a person is rich or poor.</p></div></div></div>
+</section>
+
+<section class="view" id="v-culture">
+<style>.weave{height:clamp(200px,30vw,340px);background:repeating-linear-gradient(90deg,#141212 0 56px,#fff 56px 112px,#141212 112px 126px,#fff 126px 140px,#141212 140px 154px,#fff 154px 210px);position:relative}.weave::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(128,120,118,.28) 0 2px,transparent 2px 5px)}</style>
+<div class="weave" role="img" aria-label="Black and white a’nger stripes"></div><div class="jump" data-j="culture"></div>
+<div class="band"><div class="in two"><div><h1 tabindex="-1" data-t="A’nger, ikyondo i Tiv">A’nger, the cloth of the Tiv</h1><p class="lead" data-t="Ikyondo i pupuu man i ii. Ú nenge a i tsô yô, ú fa wer ka or Tiv.">Black and white stripes, woven in narrow bands. One look tells you a Tiv person is in the room.</p></div><div><p data-t="Mbagenev kaa ér Tiv yange zer iyol a ikyôv i zebra. Ve va hen ijiir i zebra i lu ker ga yô, ve lôhô ikyondo i i lu er zebra nahan.">A popular account says the stripes honour the zebra. The Tiv once wore its skin at ceremonies. When they settled where no zebra lived, weavers put the pattern on cloth.</p><p data-t="Yange i er tom a a’nger er inyaregh nahan, shi i kem kwase a mi. Nyian yô, ior ka ve zer sha shighe u ivaan man ken Ijir Tamen.">A’nger was once used as money and in marriage payments. Today people wear it at weddings and councils, and chiefs wear it as robes with black and white beads.</p></div></div></div>
+<div class="band red"><div class="in two"><div><h2 data-t="Kwagh-hir">Kwagh-hir, theatre of wonder</h2><p data-t="Kwagh-hir hii ken &lt;b&gt;kwagh-alom&lt;/b&gt;, ka i ta sha tugh, zum u ior hide sha sule yô. Atsam, amar man akaa a gban cii nga ker.">Puppets, masks, poetry, music and dance share one stage. Kwagh-hir grew from <b lang="tiv">kwagh-alom</b>, the stories families told at night after farm work.</p></div><div><p data-t="Kwagh-hir ka a saan ior iyol, kpa shi ka a tese ior kwagh u dedoo man u bo.">The plays entertain, but they also teach. They show real life, right and wrong, and what the community is living through.</p><p><span data-t="Sha inyom i 2019 yô, UNESCO nger Kwagh-hir ken akaa a uter a tar cii.">UNESCO added Kwagh-hir to its list of the world’s living heritage in 2019.</span> <a href="https://ich.unesco.org/en/RL/kwagh-hir-theatrical-performance-00683" data-c data-t="Nenge sha UNESCO">See the UNESCO page</a></p></div></div></div>
+<div class="band"><div class="in"><h2 data-t="Amar">Dance</h2><div class="items" id="dance"></div></div></div>
+<div class="band soft"><div class="in"><h2 data-t="Akaa a imo">Music and messages</h2><div class="items" id="music"></div></div></div>
+<div class="band"><div class="in"><h2 data-t="Kwaghyan">At the table</h2><div class="items" id="food"></div></div></div>
+</section>
+
+<section class="view" id="v-arts">
+<style>
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:26px;margin-top:22px}.gal article{display:flex;flex-direction:column}.gal article[hidden]{display:none}.gal svg{width:100%;aspect-ratio:4/3;display:block;background:#e3dcda}.gal h3{margin:14px 0 4px}.gal p{margin:0 0 8px;flex:1}
+</style>
+<div class="weave" aria-hidden="true" style="height:110px"></div><div class="jump" data-j="arts"></div>
+<div class="band"><div class="in two"><div><h1 tabindex="-1" data-t="Tom u uwegh ku Tiv">Arts and collections</h1><p class="lead" data-t="Mbagban akaa, mbalôhôn man mbamaan mba Tiv ka ve er akaa a doo u nengen, shi ka i er tom a mi.">Tiv makers turn wood, clay, cotton and metal into things that are both useful and beautiful.</p></div><div><p data-t="Akaa agen a Tiv nga ken ayou a uter a ken ityar igen. Ape yô, ú fatyô u nengen a.">Some of the finest older pieces now sit in museums abroad. This page brings them together again.</p></div></div></div>
+<div class="band soft"><div class="in"><h2 data-t="Atôm a uwegh">The crafts</h2><div class="items" id="craft"></div></div></div>
+<div class="band"><div class="in"><h2 data-t="Akaa a Tiv sha tar cii">Tiv art around the world</h2><p data-t="Eev ne ka sha ci u tesen tseegh. Nenge foto i jighilii sha website u ken iyou la.">These are simple drawings to guide you. Follow each link to see the museum’s own record.</p><div class="gal" id="col"></div></div></div>
+<div class="band soft"><div class="in"><h2 data-t="Ityakerada man akaa a i kor yô">Library and archives</h2><div id="lib"></div></div></div>
+</section>
+
+<section class="view" id="v-places">
+<div class="cloth"></div>
+<div class="band"><div class="in"><div class="two"><h1 tabindex="-1" data-t="Ajiir a uter">Places to know</h1><p class="lead" data-t="Ya u Tor Tiv, ijiir i i ii Utor her yô, man uwo mba ve umbur kwagh u Tiv yô.">The palace, the resting places of leaders, and the hills that remember where the Tiv have been.</p></div>
+<div class="row" data-f="plc" style="margin-top:18px"></div><div class="gal" id="plc"></div><p class="dim small" style="margin-top:24px" data-t="Eev ne ka foto ga. Pine mba hen ijiir la cii ve u yem ye.">Drawings only, not photographs. Ask locally before you travel. This draft site cannot arrange visits.</p></div></div>
+</section>
+
+<section class="view" id="v-language">
+<style>.ph{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 24px;padding:16px 0;border-top:2px solid var(--line);align-items:baseline}.ph b{font:400 clamp(1.4rem,3.4vw,2rem)/1.2 var(--hf)}</style>
+<div class="cloth"></div><div class="jump" data-j="language"></div>
+<div class="band"><div class="in two"><div><h1 tabindex="-1" data-t="Zwa Tiv">Zwa Tiv, the language</h1><p class="lead" data-t="Yange i nger zwa Tiv ga. Ior yange ve ôron, ve gberen atsam, shi ve umbur ken ishima.">Tiv belongs to the large Niger-Congo family. For most of its life it was spoken, sung and remembered, not written.</p></div><div><p data-t="Sha inyom i 1854 yô, Sigismund Koelle hii u ngeren asember a Tiv ken takerada.">Sigismund Koelle first recorded Tiv words in print in 1854.</p><p data-t="Akiga Sai nger kwagh u Tiv sha zwa Tiv. I gema vegher u takerada na sha zwa Buter sha inyom i 1939.">Akiga Sai later wrote the history of his own people in Tiv. He may have finished it by 1935. Part of it came out in English in 1939.</p></div></div></div>
+<div class="band soft"><div class="in"><h2 data-t="Ôr sha zwa Tiv">Say it in Tiv</h2><div id="phr"></div></div></div>
+<div class="band"><div class="in"><h2 data-t="Asember a Tiv, A zan Z">Tiv words, A to Z</h2><p data-t="Asember ne nga ken website ne. Nger isember u keren.">The Tiv terms used on this site, in one place. Type to narrow the list.</p><label for="az" class="small" data-c data-t="Keren isember">Find a word</label><input id="az" type="search" autocomplete="off" class="fi"><p class="dim small" id="azn" role="status"></p><div class="items" id="glo"></div></div></div>
+<div class="band soft"><div class="in"><h2 data-t="Anzaakaa a Tiv">Proverbs</h2><div id="plist"></div></div></div>
+<div class="band"><div class="in"><h2 data-t="Ati a Tiv">Names carry a message</h2><p data-t="Ati a Tiv kpishi ka asember a a lu a inja yô.">Many Tiv names are full sentences or titles.</p><div class="items" id="names"></div></div></div>
+</section>
+
+<section class="view" id="v-calendar">
+<style>.ev{display:grid;grid-template-columns:190px minmax(0,1fr) auto;gap:4px 24px;padding:18px 0;border-top:2px solid var(--line);align-items:baseline}.ev b{font:400 1.7rem/1.1 var(--hf)}.ev h3{margin:0}@media(max-width:600px){.ev{grid-template-columns:86px minmax(0,1fr)}.ev .dim{grid-column:2}}.mon .b{min-width:62px;padding:4px 10px}</style>
+<div class="cloth"></div>
+<div class="band"><div class="in"><div class="two"><h1 tabindex="-1" data-t="Kalenda u Tiv">The Tiv year</h1><p class="lead" data-t="Ayange a vesen a Tiv nga kalenda ne. Tsua uwer môm, shin nenge inyom cii.">Days to remember, month by month. Choose a month or see the whole year.</p></div>
+<div class="row mon" id="mons" style="margin:20px 0"></div><div id="evs" aria-live="polite"></div></div></div>
+<div class="band red"><div class="in two"><div><h2 data-t="Iyange i Tiv">Tiv Day</h2><p data-t="Iyange i Tiv hii sha inyom i 1977. Ior ka ve kohol ken Gboko, ve vine amar, shi i na ior ati a icivir.">Tiv Day began in 1977. It brings people to Gboko for cultural displays, dance and the giving of honorary titles.</p></div><div><p data-t="Sha inyom i 2025 man 2026 yô, i er i ken uwer u 12. Mzough u Tiv ka ve pase iyange la hanma inyom.">The 2025 and 2026 celebrations were both held in early to mid December. The council and Mzough U Tiv announce each year’s dates.</p></div></div></div>
+</section>
+
+<section class="view" id="v-news">
+<style>.nw{display:grid;grid-template-columns:170px minmax(0,1fr);gap:4px 28px;padding:22px 0;border-top:2px solid var(--line)}.nw h2{font-size:1.6rem;margin:0 0 6px}.nw p{margin:0}@media(max-width:600px){.nw{grid-template-columns:minmax(0,1fr)}}</style>
+<div class="cloth"></div><div class="jump" data-j="news"></div><div class="band"><div class="in"><h1 tabindex="-1" data-t="Abaver">News</h1><div id="news"></div></div></div>
+<div class="band red" data-band><div class="in"><h2 data-t="Akaa a nga van yô">Coming engagements</h2><div class="slots"><div data-slot="engagements"></div></div></div></div>
+<div class="band soft"><div class="in"><h2 data-t="Tom u ya u Tor Tiv ken 2026">Palace diary, 2026</h2><p data-t="Akaa a Tor Tiv er sha won, er abaver a ôr nahan yô.">Public engagements, as reported in the press.</p><ol class="tl" id="diary"></ol></div></div>
+<div class="band red"><div class="in"><h2 data-t="Kwagh u Tor Tiv ôr yô">The Tor Tiv on the record</h2><p data-t="Ka se pase kwagh u nan ôr la kpuaa. Ka asember a nan vough ga.">Summaries of positions he has taken in public, not his exact words.</p><div class="items" id="rec"></div></div></div>
+<div class="band " data-band><div class="in"><h2 data-t="Akaaôron, vidio man foto">Speeches, films and photographs</h2><div class="slots"><div data-slot="speeches"></div><div data-slot="videos"></div><div data-slot="photos"></div></div></div></div>
+</section>
+
+<section class="view" id="v-palace">
+<div class="cloth"></div><div class="jump" data-j="palace"></div>
+<div class="band"><div class="in two"><div><h1 tabindex="-1" data-t="Ofishi u Tor Tiv">The palace office</h1><p class="lead" data-t="Ape yô, ú lam a ya u Tor Tiv.">Contact the palace, ask for an audience and follow its work.</p></div><div><p data-t="Ya u Tor Tiv ngu ken Gboko, ken Steti u Benue, Naijeria.">The palace is in Gboko, Benue State, Nigeria.</p></div></div></div>
+<div class="band soft" data-band><div class="in"><h2 data-t="Lam a ya la">Contact and visits</h2><div class="slots"><div data-slot="contact"></div><div data-slot="tour"></div></div></div></div>
+
+<div class="band" data-band><div class="in"><h2 data-t="Sôn ian i zuan a Tor Tiv">Request an audience</h2><p data-t="Pase iyol you man er i hii ve u soo u zuan a Tor Tiv yô.">Tell the palace who you are and why you wish to meet.</p><div data-slot="audience" data-note></div><form class="form" data-form="audience"><label class=""><span data-c data-t="Iti you">Full name</span><input id="au-name" type="text" autocomplete="name"></label><label class=""><span data-c data-t="Mzough shin tar wou">Organisation or community</span><input id="au-org" type="text" ></label><label class=""><span data-c data-t="Imel">Email</span><input id="au-mail" type="email" autocomplete="email"></label><label class=""><span data-c data-t="Iyange i u soo yô">Preferred date</span><input id="au-date" type="date" ></label><label class=""><span data-c data-t="Iyenge i mbavannya">Number of visitors</span><input id="au-num" type="number" min="1" max="100"></label><label class="full"><span data-c data-t="Er i hii ve u soo u van yô">Purpose of the visit</span><textarea id="au-why"></textarea></label><div class="full"><button class="b" type="submit" data-c data-t="Tindi">Send request</button><p class="small" role="status" style="margin:12px 0 0"></p></div></form></div></div>
+<div class="band red" data-band><div class="in"><h2 data-t="Tindi Tor Tiv msugh sha iyange i mar na">Birthday greetings to the Tor Tiv</h2><p data-t="Iyange i mar na ka 12, uwer u 5.">His birthday is on 12 May. Send your good wishes here.</p><div data-slot="greetings" data-note></div><form class="form" data-form="greetings"><label class=""><span data-c data-t="Iti you">Your name</span><input id="gr-name" type="text" autocomplete="name"></label><label class=""><span data-c data-t="Geri man tar wou">Town and country</span><input id="gr-from" type="text" ></label><label class="full"><span data-c data-t="Kwagh wou">Your message</span><textarea id="gr-text"></textarea></label><div class="full"><button class="b" type="submit" data-c data-t="Tindi msugh">Send greeting</button><p class="small" role="status" style="margin:12px 0 0"></p></div></form></div></div>
+<div class="band " data-band><div class="in"><h2 data-t="Ofishi u abaver">Press office</h2><div class="slots"><div data-slot="press"></div></div></div></div>
+<div class="band soft" data-band><div class="in"><h2 data-t="Tom man inyaregh">Reports and budget</h2><div class="slots"><div data-slot="reports"></div><div data-slot="budget"></div></div></div></div>
+
+<div class="band" data-band><div class="in"><h2 data-t="Ngôhôr abaver a ya la">Palace newsletter</h2><p data-t="Ngôhôr abaver a ya u Tor Tiv sha imel.">Receive palace news by email.</p><div data-slot="newsletter" data-note></div><form class="form" data-form="newsletter"><label class=""><span data-c data-t="Imel">Email</span><input id="nl-mail" type="email" autocomplete="email"></label><div class="full"><button class="b" type="submit" data-c data-t="Nger iti">Subscribe</button><p class="small" role="status" style="margin:12px 0 0"></p></div></form></div></div>
+</section>
+
+<section class="view" id="v-checklist">
+<style>.ck{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr) auto;gap:4px 28px;padding:18px 0;border-top:2px solid var(--line);align-items:start}.ck h3{margin:0}.ck p{margin:0}.ck[hidden]{display:none}@media(max-width:760px){.ck{grid-template-columns:minmax(0,1fr)}.ck .tag{justify-self:start}}</style>
+<div class="cloth"></div>
+<div class="band"><div class="in"><div class="two"><h1 tabindex="-1" data-t="Akaa a ya u Tor Tiv una na yô">For the palace: what to supply</h1><div><p class="lead" id="ckn"></p><p data-t="Hanma kwagh ngu a ijiir na ken website ne. Aluer i na kwagh yô, a due her.">Every item already has its place on the site. Once the palace sends it, it goes in. Spaces still empty at launch stay hidden from the public.</p></div></div>
+<div class="row" data-f="cks" style="margin:18px 0"></div><div class="row" style="margin-bottom:20px"><button class="b" id="ckc" data-c data-t="Kopi akaa ne cii">Copy the whole list</button></div><div id="cks"></div></div></div>
+</section>
+
+<section class="view" id="v-children">
+<style>#loom{display:flex;height:clamp(200px,34vw,340px);border:10px solid #7a4c2a;border-width:14px 0;margin:18px 0}#loom button{border:0;border-radius:0;padding:0;flex:1;background-image:repeating-linear-gradient(0deg,rgba(128,120,118,.28) 0 2px,transparent 2px 5px)}#loom button:focus-visible{outline-offset:-6px}#ans{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px;margin:18px 0}#ans .b{min-height:64px;text-align:left}#ans .ok{background:#fff;color:#141212}#ans .no{opacity:.5;text-decoration:line-through}</style>
+<div class="weave" aria-hidden="true" style="height:90px"></div>
+<div class="band"><div class="in"><div class="two"><h1 tabindex="-1" data-t="Mbayev, nyôr nen!">Children, come in!</h1><p class="lead" data-t="Lôhô a’nger wou, maa u nenge er u fa kwagh u Tiv yô.">Weave your own a’nger, then test what you know about the Tiv.</p></div>
+<h2 style="margin-top:28px" data-t="Lôhô a’nger wou">Weave your a’nger</h2><p data-t="Ta uwe sha hanma ibenegh u gema ki pupuu, ki ii shin ki nyian.">Tap a stripe to turn it white, black or red.</p><div id="loom"></div><div class="row"><button class="b" id="mix" data-c data-t="Gema cii">Surprise me</button><button class="b" id="cls" data-c data-t="Hide sha a’nger">Classic a’nger</button></div></div></div>
+<div class="band red"><div class="in"><h2 data-t="U fa kwagh u Tiv?">How well do you know the Tiv?</h2><div id="quiz" aria-live="polite"></div></div></div>
+</section>
+
+<section class="view" id="v-about">
+<div class="cloth"></div><div class="jump" data-j="about"></div>
+<div class="band"><div class="in two"><div><h1 tabindex="-1" data-t="Sha kwagh u website ne">About this site</h1><p class="lead" data-t="Website ne kohol kwagh u Tiv hen ijiir môm, sha ci u Tiv cii, man sha ci u hanma or u nan soo u fan Tiv yô.">Tar Tiv gathers Tiv history and culture in one place, for Tiv people everywhere and for anyone who wants to know them.</p></div><div><p data-t="I er website ne sha er una hingir u ya u Tor Tiv yô. Hegen yô, ya u Tor Tiv lumun a mi ker ga. Nahan website ne ngu ôron sha iti i Tor Tiv shin Ijir Tamen ga.">This site is proposed as the official website of the Tor Tiv’s palace. The palace has not yet approved it. Until then, nothing here is a statement by the Tor Tiv, the palace or the Tiv Area Traditional Council.</p><p data-t="Website ne ngu keren mlu wou ga, ngu a cookies ga. Er u tsua u ôron yô, ka ken kômputa wou tseegh.">The site does not track you and has no advertising. Your reading choices stay on your own device. Fonts load from Google Fonts.</p></div></div></div>
+<div class="band blk"><div class="in"><h2 data-t="Kwagh u Tiv sha asember pue">The Tiv in ten short sentences</h2><ol class="ez" id="ez"></ol></div></div>
+<div class="band soft"><div class="in"><h2 data-t="Mbampin">Questions people ask</h2><div id="faq"></div></div></div>
+<div class="band"><div class="in"><h2 data-t="Ape ityakerada i kaa kposo yô">Where sources disagree</h2><p data-t="Ityakerada mbigenev kaa ér Gondo Aluor kpe sha uwer u 9, mbigenev kaa ér uwer u 11, inyom i 1978. Kwagh u iyange i Akperan Orshi hii tor kpa kaa môm ga: iyange i 3 shin i 10, uwer u 3, inyom i 1979.">Gondo Aluor’s death is dated to September 1978 in one account and November 1978 in another. Akperan Orshi’s reign starts on 3 or 10 March 1979. This site shows only the year for these. News reports also differ by a day or so on the death of Alfred Akawe Torkula in November 2015.</p></div></div>
+<div class="band soft"><div class="in"><h2 data-t="Ape i dugh yô">Sources</h2><ul id="src"></ul></div></div>
+</section>
+</main>
+
+<style>.ez{columns:2 340px;column-gap:60px;padding-left:1.4em;font-size:1.3rem;margin:0}.ez li{break-inside:avoid;padding:0 0 14px 6px}footer .fg{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(auto-fit,minmax(150px,1fr));gap:24px 40px}footer .fg>div:first-child{grid-column:span 1}footer a{display:block;padding:7px 0}footer p{margin:0 0 6px}@media(max-width:900px){footer .fg{grid-template-columns:1fr 1fr}footer .fg>div:first-child{grid-column:1/-1}}</style>
+<footer class="blk"><div class="cloth"></div><div class="band"><div class="in fg"><div><p style="font:2rem var(--hf)" lang="tiv">Ayatutu ka uno? Ka se!</p><p class="small" data-c data-t="Ka se cii se lu Ayatutu ye.">“Who is Ayatutu? We are!” The Tiv call to unity.</p><p class="small" data-c data-t="Website u i soo ér a hingir u ya u Tor Tiv yô">Proposed official website, awaiting palace approval</p></div>
+<div><a href="#throne" data-c data-t="Tor Tiv">The throne</a><a href="#council" data-c data-t="Ijir Tamen">Council</a><a href="#history" data-c data-t="Kwagh u tsuaa">History</a><a href="#people" data-c data-t="Ior Tiv">People</a></div><div><a href="#traditions" data-c data-t="Akaa a uter">Traditions</a><a href="#culture" data-c data-t="Aeren a Tiv">Culture</a><a href="#arts" data-c data-t="Tom u uwegh">Arts and collections</a><a href="#places" data-c data-t="Ajiir">Places</a></div><div><a href="#language" data-c data-t="Zwa Tiv">Language</a><a href="#calendar" data-c data-t="Kalenda">Calendar</a><a href="#news" data-c data-t="Abaver">News</a><a href="#palace" data-c data-t="Ofishi u Tor Tiv">Palace office</a><a href="#children" data-c data-t="Mbayev">Children</a><a href="#about" data-c data-t="Sha kwagh u website ne">About and sources</a></div></div></div></footer>
+
+<button class="b" id="top" hidden aria-label="Back to top · Hide sha">↑</button>
+<dialog id="ds" aria-labelledby="dsh"><div class="dh"><h2 id="dsh" data-c data-t="Keren">Search</h2><button class="ic" data-x aria-label="Close · Wuhe">✕</button></div><div class="db"><label for="q" data-c data-t="Nger sha zwa Tiv shin sha zwa Buter">Type in English or Tiv</label><input id="q" type="search" autocomplete="off"><p id="qn" class="dim small" role="status" style="margin:10px 0 0"></p><ul id="res"></ul></div></dialog>
+<dialog id="dr" aria-labelledby="drh"><div class="dh"><h2 id="drh" data-c data-t="Er u soo u ôron yô">Reading options</h2><button class="ic" data-x aria-label="Close · Wuhe">✕</button></div><div class="db" id="opts"></div></dialog>
+
+<script>
+{
+const $=i=>document.getElementById(i),$$=(s,r=document)=>[...r.querySelectorAll(s)],root=document.documentElement;
+const mem={get(k,d){try{return localStorage.getItem('tt-'+k)??d}catch{return d}},set(k,v){try{localStorage.setItem('tt-'+k,v)}catch{}}};
+
+/* ---------- Content. Every pair is [English, Tiv]. ---------- */
+const rulers=[
+ {n:'I',name:'Makir Zakpe',from:1946.7,to:1956.8,reign:'1946–1956',house:'Ipusu',home:'Mbayar, Vandeikya',t:['Born in 1896, he served as a soldier in the West African Frontier Force. He was chosen in September 1946, ahead of Gondo Aluor, and led until his death in October 1956.','I mar nan sha inyom i 1896. Yange nan lu shoja. I tsua nan Tor Tiv u hiihii sha uwer u 9, inyom i 1946. Nan ya tor zan zan nan kpe sha inyom i 1956.']},
+ {n:'II',name:'Gondo Aluor',from:1956.95,to:1978.8,reign:'1956–1978',house:'Ichongo',home:'Ugondo, Logo',t:['He stood for Ichongo in the first contest of 1946. Ten years later the throne came to him. He held it for more than two decades, through independence and civil war.','Yange nan nungwa u yan tor sha inyom i 1946. Anyom pue kar yô, i ver nan tor. Nan ya tor hemba anyom ikundu.']},
+ {n:'III',name:'James Akperan Orshi, OON',from:1979.2,to:1990.8,reign:'1979–1990',house:'Ipusu',home:'Tombo, Buruku',t:['He was the first Tor Tiv to take the oath of office on the Bible. He held the throne until his death in October 1990.','Ka nan hii u bumun sha Icighan Bibilo ye. Nan ya tor zan zan nan kpe sha uwer u 10, inyom i 1990.']},
+ {n:'IV',name:'Dr Alfred Akawe Torkula',from:1991.3,to:2015.9,reign:'1991–2015',house:'Ichongo',home:'Iharev, Guma',t:['Born in 1944, he wrote books on Tiv burial customs, belief and the lives of Tiv women. New second class stools were created in his time. His is the longest reign so far.','I mar nan sha inyom i 1944. Nan nger ityakerada sha kwagh u aeren a Tiv. Ka nan nan hemba yan tor cha ken atô u Utor mba Tiv ye.']},
+ {n:'V',name:'Prof. James Ortese Iorzua Ayatse, CFR',from:2017.2,to:2027,reign:['2017 to present','2017 zan zan nyian'],house:'Ipusu',home:'Shangev-Ya, Kwande',t:['Born on 12 May 1956, he studied biochemistry at Ibadan, Calabar and Surrey. He was Vice Chancellor of the University of Agriculture, Makurdi, and the first Vice Chancellor of the Federal University, Dutsin-Ma.','I mar nan iyange i 12, uwer u 5, inyom i 1956. Nan hen takerada ken Ibadan, Calabar man Surrey. Nan hemen ayunivasiti ahar cii ve nan hingir Tor Tiv ye.']}];
+const ranks=[['Tor Tiv',['Paramount ruler','Tor u Tiv cii'],52],['Tor',['Six first class chiefs, one for each area','Utor mba ateratar, hanma ijiir Tor môm'],64],['Ter',['Second class chiefs, for local governments','Tor u ken LGA'],76],['Mue Ter',['Third class chiefs, who support each Ter','Orwasen Ter'],88],['Tyoor',['District heads','Or hemen kpentar'],94],['Ortar',['Kindred heads, closest to the families','Or hemen tar'],100]];
+const areas=[['Jechira',['Vandeikya','Konshisha'],'Nyiyongo Achiaku',1],['Jemgbagh',['Gboko','Buruku','Tarka'],'David Afatyo Ajoko'],['Kwande',['Kwande','Ushongo'],'Ambrose Pine Iyortyer'],['Sankera',['Katsina-Ala','Ukum','Logo'],'Abu Jimmy Meeme',1],['Lobi',['Makurdi','Guma'],'Moses Mfave Anagende'],['Gwer',['Gwer East','Gwer West'],'Julius Aondona Adaga']];
+const tree={Ipusu:{Shitile:'Kpav, Gaambe',Ukum:'Ucha, Torov, Mbaterem, Ingenev',Kparev:'Jechira, Jemgbagh, Ikyor',Tongov:'Tiir, Iwar'},Ichongo:{Ugondo:'Yatiev, Tswarev',Nongov:'Saghev, Ndzorov, Kaambe',Ikyurav:'Liev, Menev',Turan:'Kumakwagh, Yaav, Mbadura, Moon',Masev:'Injiriv, Yonov, Ingohov',Iharev:'Tyoshin, Isherev, Utyondo'}};
+
+const eras=[['All','Cii'],['Before 1900','Cii man 1900'],['1900 to 1959','1900 zan 1959'],['1960 to today','1960 zan nyian']];
+const hist=[
+ [1,['Long ago','Tsuaa je'],['Sculptors at Katsina-Ala','Mbagban akaa mba ken Katsina-Ala'],['People of the Nok culture made clay heads and animals here. They were dug up in the 20th century. No link to the Tiv has been proven.','Ior yange ve maa ityou i ior man inyam sha inya. I fa er Tiv mba zua a mi yô ga.']],
+ [1,['Before 1600','Cii man 1600'],['The long walk','Zende u ica'],['Tradition speaks of a journey through southern and central Africa, along the Congo and past the Cameroon mountains.','Mbatamen kaa ér Tiv kar hen ifi i Congo man uwo mba Kamerun.']],
+ [1,['Early 1600s','Mhii u 1600'],['Home at Swem','Swem'],['The people settle at Swem, in the hills towards Cameroon.','Tiv va tema hen Swem, ikyua a Kamerun.']],
+ [1,'1600–1700',['Into the Benue valley','Ken tar u Benue'],['Groups move to the Obudu hills, to what is now Taraba, and down to the Benue.','Ior samber: mbagenev yem ken Obudu, mbagenev ken Taraba, mbagenev ken Benue.']],
+ [1,['1800s','Anyom a 1800'],['The trenches of Turan','Uwar mba ken Turan'],['Tiv communities dig trenches to keep out Chamba raiders. Traces remain in Kwande.','Tiv tim uwar sha er Chamba vea nyôr ga yô.']],
+ [1,'1854',['Tiv words in print','Asember a Tiv ken takerada'],['Sigismund Koelle includes Tiv in his study of African languages.','Sigismund Koelle nger asember a Tiv ken takerada na.']],
+ [2,'1906',['The British arrive','Mbabuter va'],['British forces enter Tiv land from the east. The south stays outside their control until 1911.','Mbashoja mba Buter nyôr ken Tar Tiv.']],
+ [2,'1911',['A mission at Sai','Mishen hen Sai'],['Dutch Reformed missionaries settle at Sai. A boy named Akiga is about 13. He later becomes the first Tiv person to read, write and publish a book.','Mbamishen va tema hen Sai. Akiga yange lu wan u anyom 13. A hingir or Tiv u hiihii u ngeren takerada.']],
+ [2,'1927',['Marriage changes','Kwagh u ivaan gema'],['Exchange marriage, called yamshe, is abolished. Bride price takes its place.','I yange kwase u yamshe. Ior gema hii u kemen kwase.']],
+ [2,'1939',['Akiga’s Story','Takerada u Akiga'],['Part of Akiga Sai’s history of his people appears in English.','I gema vegher u takerada u Akiga Sai sha zwa Buter.']],
+ [2,'1946',['One throne','Tor môm'],['Makir Zakpe becomes the first Tor Tiv.','I ver Makir Zakpe Tor Tiv u hiihii.']],
+ [2,['1950s','Anyom a 1950'],['A voice for the Middle Belt','Joseph Tarka'],['Joseph Sarwuan Tarka leads the United Middle Belt Congress and speaks for smaller peoples in the north.','Joseph Sarwuan Tarka hemen United Middle Belt Congress, a ôr kwagh sha ci u ior mba kpuaa.']],
+ [3,'1960',['Independence','Naijeria yem tseegh na'],['Nigeria becomes independent.','Naijeria hingir tar u a hemen iyol na yô.']],
+ [3,'1964',['A hard year','Inyom i taver'],['Political conflict shakes Tiv land.','Ayôôso a pati nzughul Tar Tiv.']],
+ [3,'1976',['Benue State','Steti u Benue'],['Benue State is created on 3 February.','I ver Steti u Benue iyange i 3, uwer u 2.']],
+ [3,'1977',['The first Tiv Day','Iyange i Tiv i hiihii'],['A yearly gathering of the Tiv begins.','Tiv hii u kohol ken Gboko hanma inyom.']],
+ [3,'2015',['Akiga in full','Takerada u Akiga cii'],['A complete English translation of Akiga Sai’s History of the Tiv is published.','I gema takerada u Akiga Sai cii sha zwa Buter.']],
+ [3,'2019',['Kwagh-hir honoured','Kwagh-hir zua a icivir'],['UNESCO adds the theatre to its world list of living heritage.','UNESCO nger Kwagh-hir ken akaa a uter a tar cii.']],
+ [3,'2021',['A new palace','Ya u he'],['The rebuilt palace opens in Gboko.','I bugh ya u he u Tor Tiv ken Gboko.']]];
+const marriage=[
+ [['Courtship','Mke u kwase'],['The young man visits the bride’s mother and joins the family on the farm.','Agumaor nana sôr ngô u kwase, nana yem a ve sha sule.']],
+ [['The families meet','Ayou ahar kohol'],['His family comes to introduce itself formally.','Ior mba nomso ve va tese iyol ve.']],
+ [['The list','Takerada u akaa'],['The groom asks what to bring. Food, cloth and livestock are common.','Nomso nana pine akaa a nana va a mi yô.']],
+ [['Kem kwase','Kem kwase'],['The gifts are presented on the agreed day. The asua, or “weaver birds”, are the bride’s brothers and cousins. They keep up a playful noise until they are given something.','I va a akaa la sha iyange i i ver yô. Asua ka anngôv mba kwase; ve er ayôôso zan zan i na ve kwagh.']]];
+const fest=[
+ [['Tiv Day','Iyange i Tiv'],['The largest gathering of the Tiv, held in Gboko in December.','Ka mkohol u Tiv u hemban vesen, ken Gboko, uwer u 12.']],
+ [['Kwagh-hir','Kwagh-hir'],['Groups bring puppets and masks to outdo each other in wonder.','Ior va a akaa a gban, ve nungwa sha mi.']],
+ [['Kyegh sha shwa','Kyegh sha shwa'],['A festival named after a loved dish: chicken in sesame sauce.','Iniongo i i yer sha iti i kyegh ki i yôr a ishwa yô.']],
+ [['New Yam Festival','Iniongo i iyou i he'],['Thanks for the first yams of the year.','Ka i wuese sha ci u iyou i he.']],
+ [['Akata','Akata'],['A fishing festival on the Katsina-Ala river, shared with neighbouring peoples.','Iniongo i kôron ishu.']]];
+const craft=[
+ [['Weaving','Mlôhôn'],['By custom, young men weave cotton into narrow bands, then join them into cloth.','Agumaior ka ve lôhô ikyondo i mou ye.']],
+ [['Pottery','Mmaan u ityegh'],['Women shape and fire the pots for water, cooking and storage.','Kasev ka ve maa ityegh ye.']],
+ [['Wood carving','Mgban u ikon'],['Carvers make stools, chairs, figures and the puppets of Kwagh-hir.','Mbagban ka ve er ikyônough man akaa a Kwagh-hir.']],
+ [['Baskets','Ikyaren'],['Men and boys weave them for farm and home.','Nomso ka ve tôm ikyaren.']],
+ [['Smithing and brass','Tom u iyôgh'],['Smiths forge farm tools and once cast fine brass rings, flasks and figures.','Mbagbande ka ve gbande iyôgh.']],
+ [['Leatherwork','Tom u ikyôv'],['Hides become bags, straps and covers.','Ka i er akaa sha ikyôv.']]];
+const W='#7a4c2a',W2='#4f2f18',WL='#a8703f',Y='#c9962f',Y2='#8a6118',YL='#efc968';
+const svg=(b,bg='#e3dcda')=>`<svg viewBox="0 0 400 300" aria-hidden="true"><path fill="${bg}" d="M0 0h400v300H0z"/><ellipse cx="200" cy="266" rx="130" ry="12" fill="#000" opacity=".18"/>${b}</svg>`;
+const draw={
+ chair:svg(`<path fill="${W2}" d="M196 170 130 262h16l66-84z"/><path fill="${W}" d="M204 166l66 96h-17l-62-88z"/><path fill="${W}" d="M190 176C176 120 150 70 128 34l22-6c18 34 32 62 48 92 10-36 26-66 46-92l20 8c-26 42-42 88-48 142z"/><path fill="${WL}" d="M196 112c-14-28-28-54-44-83l-6 2c20 38 34 70 44 104z"/><path fill="${WL}" d="M138 168q62-22 124 0l-6 16q-56 16-112 0z"/><path fill="${W2}" d="M144 184q56 16 112 0l-2 8q-54 14-108 0z"/>`),
+ figure:svg(`<path fill="${W}" d="M178 40q22-16 44 0 8 26-6 42v14q30 6 32 24l-6 66-12-2-2-48-8 50q6 28 2 72h-18l-4-56-4 56h-18q-4-44 2-72l-8-50-2 48-12 2-6-66q2-18 32-24V82q-14-16-6-42z"/><path fill="${WL}" d="M182 42q8-7 16-7-6 26 0 46-14-14-16-39zM176 104l14-4v86l-10-2z"/><g fill="none" stroke="${W2}" stroke-width="2.500"><circle cx="200" cy="152" r="5"/><circle cx="200" cy="152" r="11"/><path d="M188 176h24M188 183h24M190 54h6M205 54h6M194 70h12"/></g>`),
+ axe:svg(`<path fill="${W}" d="M116 52l20-10 112 206-18 12z"/><path fill="${WL}" d="M122 49l7-4 112 206-6 4z"/><path fill="${Y}" d="M132 62c50-34 104-32 148 0-6 30-22 52-48 66-20-28-46-44-80-44z"/><path fill="${YL}" d="M132 62c50-34 104-32 148 0l-2 8c-46-26-94-26-142 0z"/><path fill="${Y2}" d="M150 84c36 0 60 16 82 44l6-4c-20-32-48-46-92-46z"/>`),
+ flask:svg(`<path fill="${Y}" d="M184 84h32v44q44 18 44 66 0 60-60 66-60-6-60-66 0-48 44-66z"/><path fill="${YL}" d="M188 88h7v46q-40 20-40 60 0 26 14 44-26-16-26-46 0-44 45-64z"/><path fill="${W}" d="M188 48h24v36h-24z"/><g fill="none" stroke="${Y2}" stroke-width="3"><circle cx="206" cy="194" r="12"/><circle cx="206" cy="194" r="24"/><circle cx="206" cy="194" r="36"/><path d="M184 98h32M184 108h32M184 118h32"/></g>`),
+ brass:svg(`<path fill="${Y}" d="M180 52q20-18 40 0 6 24-8 38l2 14 34 10 6 66-14 2-8-50-6 10v44l8 68h-24l-10-58-10 58h-24l8-68v-44l-6-10-8 50-14-2 6-66 34-10 2-14q-14-14-8-38z"/><path fill="${YL}" d="M184 54q8-8 14-8-4 24 0 42-14-10-14-34zM178 108l10-4v78l-8 2z"/><path stroke="${Y2}" stroke-width="7" d="M172 178h56"/><g fill="#a81f22"><circle cx="178" cy="178" r="4"/><circle cx="200" cy="178" r="4"/><circle cx="222" cy="178" r="4"/></g><g fill="${Y2}"><circle cx="172" cy="196" r="8"/><circle cx="200" cy="200" r="8"/><circle cx="228" cy="196" r="8"/></g>`)};
+const coll=[
+ ['chair',['Tripod chair','Ikyônough'],['Mid-20th century. The carver kept the natural shape of the branching tree.','Orgban la de ikon la er i lu yô.'],'https://dashboard.si.edu/object/chair:nmafa_88-16-1','National Museum of African Art, Washington'],
+ ['figure',['Carved figure','Or u i gba nan sha ikon yô'],['Late 19th to early 20th century. Lines on the body show traditional Tiv beauty marks.','Avaan a sha iyol la tese aeren a Tiv a tsuaa.'],'https://high.org/collection/figure-22/','High Museum of Art, Atlanta'],
+ ['axe',['Ax with copper alloy','Ijembe'],['Wood and metal, 45 cm long.','I er i sha ikon man iyôgh.'],'https://www.brooklynmuseum.org/objects/215954','Brooklyn Museum, New York'],
+ ['flask',['Brass tobacco container','Ityegh ki taav'],['Cast brass with a wooden stopper, 19 cm tall.','I er ki sha iyôgh, i cir a ikon.'],'https://emuseum.cornell.edu/objects/37925/tobacco-container-with-wood-stopper','Johnson Museum of Art, Cornell'],
+ ['brass',['Brass figure with bells','Or u iyôgh'],['From Abinsi. It wears a belt of beads, with brass spheres and tin bells.','I zua a na ken Abinsi. Nan wuhe akuma.'],'https://odp-test.prm.ox.ac.uk/item/prm-object-77586/male-figure-of-cast-brass-with-bead-belt-brass-spheres-and-tin-bells-does-not-function-as-a-voice-disguiser-mjd-17-09-2013','Pitt Rivers Museum, Oxford']];
+const lib=[
+ ['Akiga Sai, History of the Tiv',['The first great book by a Tiv author about the Tiv.','Takerada u hiihii u or Tiv nger sha kwagh u Tiv yô.'],'https://www.cambridge.org/core/product/DD0357DB2B8E7BBFC5B3DDF81819F8A2'],
+ ['T. S. Nomishan, Swem (2021)',['A study of Swem as place and oath, free to read.','Takerada u kwagh u Swem. Ú fatyô u ôron gbilin.'],'https://doi.org/10.1344/THJ.2021.3.5'],
+ ['Tiv Heritage Archive',['Dictionary, proverbs, names and stories online.','Asember, anzaakaa man ati a Tiv.'],'https://www.tivheritage.com/'],
+ ['UCLA Phonetics Archive, 1962',['Hear Tiv words recorded more than 60 years ago.','Ungwa asember a Tiv a i kor imo i a sha inyom i 1962 yô.'],'https://archive.phonetics.ucla.edu/Language/TIV/tiv_record_details.html'],
+ ['Tiv Living Dictionary',['Words with sound, built on the 2012 spelling guide.','Asember a Tiv kua imo i a.'],'https://livingdictionaries.app/tiv']];
+const kinds=[['All','Cii'],['Throne and leaders','Utor man mbahemen'],['Hills and origins','Uwo'],['Ancient sites','Ajiir a tsuaa']];
+const sky='#f2b48c',hl=(d,c='#5b4a48')=>`<path fill="${c}" d="${d}"/>`,gr='<path fill="#3f4a24" d="M0 236q200-20 400 0v64H0z"/>';
+const scene={
+ palace:svg('<path fill="#d9c9c2" d="M0 236h400v64H0z"/><path fill="#fff" d="M60 130h280v106H60z"/><path fill="#171414" d="M60 130h22v106H60zM104 130h22v106h-22zM274 130h22v106h-22zM318 130h22v106h-22z"/><path fill="#96191d" d="M44 112h312v20H44z"/><path fill="#96191d" d="M150 112l50-44 50 44z"/><path fill="#171414" d="M172 236v-56q28-34 56 0v56z"/>','#8fc0d8'),
+ tomb:svg('<path fill="#3f4a24" d="M0 226h400v74H0z"/><path fill="#c9c2bf" d="M90 214h220v28H90z"/><path fill="#f4f1ef" d="M112 184h176v30H112z"/><path fill="#171414" d="M130 184h14v30h-14zM162 184h14v30h-14zM224 184h14v30h-14zM256 184h14v30h-14z"/><path fill="#96191d" d="M184 96h32v88h-32z"/><path fill="#b8383a" d="M184 96h10v88h-10z"/>','#e9c7a2'),
+ tarka:svg('<path fill="#3f4a24" d="M0 232h400v68H0z"/><path fill="#efe9e6" d="M80 216h240v22H80zM108 118h18v98h-18zM162 118h18v98h-18zM220 118h18v98h-18zM274 118h18v98h-18z"/><path fill="#c9beb9" d="M120 118h6v98h-6zM174 118h6v98h-6zM232 118h6v98h-6zM286 118h6v98h-6z"/><path fill="#96191d" d="M84 100h232v20H84z"/><path fill="#171414" d="M164 190h72v26h-72z"/>','#9cc4d4'),
+ ushongo:svg(hl('M20 240c10-110 60-170 110-172s70 70 96 110 60 40 74 62z')+hl('M56 176c12-60 40-100 74-106 8 20-24 44-36 84s-40 60-38 22z','#8d7774')+hl('M250 240c10-60 36-96 66-98s60 60 74 98z','#43332f')+gr,sky),
+ mkar:svg(hl('M30 240c30-90 70-160 110-160s60 70 80 96c20-40 40-72 70-72s70 90 90 136z')+hl('M96 160c10-40 28-72 44-76 4 26-14 50-20 80s-30 20-24-4z','#8d7774')+gr,'#a9cfe0'),
+ swem:svg(hl('M0 240q60-90 130-110t120 40 150-50v120z','#8f5a4e')+hl('M60 240c30-80 80-130 130-130s110 60 150 130z','#4a3835')+'<path fill="#96191d" d="M176 206h48q14 40-24 48-38-8-24-48z"/><path fill="#c9544a" d="M172 198h56v12h-56z"/>'+'<path fill="#3f4a24" d="M0 252q200-14 400 0v48H0z"/>','#e8896a'),
+ trench:svg('<path fill="#4c5a2b" d="M0 150h400v150H0z"/><path fill="#7a4c2a" d="M150 150h100l70 150H80z"/><path fill="#4f2f18" d="M176 150h48l30 150H146z"/><g fill="#2b331a"><circle cx="60" cy="130" r="44"/><circle cx="340" cy="126" r="50"/><circle cx="110" cy="140" r="28"/></g>','#bcd6c8'),
+ clay:svg('<path fill="#b5653a" d="M150 60q50-30 100 0 26 50 4 104-12 30-30 36l6 54h-60l6-54q-18-6-30-36-22-54 4-104z"/><path fill="#d08655" d="M156 64q18-12 34-14-22 60-4 130-30-20-34-56t4-60z"/><path fill="#6b3518" d="M168 104l24 14-24 4zM232 104l-24 14 24 4z"/><path fill="#6b3518" d="M184 160h32q-16 14-32 0z"/><g fill="none" stroke="#8a4622" stroke-width="5"><path d="M152 66q48-26 96 0M150 80q50-26 100 0"/></g>','#d9ccc4')};
+const places=[
+ ['palace',1,['The palace of the Tor Tiv','Ya u Tor Tiv'],['Gboko. Rebuilt in 2021, with a’nger black and white in its design.','Gboko. I sôr u sha inyom i 2021, i er u sha ibenegh ki a’nger.']],
+ ['tomb',1,['Tombs of the Tor Tiv','Ityôgh i Utor mba Tiv'],['Gboko. Past holders of the throne rest here.','Gboko. Ka heen i ii Utor mba Tiv mba tsuaa ye.']],
+ ['tarka',1,['J. S. Tarka tomb and institute','Uwar u J. S. Tarka'],['Gboko East. A monument to the politician and senator who led the United Middle Belt Congress.','Gboko. Ka sha u umbur J. S. Tarka.']],
+ ['swem',2,['Swem','Swem'],['Towards Cameroon. The ancestral hill, its exact place still debated.','Ikyua a Kamerun. Uwo u uter u Tiv.']],
+ ['ushongo',2,['Ushongo Hills','Uwo mba Ushongo'],['Ushongo. A broad belt of rock hills, remembered for an old battle with the Ugenyi.','Ushongo. Ka heen Tiv nôngo ityav a Ugenyi ye.']],
+ ['mkar',2,['Mkar Hill','Uwo u Mkar'],['Gboko. Twin peaks, 800 to 1,000 metres above sea level.','Gboko. Uwo u a lu a ityouv ihiar yô.']],
+ ['trench',3,['Turan trenches','Uwar mba ken Turan'],['Kwande. Dug in the 19th century to keep out Chamba raiders.','Kwande. Tiv tim sha er Chamba vea nyôr ga yô.']],
+ ['clay',3,['Katsina-Ala','Katsina-Ala'],['Clay sculptures of the Nok culture were found here.','Ka heen i zua a akaa a i maa sha inya tsuaa je yô.']]];
+const hon=[['Zege Mule u Tiv',['The Great Shade of the Tiv, the highest honorary title.','Ka iti i icivir i hemban vesen cii.']],['Vande u Tiv',['The Rock of the Tiv.','Vande u Tiv cii.']],['Asortar u Tiv',['The Reformer of the Tiv.','Orsôron tar u Tiv.']],['Wandoo u Dedoo u Tiv',['The Good Neighbour of the Tiv.','Orndor u dedoo u Tiv.']]];
+
+const duty=[
+ [['Keeps the Tiv united','Nan kohol Tiv'],['He is the living symbol of one people.','Ka nan nan tese ér Tiv ka môm ye.']],
+ [['Settles disputes','Nan ôr ijir'],['By tradition, he judges fairly, whatever a person’s wealth or status.','Nan ôr ijir sha mimi, nan sange or ga.']],
+ [['Leads Ijir Tamen','Nan hemen Ijir Tamen'],['He presides when the chiefs of Tiv land meet.','Ka nan hemen utor mba Tiv ye.']],
+ [['Chairs the state council','Nan hemen utor mba Benue'],['He heads the Benue State Council of Chiefs.','Nan hemen ijir i utor mba ken Steti u Benue.']],
+ [['Confers honours','Nan na ati a icivir'],['He gives the titles that the council approves.','Nan na ati a Ijir Tamen i lumun a mi yô.']],
+ [['Guides development','Nan wase tar'],['He chairs the Ayatutu Ka Se Foundation and is Chancellor of Abia State University.','Nan hemen Ayatutu Ka Se Foundation, shi nan ngu Chancellor u Abia State University.']]];
+const reign=[
+ ['20.12.2016',['Elected','I tsua nan'],['Kingmakers choose him in Gboko, with 39 of 46 votes.','Utor tsua nan ken Gboko sha mtsua 39 ken atô u 46.']],
+ ['4.3.2017',['Crowned','I ver nan tor'],['The coronation takes place at the J. S. Tarka Stadium, Gboko.','I ver nan tor hen J. S. Tarka Stadium, Gboko.']],
+ ['14.5.2018',['Six area chiefs','Utor mba ateratar'],['The six first class chiefs of Tiv land receive their staffs of office.','I na utor mba ateratar akwar a ve.']],
+ ['2019',['University Chancellor','Chancellor'],['He becomes Chancellor of Abia State University.','Nan hingir Chancellor u Abia State University.']],
+ ['8.4.2021',['A new palace','Ya u he'],['The rebuilt palace opens in Gboko.','I bugh ya u he ken Gboko.']],
+ ['10.2022',['National honour','Icivir i tar'],['He is made a Commander of the Order of the Federal Republic (CFR).','I na nan icivir i CFR.']],
+ ['13.12.2025',['Tiv Cultural Day','Iyange i Tiv'],['The council approves 26 honorary titles, and 18 are conferred that day.','Ijir Tamen lumun ati a icivir 26; i na 18 iyange la.']],
+ ['12.5.2026',['Seventy years','Anyom 70'],['He celebrates his 70th birthday.','Nan kuma anyom 70.']]];
+const figs=[['1946',['the year the throne began','inyom i tartor hii yô']],['5',['holders so far','Utor mba Tiv zan zan nyian']],['24',['years, the longest reign','anyom a tartor u hemban cha']],['14',['local government areas under the council','ajiir a LGA a Ijir Tamen i hemen']]];
+const addr=[['Tor',['Chief or king. More than one: Utor.','Or hemen. Kpishi: Utor.']],['Begha u Tiv',['The Lion of the Tiv.','Begha u Tiv.']],['Orchivirigh',['The honorific used before his name.','Iti i icivir i i ôr cii ve i yila iti na yô.']],['CFR',['Commander of the Order of the Federal Republic, a national honour.','Icivir i tar u Naijeria.']]];
+const diary=[
+ ['3.2.2026',['Meets Benue veterinarians','Kohol a mbatwer mba ilev'],['He asks them to prepare a livestock plan for the state. Gboko.','Nan kaa a ve ér ve sôr er a koson ilev yô. Gboko.'],'https://www.livestocktrend.com/2026/02/tor-tiv-urges-vets-to-lead-benue.html','LivestockTrend'],
+ ['16.6.2026',['Receives the anti-corruption agency','EFCC sôr nan'],['He promises to support its work against financial crime.','Nan tôndo zwa u wasen ve.'],'https://www.tvcnews.tv/tor-tiv-pledges-support-for-efccs-anti-corruption-campaign/','TVC News'],
+ ['6.2026',['Joins Benue State’s 50th anniversary','Benue kuma anyom 50'],['He speaks alongside the Ooni of Ife and other guests.','Nan ôr kwagh imôngo a Ooni u Ife.'],'https://pmnewsnigeria.com/2026/06/28/benue-ooni-sambo-tor-tiv-preach-unity-resilience/','P.M. News'],
+ ['12.2026',['Receives the hydroelectric areas commission','N-HYPPADEC sôr nan'],['Its delegation visits the palace before Tiv Day.','Ve va hen ya u Tor Tiv cii ve Iyange i Tiv.'],'https://www.nhyppadec.gov.ng/news/n-hyppadec-visits-tor-tiv-palace-ahead-of-2026-tiv-day-celebration','N-HYPPADEC'],
+ ['12.2026',['Tiv Day in Gboko','Iyange i Tiv ken Gboko'],['He addresses the gathering of the Tiv nation.','Nan ôr kwagh a Tiv cii.'],'https://www.vanguardngr.com/2026/12/alia-seeks-traditional-rulers-support-against-human-trafficking/','Vanguard']];
+const rec=[
+ [['Unity','Mlu môm'],['Rival cultural groups could divide the Tiv. Solidarity should come first.','Tiv a pav ga. Mzough ka u hemban cii.']],
+ [['Giving','Iwasen'],['Wealthy Tiv people should support the Tiv Trust Fund, which helps those in hardship.','Mba lun a inyar ve wase mba ve lu ken ican yô.']],
+ [['Honest leadership','Mimi'],['Traditional rulers have a part to play in turning people away from corruption.','Utor ve wase u palegh ifer i inyaregh.']],
+ [['Fair elections','Mtsua u mimi'],['Every candidate deserves an equal chance, and politics should stay peaceful.','I na hanma or ian, shi i er sha bem.']],
+ [['Farming','Sule'],['Local experts should shape the livestock plan before outsiders do.','Mbafan kwagh mba ken tar ve sôr kwagh u ilev.']],
+ [['Language and women','Zwa man kasev'],['The council has highlighted reform of customs, support for women and growth of the Tiv language.','Ijir Tamen ngi eren tom sha kwagh u kasev man zwa Tiv.']]];
+const glo=[['Adzov',['Spirit beings shown in Kwagh-hir.','Akaa a uma a i nenge a mi ga yô.']],['Agbande',['Large drums.','Agbande a kuhwan.']],['A’nger',['Black and white striped cloth.','Ikyondo i pupuu man i ii.']],['Aondo',['God. Also the sky.','Aondo.']],['Asua',['“Weaver birds”: the bride’s brothers and cousins at a wedding.','Anngôv mba kwase sha ivaan.']],['Ate',['The round, open hut where guests are received.','Iyou i ngohor mbavannya.']],['Ayatutu',['The call to unity.','Mlu môm.']],['Begha',['Lion.','Begha.']],['Ijir Tamen',['The great council of chiefs.','Ijir i utor mba Tiv.']],['Ilyu',['A light wooden instrument that sends messages.','Kwagh u tindin loho.']],['Indyer',['A heavy mahogany slit drum.','Indyer.']],['Iniongo',['Festival or celebration.','Iniongo.']],['Ipaven',['The smallest branch of a lineage.','Ipaven i ityô.']],['Kakaki',['The royal trumpet.','Korough ku tor.']],['Kem kwase',['To marry by bride price, and the day it is done.','Kemen kwase.']],['Kwagh-alom',['Folk tales told at night.','Kwagh-alom.']],['Kwagh-hir',['Theatre of puppets and masks.','Kwagh-hir.']],['Mzough u Tiv',['The union of Tiv people at home and abroad.','Mzough u Tiv.']],['Orya',['Head of a household or family group.','Or hemen ya.']],['Swem',['The ancestral hill, and the oath named after it.','Swem.']],['Tar',['Land, country or world.','Tar.']],['Tartor',['Kingdom or reign.','Tartor.']],['Ter',['Father, and a second class chief.','Ter.']],['Tor',['Chief or king.','Tor.']],['Tyoor',['District head.','Or hemen kpentar.']],['Yamshe',['Exchange marriage, ended in 1927.','Ivaan i musan kasev.']],['Zwa',['Mouth, and also language.','Zwa.']]];
+const ez=[['The Tiv are a people of Nigeria and Cameroon.','Tiv ka ior mba ken Naijeria man Kamerun.'],['There are about five million of them.','Ve kar miliôn utaan.'],['They speak Tiv.','Ve lam zwa Tiv.'],['They come from one ancestor, also called Tiv.','Ter ve ka môm, iti na ér Tiv.'],['He had two sons, Ipusu and Ichongo.','A mar ônov uhar, Ipusu man Ichongo.'],['Most Tiv people are farmers.','Tiv kpishi ka mbakahan sule.'],['Their cloth is black and white. It is called a’nger.','Ikyondo ve ka i pupuu man i ii. I yer i ér a’nger.'],['Their king is called the Tor Tiv.','Tor ve ka Tor Tiv.'],['He lives in Gboko.','Nan tema ken Gboko.'],['The first Tor Tiv was chosen in 1946.','I tsua Tor Tiv u hiihii sha inyom i 1946.']];
+
+/* ---------- Spaces for the palace ----------
+   PREVIEW = true : empty spaces show, labelled "Awaiting the palace".
+   PREVIEW = false: empty spaces, their forms and the checklist are hidden. Use this for the public launch.
+   To fill a space, replace null with [English HTML, Tiv HTML].
+   For the three forms (audience, greetings, newsletter), replace null with the palace's email address.
+   For chiefs and approval, replace null with true once done. */
+const PREVIEW=true;
+const supply=[
+ {id:'approval',p:1,v:'about',t:['Written approval','Takerada u lumun'],n:['A signed letter approving this site as official, and naming who may update it.','Takerada u ya u Tor Tiv lumun a website ne yô.'],c:null},
+ {id:'portrait',p:1,v:'home',d:'person',t:['Official portrait','Foto i Tor Tiv'],n:['One portrait, at least 2,000 pixels tall, with the photographer’s name and permission to publish.','Foto môm i vesen, kua iti i orkôron foto.'],c:null},
+ {id:'welcome',p:1,v:'home',d:'letter',t:['Welcome message','Kwagh u Tor Tiv'],n:['150 to 250 words from the Tor Tiv, in Tiv and English, with his signature if he wishes.','Asember er 200 nahan, sha zwa Tiv man zwa Buter.'],c:null},
+ {id:'contact',p:1,v:'palace',d:'door',t:['Contact details','Er i lam a ya la yô'],n:['Address, telephone, email, opening hours and the name of the contact officer.','Adiresi, fon, imel man shighe u tom.'],c:null},
+ {id:'audience',p:1,v:'palace',t:['Audience requests','Sôn ian i zuan a Tor Tiv'],n:['The email address that should receive requests, the visiting days, and the rules for visitors.','Imel i ngohol msôn, ayange a zuan, man atindi.'],c:null},
+ {id:'chiefs',p:1,v:'council',d:'staff',t:['Current list of chiefs','Ati a utor'],n:['Names, titles and areas of all first, second and third class chiefs, with the date of the list.','Ati a utor cii kua ajiir a ve.'],c:null},
+ {id:'engagements',p:2,v:'news',d:'cal',t:['Coming engagements','Akaa a nga van yô'],n:['Date, time, place and purpose of public events, sent once a month.','Iyange, shighe man ijiir i hanma kwagh.'],c:null},
+ {id:'speeches',p:2,v:'news',d:'letter',t:['Speeches','Akaaôron a Tor Tiv'],n:['Full text of each speech, with its date and occasion.','Kwaghôron u nan cii, kua iyange.'],c:null},
+ {id:'videos',p:2,v:'news',d:'film',t:['Films','Vidio'],n:['Links to official recordings: the coronation, Tiv Day and major addresses.','Vidio i i ver nan tor la, man Iyange i Tiv.'],c:null},
+ {id:'photos',p:2,v:'news',d:'photo',t:['Photograph library','Foto'],n:['20 to 30 photographs of the palace, council and ceremonies, with captions and permission.','Foto 20 zan 30, kua kwagh u i pase i yô.'],c:null},
+ {id:'emblem',p:2,v:'throne',d:'seal',t:['Official emblem','Ikyav i tartor'],n:['The approved emblem as an artwork file, what each part means, and who may use it.','Ikyav i jighilii, man er i pase yô.'],c:null},
+ {id:'flag',p:2,v:'throne',d:'flag',t:['Flag','Tuta'],n:['The approved design, its colours, and when it is flown.','Tuta u i lumun a mi yô, kua mve na.'],c:null},
+ {id:'anthem',p:2,v:'throne',d:'music',t:['Anthem','Icam i Tiv'],n:['The words, a recording, and the composer’s permission.','Asember a icam la, kua imo i i.'],c:null},
+ {id:'reports',p:3,v:'palace',d:'letter',t:['Yearly report','Takerada u tom'],n:['A short yearly report on the council’s work, as a PDF.','Takerada u tom u Ijir Tamen hanma inyom.'],c:null},
+ {id:'budget',p:3,v:'palace',d:'bars',t:['Budget','Inyaregh'],n:['Yearly income and spending, in the form the palace agrees to share.','Inyaregh ki i ngohol man ki i vihin.'],c:null},
+ {id:'press',p:3,v:'palace',d:'photo',t:['Press contact and releases','Mlam a mbaabaver'],n:['A press officer’s name and email, and press releases as they are issued.','Iti i or u lam a mbaabaver man imel na.'],c:null},
+ {id:'newsletter',p:3,v:'palace',t:['Newsletter','Abaver sha imel'],n:['An email address to receive sign-ups, and an officer to write each issue.','Imel i ngohol ati, man or u ngeren abaver.'],c:null},
+ {id:'greetings',p:3,v:'palace',t:['Birthday greetings','Msugh sha iyange i mar'],n:['An email address to receive messages, and an officer to read them before the Tor Tiv does.','Imel i ngohol msugh, man or u ôron a.'],c:null},
+ {id:'tour',p:3,v:'palace',d:'palace',t:['Virtual palace tour','Zende ken ya u Tor Tiv'],n:['Permission to film, a list of rooms the public may see, and a guide to explain them.','Ian i kôron foto, man ati a ajiir a ior vea nenge yô.'],c:null},
+ {id:'women',p:3,v:'people',d:'person',t:['Women who shaped the Tiv story','Kasev mba ve er tom u vesen yô'],n:['Names, dates, deeds and photographs, gathered with elders and families.','Ati, ayange man aeren a ve, er mbatamen ve ôr yô.'],c:null}];
+const done=x=>x.c!==null&&x.c!==false,SV=Object.fromEntries(supply.map(x=>[x.id,x]));
+const prio=[['All','Cii'],['First, before launch','Hiihii'],['Next','U sha uhar'],['Later','Ken hemen']];
+const pic={
+ person:svg(`<path fill="#171414" d="M96 300c4-70 40-100 104-100s100 30 104 100z"/><path fill="#fff" d="M126 300c0-44 8-70 20-84l14-8c-14 26-16 54-16 92zM178 300V202h12v98zM210 300V202h12v98zM256 300c0-38-2-66-16-92l14 8c12 14 20 40 20 84z"/><path fill="#8f7f79" d="M200 84c34 0 50 24 48 56s-22 64-48 64-46-32-48-64 14-56 48-56z"/><path fill="#96191d" d="M150 118c-2-36 18-56 50-56s52 20 50 56q-50-18-100 0z"/>`),
+ letter:svg('<path fill="#fff" d="M110 40h180v216H110z"/><path fill="#96191d" d="M110 40h180v14H110z"/><g fill="#b9b2b0"><path d="M134 84h132v8H134zM134 106h132v8H134zM134 128h110v8H134zM134 150h132v8H134zM134 172h80v8h-80z"/></g><path fill="none" stroke="#171414" stroke-width="4" d="M196 224c14-24 18 10 28-6s14 10 40-6"/>'),
+ door:svg('<path fill="#fff" d="M100 60h200v204H100z"/><path fill="#171414" d="M100 60h16v204h-16zM132 60h16v204h-16zM252 60h16v204h-16zM284 60h16v204h-16z"/><path fill="#96191d" d="M164 264V150q36-46 72 0v114z"/><circle cx="224" cy="206" r="5" fill="#efc968"/>'),
+ staff:svg('<g><path fill="#7a4c2a" d="M194 40h12v224h-12zM134 70h10v194h-10zM256 70h10v194h-10z"/><path fill="#c9962f" d="M182 34h36v22h-36zM126 64h26v16h-26zM248 64h26v16h-26z"/><circle cx="200" cy="26" r="13" fill="#96191d"/><circle cx="139" cy="58" r="9" fill="#171414"/><circle cx="261" cy="58" r="9" fill="#171414"/></g>'),
+ cal:svg('<path fill="#fff" d="M100 60h200v190H100z"/><path fill="#96191d" d="M100 60h200v44H100z"/><g fill="#d6cecb"><path d="M122 124h28v26h-28zM164 124h28v26h-28zM206 124h28v26h-28zM248 124h28v26h-28zM122 162h28v26h-28zM206 162h28v26h-28zM248 162h28v26h-28zM122 200h28v26h-28zM164 200h28v26h-28z"/></g><path fill="#171414" d="M164 162h28v26h-28zM138 44h10v30h-10zM252 44h10v30h-10z"/>'),
+ film:svg('<path fill="#171414" d="M80 66h240v168H80z"/><g fill="#fff"><path d="M92 76h16v14H92zM92 106h16v14H92zM92 136h16v14H92zM92 166h16v14H92zM92 196h16v14H92zM292 76h16v14h-16zM292 106h16v14h-16zM292 136h16v14h-16zM292 166h16v14h-16zM292 196h16v14h-16z"/></g><path fill="#96191d" d="M176 112l62 38-62 38z"/>'),
+ photo:svg('<path fill="#fff" d="M84 62h232v176H84z"/><path fill="#8fc0d8" d="M98 76h204v148H98z"/><path fill="#5b4a48" d="M98 224c30-70 60-90 86-90s50 40 70 60 32 20 48 30z"/><circle cx="256" cy="110" r="15" fill="#fff1d6"/>'),
+ seal:svg('<circle cx="200" cy="148" r="98" fill="none" stroke="#96191d" stroke-width="6" stroke-dasharray="14 10"/><path fill="none" stroke="#171414" stroke-width="6" stroke-dasharray="12 9" d="M152 100h96v56q-10 40-48 54-38-14-48-54z"/>'),
+ flag:svg('<path fill="#7a4c2a" d="M104 36h10v230h-10z"/><path fill="#f7f4f3" stroke="#171414" stroke-width="5" stroke-dasharray="14 10" d="M116 56q50-24 94 0t94 0v112q-50 24-94 0t-94 0z"/>'),
+ music:svg('<path fill="#7a4c2a" d="M130 96h140l-18 160H148z"/><ellipse cx="200" cy="96" rx="70" ry="22" fill="#f1e6da"/><path fill="none" stroke="#f1e6da" stroke-width="4" d="M132 112l30 140M270 112l-34 140M164 118l36 138 38-138"/>'),
+ bars:svg('<path fill="#171414" d="M108 180h36v76h-36zM232 130h36v126h-36z"/><path fill="#96191d" d="M170 96h36v160h-36z"/><path fill="none" stroke="#171414" stroke-width="5" d="M88 60v198h220"/>'),
+ palace:scene.palace};
+const slots=()=>{$('pv0').hidden=!PREVIEW;$$('a[href="#palace"]').forEach(a=>a.hidden=!PREVIEW&&!supply.some(x=>x.v==='palace'&&done(x)));
+ $$('[data-slot]').forEach(e=>{const x=SV[e.dataset.slot],form=e.hasAttribute('data-note');
+  e.innerHTML=done(x)?(form||x.c===true?'':T(x.c)):!PREVIEW?'':form?`<p><span class="tag" style="border:1px solid #fff">${T(['Preview: not yet connected','I zurum a i ga her'],1)}</span></p>`:`<div class="slot">${pic[x.d]}<div><span class="tag">${T(['Awaiting the palace','Se mba keghen ya u Tor Tiv'],1)}</span><h3>${T(x.t)}</h3><p>${T(x.n)}</p></div></div>`});
+ $$('[data-band]').forEach(b=>b.hidden=!PREVIEW&&!$$('[data-slot]',b).some(e=>done(SV[e.dataset.slot])&&SV[e.dataset.slot].c!==true));
+ const n=supply.filter(done).length,L=supply.length;$('ckn').textContent=mode==='tiv'?`Akaa ${L}. I na ${n}. Shi ${L-n}.`:`${n} of ${L} items received so far.`;
+ put('cks',supply,x=>`<div class="ck" data-e="${x.p}"><h3>${T(x.t)}</h3><div><p>${T(x.n)}</p><a href="#${x.v}">${T(['See its place on the site','Nenge ijiir na'],1)}</a></div><span class="tag"${done(x)?' style="background:#141212"':''}>${done(x)?T(['Received','I ngohol'],1):T(['Awaiting','Kegh'],1)}</span></div>`)};
+const sym=[
+ [['Begha, the lion','Begha'],['The Tor Tiv carries the title Begha u Tiv, the Lion of the Tiv.','I yer Tor Tiv ér Begha u Tiv.']],
+ [['A’nger and beads','A’nger man akuma'],['Chiefs wear a’nger robes with necklaces in the same black and white.','Utor ka ve zer a’nger, ve wuhe akuma a pupuu man a ii ken mgbiv.']],
+ [['The staff of office','Kwar u tor'],['The state governor presents it at the coronation.','Ka gomna nan na Tor u sha iyange i i ver nan tor la ye.']]];
+const dance=[['Swange',['A favourite at weddings and dance contests.','Ka i vine sha shighe u ivaan.']],['Girinya',['Once a war dance, full of force. Today it is about continuity and renewal.','Yange lu amar a ityav. Nyian yô, i vine sha ci u umbur uter.']],['Ange',['A song and dance form that teaches shared values over self-interest.','Atsam man amar a a tese ior u lun imôngo yô.']],['Ingyough',['Linked with Konshisha, and among the best known Tiv dances at festivals.','Amar a ken Konshisha.']],['Takera',['Linked with Gboko.','Amar a ken Gboko.']],['Agbaga',['Linked with Logo.','Amar a ken Logo.']]];
+const music=[['Kakaki',['The royal trumpet. It announces royal events and once warned of attack.','Korough ku tor. Ka i ôr sha ci u kwagh u tor.']],['Ilyu',['A light wooden instrument that carries messages. It still plays at weddings.','Ka i er i sha ikon. Ka i tindi loho a mi.']],['Indyer',['Carved from heavy mahogany. It sounds only for great moments, such as a death or a call to war.','Ka i kuhwa i sha kwagh u vesen tseegh, er ku shin ityav nahan.']],['Agbande',['Large drums for festivals and royal events.','Ka i kuhwa a sha iniongo man sha kwagh u tor.']]];
+const food=[['Ruam kumen',['Pounded yam, the heart of a Tiv meal, served with soup.','Ka i kume iyough, i ya a ruam.']],['Kyegh sha shwa',['Chicken in sesame sauce. A cultural festival shares the name.','Kyegh ki i yôr a ishwa yô.']],['Genger',['A soup made from flower buds.','Ruam rwa genger.']],['Atyever',['A green leaf soup, also known as ewedu.','Ruam rwa atyever.']],['Akpukpa',['Steamed bean pudding, known elsewhere as okpa.','Ka i er i sha alev.']],['Ibyer',['A pudding of fermented maize or millet.','Ka i er i sha ikyuleke shin amine.']]];
+const phrases=[['M sugh u','Hello'],['M sugh u za van','Welcome'],['U ngu nena?','How are you?'],['M ngu dedoo','I am fine'],['U nder ver','Good morning'],['U pander ver','Good afternoon'],['Iti yo er nyi?','What is your name?'],['Iti yam er…','My name is…'],['Mzamber we','Please'],['Een / Ei','Yes / No'],['Saa shie u gen','Until next time']];
+const provs=[['Angbian doon ken ikyôngo','A brother is good in the wilderness.'],['Atseree wua alom','Trickery killed the hare.'],['Aondo nyiaa, atii due','When God flashes, hidden things are revealed.'],['Alabar tee gbough ga','News spreads and nothing stops it.'],['Ahi nga hie orapirashe atsenge ahar ga','Do not make the same mistake twice.']];
+
+const names=[['Terver',['God, or the Father, keeps.','Ter ka nan kura.']],['Torkwase',['Queen.','Kwase u tor.']]];
+const doors=[['throne',['The throne','Tor Tiv'],['The office, its five holders and its symbols.','Utor mba Tiv utaan man ikyav i tartor.']],['council',['The council','Ijir Tamen'],['Six areas and the chiefs who lead them.','Ajiir a ateratar man utor mbara.']],['history',['The history','Kwagh u tsuaa'],['The journey from Swem to today.','Zende u hii hen Swem zan zan nyian.']],['people',['The people','Ior Tiv'],['One ancestor and a family tree to open.','Ter môm man ityô i Tiv.']],['traditions',['Traditions','Akaa a uter'],['Marriage, festivals and the word of elders.','Ivaan, iniongo man kwaghôron u mbatamen.']],['culture',['The culture','Aeren a Tiv'],['A’nger, Kwagh-hir, dance, music and food.','A’nger, Kwagh-hir, amar man kwaghyan.']],['arts',['Arts and collections','Tom u uwegh'],['Crafts, museum pieces and a library.','Akaa a uwegh, ayou a uter man ityakerada.']],['places',['Places to know','Ajiir'],['The palace, tombs, hills and ancient sites.','Ya u Tor Tiv, uwo man ajiir a uter.']],['language',['The language','Zwa Tiv'],['Greetings, proverbs and names.','Msugh, anzaakaa man ati.']]];
+const news=[
+ [['December 2026','Uwer u 12, 2026'],['Tiv Day 2026 held in Gboko','I er Iyange i Tiv i 2026 ken Gboko'],['At the celebration, the Tor Tiv called for unity. He also said the council will not recognise titles given without his approval.','Tor Tiv lohol Tiv ér ve lu môm. Nan kaa shi ér Ijir Tamen ia lumun ati a icivir a nan fe ga yô ga.'],'https://www.vanguardngr.com/2026/12/alia-seeks-traditional-rulers-support-against-human-trafficking/','Vanguard'],
+ [['June 2026','Uwer u 6, 2026'],['Benue State turns 50','Steti u Benue kuma anyom 50'],['The Tor Tiv praised the strength of Benue people through five decades and asked leaders to include every part of the state.','Tor Tiv wuese mba ken Benue, shi nan lohol mbahemen ér ve wa ikyo sha hanma ijiir i ken steti la.'],'https://pmnewsnigeria.com/2026/06/28/benue-ooni-sambo-tor-tiv-preach-unity-resilience/','P.M. News'],
+ [['12 May 2026','12, uwer u 5, 2026'],['The Tor Tiv turns 70','Tor Tiv kuma anyom 70'],['The Benue State governor sent birthday greetings on behalf of the state.','Gomna u Steti u Benue sugh nan sha iti i steti la cii.'],'https://theeagleonline.com.ng/gov-alia-felicitates-with-tor-tiv-on-70th-anniversary/','The Eagle Online'],
+ [['February 2026','Uwer u 2, 2026'],['A call for a livestock plan','Kwagh u ilev'],['The Tor Tiv asked Benue vets to draw up a full livestock plan for the state.','Tor Tiv kaa a mbatwer mba ilev ér ve sôr er a koson ilev ken steti la yô.'],'https://www.livestocktrend.com/2026/02/tor-tiv-urges-vets-to-lead-benue.html','LivestockTrend'],
+ [['13 December 2025','13, uwer u 12, 2025'],['Tiv Cultural Day 2025','Iyange i Tiv i 2025'],['Honorary titles were given in Gboko, with displays of Tiv culture.','I na ior ati a icivir ken Gboko, shi i tese aeren a Tiv.'],'https://fmino.gov.ng/tinubu-celebrates-tiv-heritage-reaffirms-commitment-to-national-unity-and-good-governance/','Federal Ministry of Information']];
+const dates=[[2,3,1976,['Benue State is created','I ver Steti u Benue']],[3,4,2017,['James Ayatse is crowned Tor Tiv V','I ver James Ayatse Tor Tiv']],[4,8,2021,['The rebuilt palace opens in Gboko','I bugh ya u he u Tor Tiv ken Gboko']],[4,11,1896,['Makir Zakpe, Tor Tiv I, is born','I mar Makir Zakpe']],[4,21,1991,['Alfred Akawe Torkula becomes Tor Tiv IV','Alfred Akawe Torkula hingir Tor Tiv']],[5,12,1956,['James Ayatse, Tor Tiv V, is born','I mar James Ayatse']],[7,10,1944,['Alfred Akawe Torkula, Tor Tiv IV, is born','I mar Alfred Akawe Torkula']],[9,19,1946,['Makir Zakpe is chosen as the first Tor Tiv','I tsua Makir Zakpe, Tor Tiv u hiihii']],[10,11,1956,['Makir Zakpe, Tor Tiv I, dies','Makir Zakpe kpe']],[10,16,1990,['James Akperan Orshi, Tor Tiv III, dies','James Akperan Orshi kpe']],[11,22,2015,['Alfred Akawe Torkula, Tor Tiv IV, dies','Alfred Akawe Torkula kpe']],[12,12,1956,['Gondo Aluor becomes Tor Tiv II','Gondo Aluor hingir Tor Tiv']],[12,20,2016,['Kingmakers elect James Ayatse','I tsua James Ayatse']]];
+const quiz=[
+ [['What are the names of Tiv’s two sons?','Ônov mba Tiv uhar ati a ve er nyi?'],['Ipusu and Ichongo','Swem and Gboko','Lobi and Gwer'],0],
+ [['Which animal is the Tor Tiv called?','I yer Tor Tiv iti i inyam i nyi?'],[['Eagle','Gafa'],['Lion','Begha'],['Elephant','Norkohor']],1],
+ [['What colours are in a’nger cloth?','A’nger ngi a mve nyi?'],[['Red and green','I nyian man i kengee'],['Blue and gold','I bulu man i zenaria'],['Black and white','I ii man i pupuu']],2],
+ [['Where does the Tor Tiv live?','Tor Tiv tema hana?'],['Makurdi','Gboko','Katsina-Ala'],1],
+ [['What is Kwagh-hir?','Kwagh-hir ka nyi?'],[['Theatre with puppets and masks','Akaa a gban man amar'],['A kind of soup','Ruam'],['A river','Ifi']],0],
+ [['What does “M sugh u” mean?','“M sugh u” ka sha zwa Buter er nyi?'],['Hello','Yam','Goodbye forever'],0]];
+const faq=[
+ [['Is this the palace’s official website?','Ka website u ya u Tor Tiv?'],['Not yet. It is a proposal for the palace to review. It becomes official only when the palace approves it.','Ei, ka u a lu her ga. Aluer ya u Tor Tiv lumun yô, una hingir u ya la.']],
+ [['Is the throne passed from father to son?','Wan u Tor ka nan ya tor sha ityough ki ter na?'],['No. It rotates between Ipusu and Ichongo, and senior chiefs elect the holder.','Ei. Ipusu ka i ya, maa Ichongo i ya. Ka utor mba vesen ve tsua Tor Tiv ye.']],
+ [['What does “Tar Tiv” mean?','“Tar Tiv” ka nyi?'],['“Tar” means land, country or world. “Tar Tiv” is the land of the Tiv.','Tar Tiv ka tar u ior Tiv.']],
+ [['How can I make the text easier to read?','Me er nena ve me ôr sha u wanger ye?'],['Choose Reading at the top. You can change text size, spacing, font and colours, or show English and Tiv together.','Ta uwe sha “Er u soo u ôron” sha won. Ú fatyô u geman mngerem hingir ma kehe, shin nengen zwa Tiv man zwa Buter imôngo.']]];
+const sources=[['UNESCO: Kwagh-Hir theatrical performance','https://ich.unesco.org/en/RL/kwagh-hir-theatrical-performance-00683'],['The Guardian Nigeria: On a new Tor Tiv','https://guardian.ng/?p=214898'],['Daily Trust: first class chiefs receive staff of office, 2018','https://dailytrust.com/benue-10-first-class-traditional-rulers-get-staff-of-office/'],['Ayatutu Ka Se Foundation: trustees (acting chiefs of Jechira and Sankera)','https://www.ayatutukasefoundation.org/about/board-of-trustees'],['I am Benue: traditional institutions','https://www.iambenue.com/?p=2325'],['Economy Footprint: Tiv lineages and chiefs','https://economyfootprint.com/2023/04/08/tiv-people-in-plateau-taraba-nasarawa-states-should-have-first-class-traditional-rulers/'],['Peoples Gazette: the new palace, 2021','https://gazettengr.com/benue-spends-n1-6-billion-on-best-in-nigeria-tor-tiv-palace/'],['Blueprint: the Tor Tiv at Tiv Day 2025','https://blueprint.ng/sustain-security-interventions-tor-tiv-tells-tinubu-preaches-justice-for-victims-unity/'],['TVC News: Council of Chiefs and the amended law, 2023','https://www.tvcnews.tv/ortom-inaugurates-reconstituted-state-council-of-chiefs-in-benue'],['Tiv Heritage Archive: timeline of Tiv history','https://www.tivheritage.com/timeline'],['T. S. Nomishan: Swem, heritage of the Tiv','https://doi.org/10.1344/THJ.2021.3.5'],['21st Century Chronicle: Tiv marriage rites','https://21stcenturychronicle.com/?p=6377'],['eHRAF World Cultures, Yale: Tiv summary','https://ehrafworldcultures.yale.edu/cultures/FF57/summary'],['New Telegraph: honorary titles and their meanings','https://newtelegraphng.com/?p=1141039'],['Daily Trust: Tor Tiv IV and the first honorary titles','https://dailytrust.com/tor-tiv-iv-dr-alfred-torkula-1944-2015/'],['Wikivoyage: Benue State and Gboko','https://en.wikivoyage.org/wiki/Gboko'],['Wikipedia: Katsina-Ala','https://en.wikipedia.org/wiki/Katsina-Ala'],['Tiv Heritage Archive: dictionary, proverbs and foods','https://www.tivheritage.com/'],['Omniglot: useful phrases in Tiv','https://omniglot.com/language/phrases/tiv.htm'],['Wikipedia: Tor Tiv','https://en.wikipedia.org/wiki/Tor_Tiv'],['Wikipedia: Tiv people','https://en.wikipedia.org/wiki/Tiv_people'],['Wikipedia: James Ayatse','https://en.wikipedia.org/wiki/James_Ayatse'],['Cambridge: prologue to Akiga Sai’s History of the Tiv','https://www.cambridge.org/core/product/DD0357DB2B8E7BBFC5B3DDF81819F8A2'],['J. M. Agaku: The Girinya dance theatre','https://www.ijih.org/volumes/article/32']];
+
+/* ---------- Language ---------- */
+let mode=mem.get('lang','en');if(!['en','tiv','both'].includes(mode))mode='en';
+const fold=s=>s.normalize('NFD').replace(/[\u0300-\u036f’'‘-]/g,'').toLowerCase();
+const T=(p,c)=>!Array.isArray(p)?p:mode==='tiv'?p[1]:mode==='both'&&!c?`${p[0]}<span class="tt" lang="tiv">${p[1]}</span>`:p[0];
+const put=(i,a,f)=>$(i).innerHTML=a.map(f).join('');
+const statics=$$('[data-t]').map(e=>({e,p:[e.innerHTML,e.dataset.t],c:e.hasAttribute('data-c')}));
+const item=([h,p])=>`<div><h3>${T(h)}</h3><p>${T(p)}</p></div>`;
+const MN=['January','February','March','April','May','June','July','August','September','October','November','December'];
+const md=(m,d)=>mode==='tiv'?`${d}, uwer u ${m}`:`${d} ${MN[m-1]}`;
+const link=(n,c)=>`<a href="${n[3]}">${mode==='tiv'?'Ôr ken':'Read in'} ${n[4]}</a>`;
+
+/* ---------- Throne, areas ---------- */
+const A=1946,B=2027,pc=y=>(y-A)/(B-A)*100;let cur=4,ar=0,mon=new Date().getMonth()+1,qi=0,sc=0;
+const ruler=i=>{cur=i;const r=rulers[i],l=mode==='tiv'?['Anyom','Ityô','Tar']:['Reign','House','Home'];$('rn').textContent=r.n;
+ $('ruler').innerHTML=`<h2>${r.name}</h2><dl><dt>${l[0]}</dt><dd>${T(r.reign,1)}</dd><dt>${l[1]}</dt><dd>${r.house}</dd><dt>${l[2]}</dt><dd>${r.home}</dd></dl><p>${T(r.t)}</p>`;
+ $$('[data-r]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.r===i));$('prev').disabled=!i;$('next').disabled=i===4};
+const area=i=>{ar=i;const [a,l,c,act]=areas[i];$('area').innerHTML=`<ul class="lg">${l.map(x=>`<li>${x}</li>`).join('')}</ul><p>Tor ${a}: <b>${c}</b>${act?(mode==='tiv'?' (nan ngu kegh ijiir la)':' (acting)'):''}</p>`;$$('[data-a]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.a===i))};
+
+/* ---------- Calendar ---------- */
+const cal=m=>{mon=m;const y=new Date().getFullYear(),L=dates.filter(d=>!m||d[0]===m);
+ put('mons',[0,1,2,3,4,5,6,7,8,9,10,11,12],i=>`<button class="b" data-m="${i}" aria-pressed="${i===m}">${i?(mode==='tiv'?i:MN[i-1].slice(0,3)):(mode==='tiv'?'Inyom cii':'Whole year')}</button>`);
+ $('evs').innerHTML=(L.map(([a,d,yr,t])=>`<div class="ev"><b>${md(a,d)}</b><h3>${T(t)}</h3><span class="dim">${yr}</span></div>`).join('')||(m===12?'':`<p>${T(['No recorded date in this month yet. Try the whole year.','I nger iyange ken uwer ne ga. Nenge inyom cii.'])}</p>`))+(!m||m===12?`<div class="ev"><b>${mode==='tiv'?'Uwer u 12':'December'}</b><h3>${T(['Tiv Day in Gboko','Iyange i Tiv ken Gboko'])}</h3><span class="dim">${mode==='tiv'?'Hanma inyom':'Yearly'}</span></div>`:'')};
+const dayCard=()=>{const n=new Date(),t0=new Date(n.getFullYear(),n.getMonth(),n.getDate());
+ const [d,when]=dates.map(d=>{let w=new Date(n.getFullYear(),d[0]-1,d[1]);if(w<t0)w=new Date(n.getFullYear()+1,d[0]-1,d[1]);return[d,w]}).sort((a,b)=>a[1]-b[1])[0];
+ const k=Math.round((when-t0)/864e5);$('ddate').innerHTML=`<b>${d[1]}</b>${mode==='tiv'?'Uwer u '+d[0]:MN[d[0]-1]}`;
+ $('dwhen').textContent=k?(mode==='tiv'?`Iyange i dondon · ayange ${k}`:`Next in the Tiv year · in ${k} day${k>1?'s':''}`):(mode==='tiv'?'Er iyange i nyian nahan':'On this day');
+ $('dtitle').innerHTML=`${T(d[3])} <span class="dim">(${d[2]})</span>`};
+
+/* ---------- Quiz and loom ---------- */
+const ask=()=>{const box=$('quiz');if(qi>=quiz.length){box.innerHTML=`<p class="prov">${sc} / ${quiz.length}</p><p>${T(sc>4?['You know your people well!','U fa kwagh u Tiv tsembelee!']:['Good try. Look around the site and play again.','U nungwa. Nenge website ne, maa u hide u er.'])}</p><button class="b" id="again">${T(['Play again','Hide er'],1)}</button>`;$('again').onclick=()=>{qi=sc=0;ask()};return}
+ const [q,a,ok]=quiz[qi];box.innerHTML=`<p>${qi+1} / ${quiz.length}</p><h3>${T(q)}</h3><div id="ans">${a.map((x,i)=>`<button class="b" data-q="${i}">${T(x,1)}</button>`).join('')}</div><button class="b" id="qn2" hidden>${T(['Next','U dondon'],1)}</button>`;
+ $('ans').onclick=e=>{const b=e.target.closest('[data-q]');if(!b||!$('qn2').hidden)return;const right=+b.dataset.q===ok;if(right)sc++;$$('#ans button').forEach((x,i)=>{x.classList.add(i===ok?'ok':'no');if(i===ok)x.append(' ✓')});$('qn2').hidden=false;$('qn2').focus()};
+ $('qn2').onclick=()=>{qi++;ask()}};
+const col=['#ffffff','#171414','#a81f22'],cn=['white','black','red'],classic=[1,0,1,0,1,0,1,1,0,1,0,1,0,1];let loom=[...classic];
+const weave=()=>put('loom',loom,(c,i)=>`<button data-w="${i}" style="background-color:${col[c]}" aria-label="Stripe ${i+1}, ${cn[c]}"></button>`);
+$('loom').onclick=e=>{const b=e.target.closest('[data-w]');if(!b)return;const i=+b.dataset.w;loom[i]=(loom[i]+1)%3;b.style.backgroundColor=col[loom[i]];b.setAttribute('aria-label',`Stripe ${i+1}, ${cn[loom[i]]}`)};
+$('mix').onclick=()=>{loom=loom.map(()=>Math.random()*3|0);weave()};$('cls').onclick=()=>{loom=[...classic];weave()};weave();
+
+const say=window.speechSynthesis;
+$$('.view:not(#v-home) h1').forEach(h=>{if(h.parentElement.classList.contains('two')){const d=document.createElement('div');h.replaceWith(d);d.append(h)}h.insertAdjacentHTML('afterend','<div class="tools"></div>')});
+const hush=()=>{if(say)say.cancel();$$('[data-say]').forEach(b=>b.textContent=T(['Listen in English','Ungwa'],1))};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-say],[data-copy]');if(!b)return;
+ if('copy' in b.dataset){navigator.clipboard.writeText(location.href).then(()=>b.textContent=T(['Copied','Kopi yô'],1),()=>b.textContent=location.href);return}
+ if(say.speaking){hush();return}
+ const L=$$('h1,h2,h3,p,li,dt,dd',b.closest('.view')).filter(x=>x.offsetParent&&!x.querySelector('p,h3')).map(x=>{const c=x.cloneNode(true);c.querySelectorAll('.tt').forEach(t=>t.remove());return c.textContent.trim()}).filter(Boolean);
+ b.textContent=T(['Stop','De'],1);L.forEach((t,i)=>{const u=new SpeechSynthesisUtterance(t);u.lang='en-GB';u.rate=.95;if(i===L.length-1)u.onend=hush;say.speak(u)})});
+const gf=()=>{const w=fold($('az').value.trim());let n=0;[...$('glo').children].forEach(x=>{const ok=fold(x.textContent).includes(w);x.hidden=!ok;n+=ok});$('azn').textContent=mode==='tiv'?`Asember ${n}`:`${n} word${n===1?'':'s'}`};
+$('az').oninput=gf;
+const FL={tl:eras,plc:kinds,cks:prio},fs={tl:0,plc:0,cks:0};
+const filt=()=>$$('[data-f]').forEach(r=>{const f=r.dataset.f;r.innerHTML=FL[f].map((l,i)=>`<button class="b" data-n="${i}" aria-pressed="${fs[f]===i}">${T(l,1)}</button>`).join('');[...$(f).children].forEach(x=>x.hidden=!!fs[f]&&+x.dataset.e!==fs[f]);r.onclick=e=>{const b=e.target.closest('[data-n]');if(b){fs[f]=+b.dataset.n;filt();r.querySelector(`[data-n="${fs[f]}"]`).focus()}}});
+/* ---------- Draw everything in the chosen language ---------- */
+const render=()=>{root.lang=mode==='tiv'?'tiv':'en';$('tdraft').hidden=mode==='en';
+ statics.forEach(({e,p,c})=>e.innerHTML=T(p,c));
+ put('sym',sym,item);put('duty',duty,item);put('rec',rec,item);
+ const dt=x=>{const a=x.split('.').map(Number);return a.length===1?x:a.length===2?(mode==='tiv'?`Uwer u ${a[0]}, ${a[1]}`:`${MN[a[0]-1]} ${a[1]}`):`${md(a[1],a[0])} ${a[2]}`},li=([d,h,t,u,m])=>`<li><b>${dt(d)}</b><div><h3>${T(h)}</h3><p>${T(t)}${u?` <a href="${u}">${m}</a>`:''}</p></div></li>`;
+ put('reign',reign,li);put('diary',diary,li);put('figs',figs,([n,t])=>`<div><b>${n}</b>${T(t)}</div>`);
+ put('addr',addr,([a,b])=>`<dt>${a}</dt><dd>${T(b)}</dd>`);put('ez',ez,x=>`<li>${T(x)}</li>`);put('glo',glo,item);gf();
+ $$('.tools').forEach(d=>d.innerHTML=(say&&mode!=='tiv'?`<button class="b" data-say>${T(['Listen in English','Ungwa'],1)}</button>`:'')+(top===self?`<button class="b" data-copy>${T(['Copy link','Kopi link'],1)}</button>`:''));put('hon',hon,item);put('fest',fest,item);put('craft',craft,item);
+ put('mar',marriage,([a,b])=>`<li><h3>${T(a)}</h3><p>${T(b)}</p></li>`);
+ put('tl',hist,([e,d,h,t])=>`<li data-e="${e}"><b>${T(d,1)}</b><div><h3>${T(h)}</h3><p>${T(t)}</p></div></li>`);
+ put('col',coll,([k,h,t,u,m])=>`<article>${draw[k]}<h3>${T(h)}</h3><p>${T(t)}</p><a href="${u}">${m}</a></article>`);
+ put('plc',places,([k,e,h,t])=>`<article data-e="${e}">${scene[k]}<h3>${T(h)}</h3><p>${T(t)}</p></article>`);
+ put('lib',lib,([a,t,u])=>`<article class="nw"><span class="dim small" style="overflow-wrap:anywhere">${u.split('/')[2].replace('www.','')}</span><div><h3 style="margin:0 0 6px"><a href="${u}">${a}</a></h3><p>${T(t)}</p></div></article>`);
+ filt();put('dance',dance,item);put('music',music,item);put('food',food,item);put('names',names,item);
+ put('phr',phrases,([a,b])=>`<div class="ph"><b lang="tiv">${a}</b><span lang="en">${b}</span></div>`);put('plist',provs,([a,b])=>`<div class="ph"><b lang="tiv">${a}</b><span lang="en">${b}</span></div>`);
+ put('doors',doors,([h,a,b])=>`<a href="#${h}"><h3>${T(a)}</h3><p>${T(b)}</p></a>`);
+ put('reel',news,n=>`<article class="card"><span class="dim small">${T(n[0],1)}</span><h3>${T(n[1])}</h3><p>${T(n[2])}</p>${link(n)}</article>`);
+ put('news',news,n=>`<article class="nw"><span class="dim">${T(n[0],1)}</span><div><h2>${T(n[1])}</h2><p>${T(n[2])} ${link(n)}</p></div></article>`);
+ put('rank',ranks,([a,b,w])=>`<div style="max-width:${w}%"><b>${a}</b><span>${T(b)}</span></div>`);
+ put('faq',faq,([a,b],i)=>`<details${i?'':' open'}><summary><span>${T(a)}</span></summary><p>${T(b)}</p></details>`);
+ put('src',sources,([t,u])=>`<li><a href="${u}">${t}</a></li>`);
+ put('tree',Object.entries(tree),([h,b])=>`<div class="house"><h3>${h}</h3>${Object.entries(b).map(([k,v],i)=>`<details${i?'':' open'}><summary>${k}</summary><p>${v}</p></details>`).join('')}</div>`);
+ put('lanes',['Ipusu','Ichongo'],h=>`<div class="lane"><b>${h}</b><div class="track">${rulers.map((r,i)=>r.house===h?`<button data-r="${i}" style="left:${pc(r.from)}%;width:${pc(r.to)-pc(r.from)}%" aria-label="${r.name}">${r.n}</button>`:'').join('')}</div></div>`);
+ put('ax',[1950,1970,1990,2010],y=>`<span style="left:${pc(y)}%">${y}</span>`);
+ put('atabs',areas,([a],i)=>`<button class="b" data-a="${i}">${a}</button>`);
+ const d0=new Date(),pr=provs[Math.floor((d0-d0.getTimezoneOffset()*6e4)/864e5)%provs.length];$('pv').textContent=pr[0];$('pm').textContent=pr[1];
+ ruler(cur);area(ar);cal(mon);dayCard();ask();
+ slots();filt();
+ $$('.jump').forEach(j=>{const hs=$$('h2',$('v-'+j.dataset.j)).filter(h=>!h.closest('#ruler,.nw,[hidden]'));j.innerHTML=hs.map((h,i)=>`<button data-h="${i}">${(h.firstChild?.textContent||'').trim()}</button>`).join('');j.onclick=e=>{const b=e.target.closest('[data-h]');if(b)hs[+b.dataset.h].scrollIntoView()}});
+ $$('[data-l]').forEach(b=>b.setAttribute('aria-pressed',mode==='both'||b.dataset.l===mode))};
+$('lanes').onclick=e=>{const b=e.target.closest('[data-r]');if(b)ruler(+b.dataset.r)};$('prev').onclick=()=>ruler(cur-1);$('next').onclick=()=>ruler(cur+1);
+$('atabs').onclick=e=>{const b=e.target.closest('[data-a]');if(b)area(+b.dataset.a)};$('mons').onclick=e=>{const b=e.target.closest('[data-m]');if(b){const m=+b.dataset.m;cal(m);$('mons').querySelector(`[data-m="${m}"]`).focus()}};
+const step=d=>$('reel').scrollBy({left:d*380});$('np').onclick=()=>step(-1);$('nn').onclick=()=>step(1);
+const setLang=m=>{mode=m;mem.set('lang',m);render();opts()};$$('[data-l]').forEach(b=>b.onclick=()=>setLang(b.dataset.l));
+
+/* ---------- Pages ---------- */
+const views=['home','throne','council','history','people','traditions','culture','arts','places','language','calendar','news','palace','checklist','children','about'];
+const show=first=>{const h=location.hash.slice(1);if(h==='content')return;const v=views.includes(h)&&(PREVIEW||h!=='checklist')?h:'home';
+ views.forEach(x=>$('v-'+x).classList.toggle('on',x===v));$$('nav a').forEach(a=>a.hash==='#'+v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+ hush();$('nav').classList.remove('open');$('menu').setAttribute('aria-expanded','false');
+ if(first!==true){scrollTo({top:0,behavior:'instant'});$('v-'+v).querySelector('h1').focus({preventScroll:true})}};
+addEventListener('hashchange',show);$('menu').onclick=()=>$('menu').setAttribute('aria-expanded',$('nav').classList.toggle('open'));
+$('skip').onclick=e=>{e.preventDefault();$$('.view.on h1')[0].focus()};
+const go=v=>{fs.tl=fs.plc=0;filt();$('az').value='';gf();if(location.hash!=='#'+v){history.replaceState(null,'','#'+v)}show()};
+
+/* ---------- Search in both languages ---------- */
+const collect=()=>views.flatMap(v=>$$('h1,h2,h3,.ph b',$('v-'+v)).filter(h=>!h.closest('#ruler,#quiz,#doors,#reel,.day,.slot,#cks,[hidden]')).map((h,i)=>({v,i,h:h.textContent.trim(),t:h.parentElement.innerHTML.replace(h.outerHTML,'').replace(/<[^>]+>/g,' ').replace(/&amp;/g,'&').replace(/\s+/g,' ').trim().slice(0,500)})));
+const saved=mode;mode='tiv';render();const it=collect();mode='en';render();const ie=collect();mode=saved;render();
+const idx=ie.map((e,k)=>({...e,h2:it[k].h,k:fold(e.h+' '+it[k].h),b:fold(e.t+' '+it[k].t),run:()=>{go(e.v);$$('h1,h2,h3,.ph b',$('v-'+e.v)).filter(h=>!h.closest('#ruler,#quiz,#doors,#reel,.day,.slot,#cks,[hidden]'))[e.i]?.scrollIntoView({block:'center'})}}));
+rulers.forEach((r,i)=>idx.push({v:'throne',h:r.name,h2:r.name,t:r.t[0],tt:r.t[1],k:fold(r.name+' tor tiv '+r.n),b:fold(r.t.join(' ')+r.home+r.house),run:()=>{go('throne');ruler(i);$('ruler').scrollIntoView({block:'center'})}}));
+areas.forEach((a,i)=>idx.push({v:'council',h:'Tor '+a[0]+': '+a[2],h2:'Tor '+a[0]+': '+a[2],t:a[1].join(', '),k:fold('tor '+a[0]+a[2]),b:fold(a[1].join(' ')),run:()=>{go('council');area(i);$('area').scrollIntoView({block:'center'})}}));
+Object.entries(tree).forEach(([h,b])=>Object.entries(b).forEach(([k,v])=>idx.push({v:'people',h:k+' ('+h+')',h2:k+' ('+h+')',t:v,k:fold(k),b:fold(v),run:()=>{go('people');const s=$$('#tree summary').find(x=>x.textContent===k);s.parentElement.open=true;s.scrollIntoView({block:'center'})}})));
+let hits=[];const esc=s=>s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+const find=()=>{const w=fold($('q').value.trim()).split(/\s+/).filter(Boolean);
+ if(!w.length){hits=[];$('res').innerHTML='';$('qn').textContent=mode==='tiv'?'Ikyav: Swem, a’nger, Gboko':'Try: Swem, a’nger, Gboko, proverb';return}
+ hits=idx.map(x=>[w.reduce((s,q)=>s+(x.k.includes(q)?3:x.b.includes(q)?1:-99),0),x]).filter(x=>x[0]>0).sort((a,b)=>b[0]-a[0]).slice(0,12).map(x=>x[1]);
+ $('qn').textContent=hits.length?(mode==='tiv'?`I zua a akaa ${hits.length}`:`${hits.length} result${hits.length>1?'s':''}`):(mode==='tiv'?'I zua a kwagh ga. Keren sha iti igen.':'Nothing found. Try another word or spelling.');
+ $('res').innerHTML=hits.map((x,i)=>`<li><button data-s="${i}"><b>${esc(mode==='tiv'?x.h2:x.h)}</b><span class="dim small">${esc((mode==='tiv'&&x.tt||x.t).slice(0,110))}…</span></button></li>`).join('')};
+$('q').oninput=find;$('q').onkeydown=e=>{if(e.key==='Enter'&&hits[0]){e.preventDefault();$('ds').close();hits[0].run()}};
+$('res').onclick=e=>{const b=e.target.closest('[data-s]');if(b){$('ds').close();hits[+b.dataset.s].run()}};
+const openS=()=>{$('ds').showModal();find();$('q').focus()};$('bs').onclick=openS;
+addEventListener('keydown',e=>{if(e.key==='/'&&!/INPUT|TEXTAREA/.test(document.activeElement.tagName)&&!$$('dialog[open]').length){e.preventDefault();openS()}});
+
+/* ---------- Reading options ---------- */
+const t0=root.getAttribute('data-theme');
+const O=[['lang',['Language','Zwa'],[['en',['English','Zwa Buter']],['tiv',['Tiv','Zwa Tiv']],['both',['English and Tiv together','Azwa ahar cii imôngo']]]],
+ ['size',['Text size','Mkehe u mngerem']  ,[['',['Normal','Kpeghee']],['big',['Large','Kehe']],['huge',['Largest','Hemba kehen']]]],
+ ['space',['Spacing','Atô a mngerem'],[['',['Normal','Kpeghee']],['wide',['Wide','Gbarnyôm']]]],
+ ['font',['Font','Inja i mngerem'],[['',['Site font','Kpeghee']],['plain',['Plain and clear','U wanger']]]],
+ ['theme',['Colours','Iwanger'],[['',['Match my device','Er kômputa yam nahan']],['light',['Light','Iwanger']],['dark',['Dark','Ime']]]],
+ ['motion',['Movement','Mnenge'],[['',['On','Een']],['still',['Off','Ei']]]]];
+const st={};O.forEach(([k])=>st[k]=mem.get(k,''));
+const applyO=()=>{root.classList.remove('big','huge','wide','plain','still');['size','space','font','motion'].forEach(k=>st[k]&&root.classList.add(st[k]));if(st.theme)root.setAttribute('data-theme',st.theme);else if(t0)root.setAttribute('data-theme',t0);else root.removeAttribute('data-theme')};
+const opts=()=>{$('opts').innerHTML=O.map(([k,n,c])=>`<fieldset><legend>${T(n,1)}</legend><div class="row">${c.map(([v,l])=>`<button class="b" data-k="${k}" data-v="${v}" aria-pressed="${(k==='lang'?mode:st[k])===v}">${T(l,1)}</button>`).join('')}</div></fieldset>`).join('')};
+$('opts').onclick=e=>{const b=e.target.closest('[data-k]');if(!b)return;const {k,v}=b.dataset;if(k==='lang')setLang(v);else{st[k]=v;mem.set(k,v);if(k==='theme'&&!v&&!t0)root.removeAttribute('data-theme');applyO();opts()}$('opts').querySelector(`[data-k="${k}"][data-v="${v}"]`).focus()};
+if(st.size||st.space||st.font||st.motion||st.theme)applyO();opts();
+$('br').onclick=()=>$('dr').showModal();$$('dialog').forEach(d=>d.onclick=e=>{if(e.target===d||e.target.closest('[data-x]'))d.close()});
+show(true);
+$$('[data-form]').forEach(f=>f.onsubmit=e=>{e.preventDefault();const x=SV[f.dataset.form],o=f.querySelector('[role=status]');
+ if(!done(x)){o.textContent=mode==='tiv'?'Ka ikyav tseegh. I tindi kwagh ga.':'This is a preview. Nothing was sent.';return}
+ const body=$$('input,textarea',f).map(i=>i.previousElementSibling.textContent+': '+i.value).join('\n');location.href=`mailto:${x.c}?subject=${encodeURIComponent(x.t[0])}&body=${encodeURIComponent(body)}`;o.textContent=(mode==='tiv'?'Tindi sha imel: ':'Your email app should open. If it does not, write to ')+x.c});
+$('ckc').onclick=()=>{const g=['','FIRST, BEFORE LAUNCH','NEXT','LATER'],t='Tar Tiv: what the palace will supply\n'+[1,2,3].map(p=>'\n'+g[p]+'\n'+supply.filter(x=>x.p===p).map((x,i)=>`${i+1}. ${x.t[0]} (${x.t[1]}): ${x.n[0]}`).join('\n')).join('\n'),b=$('ckc');navigator.clipboard.writeText(t).then(()=>{b.textContent=mode==='tiv'?'Kopi yô':'Copied'},()=>{b.textContent=mode==='tiv'?'Kopi ga':'Could not copy'})};
+const tb=$('top');tb.onclick=()=>scrollTo({top:0,behavior:root.classList.contains('still')||matchMedia('(prefers-reduced-motion:reduce)').matches?'instant':'smooth'});addEventListener('scroll',()=>tb.hidden=scrollY<900,{passive:true});
+
+$('walk').innerHTML=[470,520,566,616,668,712,764,806].map((x,i)=>{const h=[1,.92,1.04,.7,.98,.66,1.02,.95][i];return`<g transform="translate(${x} 332) scale(${h})"><circle cx="0" cy="-58" r="7"/><path d="M-7-50h14l4 28-3 22h-5l-2-20-4 20h-5l-2-24z"/>${i%3===0?'<path d="M11-68l3 0-1 68h-3z"/>':''}${i%3===1?'<path d="M-11-74h22l-4 10h-14z"/>':''}</g>`}).join('');
+
+/* ---------- Robe drawing ---------- */
+const K=2*Math.PI/150,fx=(u,y)=>u+(8+14*y/900)*Math.sin(K*u+.0012*y)+18*Math.sin(y/340+u/500);
+const strip=(a,b,f)=>{let l='',r='';for(let y=-10;y<=910;y+=46){l+=`${fx(a,y).toFixed(1)},${y} `;r=`${fx(b,y).toFixed(1)},${y} `+r}return`<polygon points="${l}${r}" ${f}/>`};
+let s='<defs><radialGradient id="bw" cx=".35" cy=".3"><stop stop-color="#fff"/><stop offset="1" stop-color="#b9b4b2"/></radialGradient><radialGradient id="bb" cx=".35" cy=".3"><stop stop-color="#8a8482"/><stop offset=".35" stop-color="#2a2726"/><stop offset="1" stop-color="#080707"/></radialGradient><radialGradient id="bd" cx=".35" cy=".3"><stop stop-color="#f08a78"/><stop offset=".4" stop-color="#a81f22"/><stop offset="1" stop-color="#5e0d10"/></radialGradient></defs><path fill="#fff" d="M0 0h900v900H0z"/>';
+const pat=[54,54,13,13,13,54];let u=-80,k=0;while(u<980){const w=pat[k%6];if(k%2===0)s+=strip(u,u+w,'fill="#171414"');u+=w;k++}
+for(let q=-80;q<980;q+=10){const c=Math.cos(K*q+.5);s+=strip(q,q+10.6,c<0?`fill="#1a1010" opacity="${(-c*.5).toFixed(2)}"`:`fill="#fff" opacity="${(c*c*.2).toFixed(2)}"`)}
+const bead=(x,y,r,f)=>`<circle cx="${x+7}" cy="${y+10}" r="${r}" fill="#000" opacity=".35"/><circle cx="${x}" cy="${y}" r="${r}" fill="url(#${f})"/>`;
+[[215,330,17],[270,480,20],[325,640,24]].forEach(([w,d,r])=>{const P=t=>[450+w*Math.sin(t),-60+(d+60)*Math.cos(t)];let t=-1.62,last=null,j=0;const row=[];
+ while(t<1.62){const p=P(t);if(!last||Math.hypot(p[0]-last[0],p[1]-last[1])>=r*2.02){row.push([p[0],p[1],j++%4<2?'bw':'bb']);last=p}t+=.002}
+ s+=row.map(b=>bead(+b[0].toFixed(1),+b[1].toFixed(1),r,b[2])).join('')});
+$('robe').innerHTML=s+bead(450,690,40,'bd');
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
