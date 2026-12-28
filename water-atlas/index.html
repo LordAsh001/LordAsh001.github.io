@@ -1026,6 +1026,8 @@ body::after{bottom:0;height:24vh;width:calc(100vw + 2400px);background:linear-gr
 .qkey i{display:inline-block;width:14px;height:0;border-top:2px solid var(--c);vertical-align:3px;margin-right:4px}
 .qkey i.band{height:8px;border:0;background:var(--c);opacity:.35;vertical-align:0}
 .qkey i.dash{border-top-style:dashed}
+.qkey.rw-key{font-size:12.5px;margin-top:6px}.qkey i.rw-o{width:11px;height:11px;border:1.5px solid var(--ink);border-radius:50%;vertical-align:-1px}
+.rw-ctl{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px}.rw-ctl .btn{min-height:40px}.rw-ctl .btn[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
 .callout{border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:8px;padding:10px 12px;background:var(--panel);font-size:13px;max-width:90ch}
 .callout.warn{border-left-color:var(--s1)}
 .legend .ln{width:16px;height:0;border-top:2.5px solid var(--c);border-radius:2px}
@@ -1090,6 +1092,7 @@ ol.refs li{margin:0 0 6px}
       <a href="#basins" data-v="basins">Basins &amp; groundwater</a>
       <a href="#wq" data-v="wq">Pollution &amp; health</a>
       <a href="#irrig" data-v="irrig">Irrigation &amp; power</a>
+      <a href="#reservoirs" data-v="reservoirs">Reservoir watch</a>
       <a href="#stats" data-v="stats">Statistics</a>
       <a href="#visit" data-v="visit">Visit</a>
       <a href="#ngo" data-v="ngo">Community hub</a>
@@ -1141,6 +1144,7 @@ ol.refs li{margin:0 0 6px}
     <section class="view" id="v-basins" hidden><div class="page" id="basins"></div></section>
     <section class="view" id="v-wq" hidden><div class="page" id="wq"></div></section>
     <section class="view" id="v-irrig" hidden><div class="page" id="irrig"></div></section>
+    <section class="view" id="v-reservoirs" hidden><div class="page" id="reservoirs"></div></section>
     <section class="view" id="v-stats" hidden><div class="page" id="stats"></div></section>
     <section class="view" id="v-visit" hidden><div class="page" id="visit"></div></section>
     <section class="view" id="v-ngo" hidden><div class="page" id="ngo"></div></section>
@@ -1242,7 +1246,7 @@ function init(){
 }
 
 /* ---------- routing ---------- */
-const VIEWS=['map','flood','rain','basins','wq','irrig','stats','visit','ngo','data'];const built={};
+const VIEWS=['map','flood','rain','basins','wq','irrig','reservoirs','stats','visit','ngo','data'];const built={};
 function route(){
   let h=location.hash.slice(1)||'map';let site=null;
   if(!VIEWS.includes(h)){if(BY[h]){site=BY[h];h='map'}else h='map'}
@@ -1250,7 +1254,7 @@ function route(){
   $$('nav.views a').forEach(a=>{if(a.dataset.v===h)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
   if(h==='map'){setTimeout(()=>map.invalidateSize(),50);if(site)select(site,false)}
   track('view/'+h,'Opened section: '+h);
-  if(!built[h]){built[h]=1;({flood:buildFlood,rain:buildRain,basins:buildBasins,wq:buildWq,irrig:buildIrr,stats:buildStats,visit:buildVisit,ngo:buildNgo,data:buildData}[h]||(()=>{}))()}
+  if(!built[h]){built[h]=1;({flood:buildFlood,rain:buildRain,basins:buildBasins,wq:buildWq,irrig:buildIrr,reservoirs:buildReservoirs,stats:buildStats,visit:buildVisit,ngo:buildNgo,data:buildData}[h]||(()=>{}))()}
 }
 function goSite(id){location.hash=id}
 
@@ -1510,6 +1514,7 @@ function select(f,fromMap){
   h+=`<dl class="facts">${facts.map(([k,v,w,raw])=>`<div class="fact${w?' w':''}"><dt>${k}</dt><dd>${raw?v:esc(v)}</dd></div>`).join('')}</dl>`;
   if(f.wt)h+=`<div class="sec"><h3>About</h3><p class="wiki">${esc(f.wt.t)}</p><div class="wiki-src">From <a href="${esc(f.wt.u)}" target="_blank" rel="noopener">Wikipedia, “${esc(f.wt.title)}”</a> (CC BY-SA 4.0), retrieved ${esc(DATA.meta.refreshed)}.</div></div>`;
   const sec=(t,v)=>v?`<div class="sec"><h3>${t}</h3><p>${esc(v)}</p></div>`:'';
+  if(RW_IDS.includes(f.i))h+=`<div class="box"><h3><span>Water area since 2000</span> <small>from satellite</small></h3><a class="btn sm" href="#reservoirs">See the charts for this reservoir</a></div>`;
   h+=condBox(f)+'<div id="repbox"></div><div id="capbox"></div><div id="faobox"></div>';
   h+=sec('Notes',f.notes)+sec('Vegetation',f.veg)+sec('Wildlife',f.fauna)+sec('Resources',f.res)+sec('Tourism',f.tour)+sec('Threats',f.thr);
   if(f.c===6&&f.forest_id)h+=`<div class="callout">This wetland also appears in the <a href="${CONFIG.forestUrl}#${esc(f.forest_id)}">Nigeria Forest Reserves Atlas</a>, with its biodiversity records.</div>`;
@@ -2119,6 +2124,7 @@ function buildData(){
    ['NASA GIBS: VIIRS combined flood product and GPM IMERG','Satellite-mapped flood water (3-day composite) and yesterday’s rainfall','Map layers, live','https://www.earthdata.nasa.gov/engage/open-data-services-software/earthdata-developer-portal/gibs-api','Free, NASA open data'],
    ['UN SDG Global Database (WHO, UNICEF, UN-Habitat, FAO, UNEP, JRC)','Safely managed water and sanitation, wastewater treated, water quality, water stress, surface-water and wetland extent','Statistics','https://unstats.un.org/sdgs/dataportal','Open with attribution'],
    ['Jones, van Vliet, Qadir and Bierkens (2021), Earth System Science Data 13, 237–254','Wastewater generated, collected, treated and reused (2015)','Statistics','https://doi.org/10.1594/PANGAEA.918731','CC BY 4.0'],
+   ['Landsat Collection 2 (U.S. Geological Survey) and JRC Global Surface Water v1.4, processed in Google Earth Engine','Water area of five reservoirs, twice a year, 2000–2025','Reservoir watch','data/reservoir_watch.csv','Landsat: public domain; JRC: free with attribution; derived figures CC BY 4.0'],
    ['Live services on the hosted site','Open-Meteo (weather, river flow), Wikimedia Commons (nearby photos), Esri / OpenTopoMap / NASA GIBS (basemaps), JRC Global Surface Water (surface-water tiles)','On demand','https://open-meteo.com','Per service terms']];
   const unnamed=F.filter(f=>/^Unnamed/.test(f.n)).length;
   $('#data').innerHTML=`<h2 class="title">Data, sources and method</h2><p class="lede">This atlas joins global scientific databases with Nigerian government plans, national surveys and open encyclopaedias, and records where every fact came from. It is built to be checked, cited and corrected.</p>
@@ -2168,6 +2174,68 @@ function gbars(el,rows,o={}){
     s+=`<text x="${lw+Math.max(1,(r.pl||0)/max*iw)+5}" y="${y+12}">${fmt.format(r.pl)}</text></g>`});
   el.innerHTML=s+`</svg><div class="qkey">${S.map(([,n,c])=>`<span><i class="band" style="--c:${c};opacity:1"></i>${n}</span>`).join('')}</div>`;
   el.querySelectorAll('g[data-i]').forEach(g=>{const r=rows[+g.dataset.i];g.onmousemove=e=>{const bb=el.getBoundingClientRect();tip(el,`<b>${esc(r.n)} RBDA</b><br>Planned ${haf(r.pl)} ha · developed ${haf(r.dv)} ha · irrigated ${haf(r.ir)} ha`,e.clientX-bb.left,e.clientY-bb.top)};g.onmouseleave=hideTip;g.onclick=()=>goSite(r.id)});
+}
+/* ---------- reservoir watch (data/reservoir_watch.json, made with scripts/water_atlas/reservoir_watch.js) ---------- */
+const RW_S={late_dry:['March to May','var(--g3)'],post_rains:['October to December','var(--g0)']};
+const RW_IDS=['g376','g365','g377','g371','g60'];
+async function buildReservoirs(){
+  const P=$('#reservoirs');P.innerHTML='<p class="loading">Loading…</p>';let D;
+  try{D=await loadJSON('reservoir_watch.json')}catch(e){delete lazy['reservoir_watch.json'];built.reservoirs=0;P.innerHTML='<p>The reservoir data could not be loaded. Please try again.</p>';return}
+  const R=D.reservoirs,tiv=document.documentElement.lang==='tiv',SK=Object.keys(RW_S);let mode='both',jrc=false;const charts=[];
+  const rowsOf=r=>SK.flatMap(k=>r.series[k].map(p=>({reservoir:r.name,year:String(p[0]),season:RW_S[k][0],area_km2:p[1],jrc_km2:p[2]})));
+  function draw(el,r,hero){
+    const W=Math.max(300,Math.round(el.clientWidth)||560),H=hero?300:230,l=46,rt=12,b=26,a=26,ks=SK.filter(k=>hero||mode==='both'||mode===k);
+    const hi=Math.max(...SK.flatMap(k=>r.series[k]).map(p=>Math.max(p[1],p[2]||0))),tk=niceTicks(0,hi,4),st=tk[1],mx=Math.ceil(hi/st)*st;
+    const X=y=>l+(y-2000)/25*(W-l-rt),Y=v=>H-b-v/mx*(H-b-a);
+    let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(r.alt)}" style="touch-action:pan-y">`;
+    for(let v=0;v<=mx+1e-9;v+=st)s+=`<line class="gridl" x1="${l}" x2="${W-rt}" y1="${Y(v)}" y2="${Y(v)}"/><text x="${l-7}" y="${Y(v)+4}" text-anchor="end">${fmt.format(v)}</text>`;
+    [2000,2005,2010,2015,2020,2025].forEach(t=>{s+=`<text x="${X(t)}" y="${H-6}" text-anchor="${t===2000?'start':t===2025?'end':'middle'}">${t}</text>`});
+    s+=`<text x="${l-7}" y="12" text-anchor="end">km²</text>`;
+    if(hero)s+=`<line x1="${X(2018.5)}" x2="${X(2018.5)}" y1="${a}" y2="${H-b}" stroke="var(--muted)" stroke-dasharray="3 4"/><text class="lab" x="${X(2018.5)-8}" y="${a+12}" text-anchor="end" font-weight="600">${tiv?'Seer ken 2019':'Jump in 2019'}</text>`;
+    ks.forEach(k=>{const c=RW_S[k][1],q=r.series[k];
+      s+=`<path d="${q.map((p,i)=>(i&&p[0]-q[i-1][0]===1?'L':'M')+X(p[0])+' '+Y(p[1])).join('')}" fill="none" stroke="${c}" stroke-width="2" stroke-linejoin="round"/>`;
+      q.forEach(p=>{s+=`<circle cx="${X(p[0])}" cy="${Y(p[1])}" r="4" fill="${c}" stroke="var(--panel)" stroke-width="1.5"/>`;if(jrc&&p[2]!=null)s+=`<circle cx="${X(p[0])}" cy="${Y(p[2])}" r="6" fill="none" stroke="var(--ink)" stroke-width="1.3"/>`})});
+    s+=`<line class="rw-x" y1="${a}" y2="${H-b}" stroke="var(--ink)" visibility="hidden"/></svg>`;
+    el.innerHTML=s+`<div class="qkey rw-key">${ks.map(k=>`<span><i style="--c:${RW_S[k][1]}"></i><span>${RW_S[k][0]}</span></span>`).join('')}${jrc?'<span><i class="rw-o"></i><span>JRC map</span></span>':''}</div>`;
+    const g=el.querySelector('svg'),x=g.querySelector('.rw-x');
+    g.onpointermove=g.onpointerdown=e=>{const bb=g.getBoundingClientRect(),z=W/bb.width,yr=Math.max(2000,Math.min(2025,Math.round(2000+((e.clientX-bb.left)*z-l)/(W-l-rt)*25)));
+      x.setAttribute('x1',X(yr));x.setAttribute('x2',X(yr));x.setAttribute('visibility','visible');
+      tip(el,`<b>${yr}</b>`+ks.map(k=>{const p=r.series[k].find(p=>p[0]===yr);return`<br><span>${RW_S[k][0]}</span> · <span>${p?fmt.format(Math.round(p[1]))+' km²'+(jrc&&p[2]!=null?` (JRC ${fmt.format(Math.round(p[2]))})`:''):'too cloudy'}</span>`}).join(''),Math.max(95,Math.min(bb.width-95,X(yr)/z)),Math.max(64,e.clientY-bb.top-6))};
+    g.onpointerleave=()=>{hideTip();x.setAttribute('visibility','hidden')};
+  }
+  const mk=(r,hero)=>card({t:`<a href="#${r.id}">${esc(r.name)}</a>`,s:`<span>${esc(r.river)} · ${esc(r.state)}</span><br><span>${esc(r.note)}</span>`,src:'Landsat (USGS); JRC Global Surface Water',file:'reservoir_watch_'+r.name.toLowerCase().replace(/ /g,'_'),page:'reservoirs',draw:el=>{charts.push([el,r,hero]);draw(el,r,hero)},rows:()=>rowsOf(r)});
+  const cards=R.map((r,i)=>mk(r,!i));
+  const pc=v=>(v>0?'+':'−')+Math.abs(v).toFixed(1)+'%';
+  P.innerHTML=`<h2 class="title">Reservoir watch</h2>
+  <p class="lede">How the water area of five large reservoirs changed from 2000 to 2025, measured from satellite images twice a year.</p>
+  <div class="kpis"><div class="kpi"><b>182 → 278 km²</b><span>Dadin Kowa after the rains: typical area in 2000–2018 and in 2019–2025</span></div><div class="kpi"><b>76 → 14 km²</b><span>Goronyo in March to May: 2017 and 2018</span></div><div class="kpi"><b>+7.1%</b><span>Shiroro after the rains: growth per decade</span></div></div>
+  <div style="margin-bottom:22px">${cards[0].html}</div>
+  <div class="filterbar rw-ctl" id="rw-ctl"><button class="btn" type="button" data-s="both" aria-pressed="true">Both seasons</button><button class="btn" type="button" data-s="late_dry" aria-pressed="false">March to May</button><button class="btn" type="button" data-s="post_rains" aria-pressed="false">October to December</button><button class="btn" type="button" data-j aria-pressed="false">Compare with JRC map</button></div>
+  <p class="sm-note" style="margin:0 0 14px">Each chart has its own scale and starts at zero. A gap means cloud hid too much of the reservoir that season.</p>
+  <div class="grid2">${cards.slice(1).map(c=>c.html).join('')}</div>
+  <h3 class="sh">Rate of change, 2000 to 2025</h3>
+  <p class="lede" style="margin-bottom:12px">The rate is the middle value of all the slopes between pairs of years, so a few odd years do not decide it. A trend is called clear when it passes a Mann-Kendall test (p below 0.05).</p>
+  <div class="tbl-wrap" style="max-height:none"><table class="dt"><thead><tr><th>Reservoir</th><th>Season</th><th class="n">Years used</th><th class="n">Typical area (km²)</th><th class="n">Change per decade</th><th>Clear trend?</th></tr></thead><tbody>${R.flatMap(r=>SK.map(k=>{const t=r.trend[k];return`<tr><td><b>${esc(r.name)}</b></td><td>${RW_S[k][0]}</td><td class="n">${t.n}</td><td class="n">${fmt.format(Math.round(t.median_km2))}</td><td class="n">${pc(t.pct_per_decade)}</td><td>${esc(t.verdict)}</td></tr>`})).join('')}</tbody></table></div>
+  <div class="links" style="margin-top:12px"><button class="btn primary" id="rw-csv" type="button">Download all measurements (CSV)</button><a href="https://github.com/${CONFIG.issuesRepo}/blob/main/scripts/water_atlas/reservoir_watch.js" target="_blank" rel="noopener">Earth Engine script ↗</a></div>
+  <h3 class="sh">What may explain Dadin Kowa</h3><div class="prose">
+  <p><span>The hydropower plant at the dam was reported complete in November 2019.</span> <a href="https://dailytrust.com/3-years-after-completion-40mw-dadin-kowa-hydropower-plant-dormant/" target="_blank" rel="noopener">Daily Trust, 2022 ↗</a></p>
+  <p><span>A depth survey published in 2025 says the spillway stayed open for most of the reservoir’s life. The survey puts the water area at about 266 km² when the water is 26 m deep.</span> <a href="https://megachadjournal.com/wp-content/uploads/2025/10/MEGACHAD-16.pdf" target="_blank" rel="noopener">Dawha, Daura and Mayomi, 2025 ↗</a></p>
+  <p>Holding back more water for the plant would fit the jump in 2019, but no source found so far confirms it.</p></div>
+  <h3 class="sh">Goronyo in 2018</h3><div class="prose"><p><span>In March 2018 the governor of Sokoto State reported that the dam held about 10% of its capacity. The satellite images show the same fall.</span> <a href="https://www.thisdaylive.com/2018/03/26/tambuwal-four-million-residents-in-danger-as-goronyo-dam-shrinks/" target="_blank" rel="noopener">THISDAY, 2018 ↗</a></p></div>
+  <h3 class="sh">Method and limits</h3><div class="prose"><ul>
+  <li>Landsat 5, 7, 8 and 9 images were joined into one picture for each season, with clouds removed. A season is used only when at least 95% of the reservoir could be seen.</li>
+  <li>A 30 m square counts as water when its water index is above zero. Only squares within 60 m of water mapped by JRC between 1984 and 2021 are counted.</li>
+  <li>MNDWI = (Green − SWIR1) ÷ (Green + SWIR1). MNDWI is the Modified Normalized Difference Water Index. Green is the surface reflectance in green light. SWIR1 is the surface reflectance in the first shortwave-infrared band.</li>
+  <li>This is water area, not depth or stored volume. The highest or lowest level of a year can fall outside the two seasons.</li>
+  <li>At Goronyo after the rains, these areas run about 17% above the JRC map.</li>
+  <li>March to May has few clear years before 2013 at Kainji, Shiroro and Tiga.</li>
+  <li>The March to May decline at Goronyo rests on one large value in 2000. Without that year the decline is no longer clear.</li></ul>
+  <p class="muted"><span>Sources:</span> Landsat, U.S. Geological Survey, processed in Google Earth Engine · EC JRC/Google, <a href="https://doi.org/10.1038/nature20584" target="_blank" rel="noopener">Pekel et al. (2016)</a> · <a href="https://doi.org/10.1080/01431160600589179" target="_blank" rel="noopener">Xu (2006)</a> · <a href="https://github.com/vipinoad/Google-Earth-Engine-Hydrology" target="_blank" rel="noopener">V. K. Oad, Google Earth Engine for Hydrological Applications</a> (MIT)</p></div>`;
+  cards.forEach(c=>c.mount());
+  const redraw=()=>charts.forEach(c=>{if(c[0].clientWidth)draw(...c)});
+  $('#rw-ctl').onclick=e=>{const t=e.target.closest('button');if(!t)return;if('j'in t.dataset){jrc=!jrc;t.setAttribute('aria-pressed',jrc)}else{mode=t.dataset.s;$$('#rw-ctl [data-s]').forEach(q=>q.setAttribute('aria-pressed',q===t))}redraw()};
+  $('#rw-csv').onclick=()=>saveFile('reservoir_watch.csv',toCSV(R.flatMap(rowsOf)),'text/csv');
+  let w=P.clientWidth;new ResizeObserver(()=>{if(P.clientWidth&&P.clientWidth!==w){w=P.clientWidth;redraw()}}).observe(P);
 }
 async function buildIrr(){
   const P=$('#irrig');P.innerHTML='<p class="loading">Loading…</p>';
