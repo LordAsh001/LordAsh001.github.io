@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "sources": [
   {
    "source": "Opportunities for Africans",
@@ -9,7 +9,7 @@
   {
    "source": "Opportunity Desk",
    "ok": true,
-   "items": 6
+   "items": 5
   },
   {
    "source": "Opportunities Corners",
@@ -19,7 +19,7 @@
   {
    "source": "Scholarship Region",
    "ok": true,
-   "items": 8
+   "items": 6
   },
   {
    "source": "Opportunities for Youth",
@@ -57,6 +57,66 @@
  ],
  "items": [
   {
+   "title": "Commonwealth Young Leaders Fellowship 2027",
+   "link": "https://opportunitydesk.org/2026/12/29/commonwealth-young-leaders-fellowship-2027/",
+   "date": "2026-12-29",
+   "source": "Opportunity Desk",
+   "official": false,
+   "ids": [],
+   "summary": "Deadline: January 5, 2027 Applications are open for the Commonwealth Young Leaders Fellowship 2027. The Fellowship is the flagship leadership programme of the Commonwealth Leaders Academy. It equips …",
+   "seen": "2026-12-29"
+  },
+  {
+   "title": "Eisenhower Fellowships Innovative Entrepreneurs Program 2027",
+   "link": "https://opportunitydesk.org/2026/12/29/eisenhower-fellowships-innovative-entrepreneurs-program-2027/",
+   "date": "2026-12-29",
+   "source": "Opportunity Desk",
+   "official": false,
+   "ids": [],
+   "summary": "Deadline: February 12, 2027 Applications are invited for the Eisenhower Fellowships Innovative Entrepreneurs Program 2027. The Eisenhower Fellowships will select ascendant, innovative international e…",
+   "seen": "2026-12-29"
+  },
+  {
+   "title": "Eisenhower Fellowships USA Program 2027",
+   "link": "https://opportunitydesk.org/2026/12/29/eisenhower-fellowships-usa-program-2027/",
+   "date": "2026-12-29",
+   "source": "Opportunity Desk",
+   "official": false,
+   "ids": [],
+   "summary": "Deadline: March 1, 2027 Applications are open for the Eisenhower Fellowships USA Program 2027. In fall 2027, Eisenhower Fellowships will assemble a diverse group of visionaries from across the countr…",
+   "seen": "2026-12-29"
+  },
+  {
+   "title": "PRISM AI Safety Research Fellowship 2027: Fully Remote International Research Opportunity for Aspiring AI Researchers",
+   "link": "https://opportunitiesforyouth.org/2026/12/29/prism-ai-safety-research-fellowship-2027-fully-remote-international-research-opportunity-for-aspiring-ai-researchers/",
+   "date": "2026-12-29",
+   "source": "Opportunities for Youth",
+   "official": false,
+   "ids": [],
+   "summary": "The Peer-Driven Research Initiative for Safety Methodologies (PRISM) is an innovative research fellowship designed to develop the next generation of artificial intelligence (AI) safety researchers. T…",
+   "seen": "2026-12-29"
+  },
+  {
+   "title": "Eisenhower Fellowships 2027–2028: Apply for International Leadership, Entrepreneurship and Global Scholars Programmes in the USA and Europe",
+   "link": "https://opportunitiesforyouth.org/2026/12/29/eisenhower-fellowships-2027-2028-apply-for-international-leadership-entrepreneurship-and-global-scholars-programmes-in-the-usa-and-europe/",
+   "date": "2026-12-29",
+   "source": "Opportunities for Youth",
+   "official": false,
+   "ids": [],
+   "summary": "Applications are now open for three prestigious programmes offered by Eisenhower Fellowships (EF) for 2027 and 2028. The programmes provide opportunities for emerging and established leaders, innovat…",
+   "seen": "2026-12-29"
+  },
+  {
+   "title": "Policy Leader Fellowship 2027–2028 at the European University Institute (EUI) – 10-Month Residential Fellowship in Florence, Italy (Fully Funded, Open to All Nationalities)",
+   "link": "https://opportunitiesforyouth.org/2026/12/29/policy-leader-fellowship-2027-2028-at-the-european-university-institute-eui-10-month-residential-fellowship-in-florence-italy-fully-funded-open-to-all-nationalities/",
+   "date": "2026-12-29",
+   "source": "Opportunities for Youth",
+   "official": false,
+   "ids": [],
+   "summary": "The Policy Leader Fellowship (PLF) 2027–2028 at the European University Institute (EUI) is an international residential fellowship offering experienced policy professionals an opportunity to develop …",
+   "seen": "2026-12-29"
+  },
+  {
    "title": "St Andrews Blue Carbon Summer Course 2027 in Scotland (Fully Funded)",
    "link": "https://opportunitiescorners.com/st-andrews-blue-carbon-summer-course-2027/",
    "date": "2026-12-28",
@@ -85,6 +145,36 @@
    "ids": [],
    "summary": "Applications are open for the 2027 Onovemia Foundation Empowering Lives Initiative Grant. The Onovemia Foundation Empowering Lives Initiative Grant will give four Nigerians ₦500,000 each, from a tota…",
    "seen": "2026-12-28"
+  },
+  {
+   "title": "National Media Awards Foundation BIPOC Mentorship Program 2027",
+   "link": "https://opportunitydesk.org/2026/12/28/bipoc-mentorship-program-2027/",
+   "date": "2026-12-28",
+   "source": "Opportunity Desk",
+   "official": false,
+   "ids": [],
+   "summary": "Deadline: January 4, 2027 Applications are open for the National Media Awards Foundation BIPOC Mentorship Program 2027. The National Media Awards Foundation’s mentorship program connects emerging and…",
+   "seen": "2026-12-29"
+  },
+  {
+   "title": "K-12 Formative Education Grant Competition 2027 (up to $40,000 in grants)",
+   "link": "https://opportunitydesk.org/2026/12/28/k-12-formative-education-grant-competition-2027/",
+   "date": "2026-12-28",
+   "source": "Opportunity Desk",
+   "official": false,
+   "ids": [],
+   "summary": "Deadline: January 10, 2027 Applications are open for the K-12 Formative Education Grant Competition 2027. The Transformative Education Lab (TLab) at Boston College invites K–12 educators and school p…",
+   "seen": "2026-12-29"
+  },
+  {
+   "title": "University of Paris-Saclay Sophie Germain Scholarship in France 2027 | Fully Funded",
+   "link": "https://www.scholarshipregion.com/sophie-germain-scholarship/",
+   "date": "2026-12-28",
+   "source": "Scholarship Region",
+   "official": false,
+   "ids": [],
+   "summary": "Applications are open for the 2027 University of Paris-Saclay Sophie Germain Scholarship. The Sophie Germain Scholarship funds about 50 international students to study a Master’s in Mathematics and A…",
+   "seen": "2026-12-29"
   },
   {
    "title": "FuSEP Summer Research Program 2027 in China (Fully Funded)",
@@ -1594,98 +1684,6 @@
    "official": false,
    "ids": [],
    "summary": "Deadline: January 31, 2027 Nominations are open for the Commonwealth Youth Awards for Excellence in Development Work 2027. The Commonwealth Secretariat is asking the next generation of changemakers t…",
-   "seen": "2026-12-14"
-  },
-  {
-   "title": "Global Change Summit 2027 in Germany | Fully Funded",
-   "link": "https://opportunitiescorners.com/global-change-summit-2027-in-germany/",
-   "date": "2026-12-14",
-   "source": "Opportunities Corners",
-   "official": false,
-   "ids": [],
-   "summary": "Applications are now open for the Global Change Summit 2027 (GCS 2027) in Berlin, Germany. Organized by the Organization for Global Policy & Dialogue (OGPD), the fourth edition of this fully funded i…",
-   "seen": "2026-12-14"
-  },
-  {
-   "title": "Stipendium Hungaricum Scholarship 2027/28 (Fully Funded)",
-   "link": "https://opportunitiescorners.com/stipendium-hungaricum-scholarship-2027/",
-   "date": "2026-12-14",
-   "source": "Opportunities Corners",
-   "official": false,
-   "ids": [
-    "hungaricum"
-   ],
-   "summary": "Applications are now open for the Stipendium Hungaricum Scholarship 2027/28, the Hungarian Government’s prestigious scholarship programme for international students. The scholarship offers opportunit…",
-   "seen": "2026-12-14"
-  },
-  {
-   "title": "Woods Hole Summer Student Fellowship 2027 in USA | Fully Funded",
-   "link": "https://www.scholarshipregion.com/woods-hole-summer-fellowship-in-usa/",
-   "date": "2026-12-14",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "Applications are open for the Woods Hole Summer Student Fellowship 2027, a paid summer research programme in the USA for undergraduate students in science and engineering. Woods Hole Oceanographic In…",
-   "seen": "2026-12-14"
-  },
-  {
-   "title": "Acumen Green RISE West Africa Fellowship 2027 | How To Apply",
-   "link": "https://www.scholarshipregion.com/acumen-green-rise-west-africa-fellowship/",
-   "date": "2026-12-14",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "Applications are open for the Acumen Green RISE West Africa Fellowship 2027, a fully funded six-month leadership programme for entrepreneurs building Africa’s green economy. Run by Acumen with the Ma…",
-   "seen": "2026-12-14"
-  },
-  {
-   "title": "UNESCO Great Wall China Scholarship 2027 | Fully Funded",
-   "link": "https://www.scholarshipregion.com/unesco-great-wall-china-scholarship/",
-   "date": "2026-12-14",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "Applications for the 2027 UNESCO Great Wall China Scholarship have now opened for interested and qualified international candidates. The UNESCO Great Wall China Fellowship covers tuition fees for the…",
-   "seen": "2026-12-14"
-  },
-  {
-   "title": "International Priority Scholarship For Undergraduates and Postgraduates 2027 | Fully Funded",
-   "link": "https://www.scholarshipregion.com/international-priority-scholarship/",
-   "date": "2026-12-14",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "The International Priority Scholarship, also known as IPS, is an Undergraduate and Postgraduate Scholarship offered by Universitas Muhammadiyah Surakarta. The IPS Scholarship offers local and interna…",
-   "seen": "2026-12-14"
-  },
-  {
-   "title": "2027 Government of Brunei Darussalam Scholarship | Fully Funded",
-   "link": "https://www.scholarshipregion.com/government-brunei-darussalam-scholarship/",
-   "date": "2026-12-14",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "Government of Brunei Darussalam Scholarships is available for foreign students to study at the University of Brunei Darussalam [UBD], and several other world-class universities in Brunei. The Brunei …",
-   "seen": "2026-12-14"
-  },
-  {
-   "title": "Singapore A-STAR Graduate Scholarship 2027 | Fully Funded",
-   "link": "https://www.scholarshipregion.com/singapore-a-star-graduate-scholarship/",
-   "date": "2026-12-14",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "The A*STAR Graduate Academy is inviting applications for the A-STAR Graduate Scholarship 2027 from international students interested in studying in Singapore. The fully funded Singapore A-STAR Gradua…",
-   "seen": "2026-12-14"
-  },
-  {
-   "title": "Kye’s Climate Action Fund 2027 Grants: Apply for Up to $10,000 in Funding for Young Climate Scientists, Policy Advocates and Changemakers in the United States",
-   "link": "https://opportunitiesforyouth.org/2026/12/14/kyes-climate-action-fund-2027-grants-apply-for-up-to-10000-in-funding-for-young-climate-scientists-policy-advocates-and-changemakers-in-the-united-states/",
-   "date": "2026-12-14",
-   "source": "Opportunities for Youth",
-   "official": false,
-   "ids": [],
-   "summary": "Young people working to address climate change often have innovative research ideas, policy proposals and community-based initiatives but lack the financial resources to develop and implement them. A…",
    "seen": "2026-12-14"
   }
  ]
