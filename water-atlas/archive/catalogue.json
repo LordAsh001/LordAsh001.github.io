@@ -11,10 +11,10 @@
    "source": "GloFAS v4 and v5, Copernicus Emergency Management Service, via the CEMS Early Warning Data Store (before 1997) and the Open-Meteo Flood API",
    "licence": "CC BY 4.0",
    "update": "Weekly",
-   "rows": 350546,
+   "rows": 350600,
    "first": "1979-01-01",
-   "last": "2026-12-27",
-   "bytes": 7612806,
+   "last": "2026-12-29",
+   "bytes": 7613923,
    "fields": [
     {
      "name": "date",
@@ -32,164 +32,164 @@
    "note": "Do not compare or join version 4 and version 5 values: the change of model on 10 December 2026 makes flows jump at most gauges. GloFAS is a global model at about 5 km resolution: good for large rivers and seasonal patterns, weak for small streams, urban drainage and dam releases. It is not a measured gauge record.",
    "gauges": [
     {
-     "id": "niger-lokoja",
-     "name": "Niger at Lokoja (below the Benue confluence)",
-     "file": "river_flow/niger-lokoja.csv",
+     "id": "anambra-otuocha",
+     "name": "Anambra at Otuocha",
+     "file": "river_flow/anambra-otuocha.csv",
      "first": "1979-01-01",
-     "last": "2026-12-27",
-     "days": 17528
-    },
-    {
-     "id": "niger-onitsha",
-     "name": "Niger at Onitsha",
-     "file": "river_flow/niger-onitsha.csv",
-     "first": "1979-01-01",
-     "last": "2026-12-27",
-     "days": 17528
-    },
-    {
-     "id": "niger-aboh",
-     "name": "Niger at Aboh (head of the Delta)",
-     "file": "river_flow/niger-aboh.csv",
-     "first": "1979-01-01",
-     "last": "2026-12-27",
-     "days": 17528
-    },
-    {
-     "id": "niger-baro",
-     "name": "Niger at Baro",
-     "file": "river_flow/niger-baro.csv",
-     "first": "1979-01-01",
-     "last": "2026-12-27",
-     "days": 17528
-    },
-    {
-     "id": "niger-jebba",
-     "name": "Niger at Jebba (below the dam)",
-     "file": "river_flow/niger-jebba.csv",
-     "first": "1979-01-01",
-     "last": "2026-12-27",
-     "days": 17528
-    },
-    {
-     "id": "niger-border",
-     "name": "Niger at Benin–Niger border (inflow to Nigeria)",
-     "file": "river_flow/niger-border.csv",
-     "first": "1979-01-01",
-     "last": "2026-12-27",
-     "days": 17528
-    },
-    {
-     "id": "benue-makurdi",
-     "name": "Benue at Makurdi",
-     "file": "river_flow/benue-makurdi.csv",
-     "first": "1979-01-01",
-     "last": "2026-12-27",
-     "days": 17528
-    },
-    {
-     "id": "benue-ibi",
-     "name": "Benue at Ibi",
-     "file": "river_flow/benue-ibi.csv",
-     "first": "1979-01-01",
-     "last": "2026-12-27",
-     "days": 17528
-    },
-    {
-     "id": "benue-numan",
-     "name": "Benue at Numan",
-     "file": "river_flow/benue-numan.csv",
-     "first": "1979-01-01",
-     "last": "2026-12-27",
-     "days": 17528
+     "last": "2026-12-29",
+     "days": 17530
     },
     {
      "id": "benue-border",
      "name": "Benue at Cameroon border (below Lagdo)",
      "file": "river_flow/benue-border.csv",
      "first": "1979-01-01",
-     "last": "2026-12-27",
-     "days": 17528
+     "last": "2026-12-29",
+     "days": 17530
     },
     {
-     "id": "kaduna-kaduna",
-     "name": "Kaduna at Kaduna city",
-     "file": "river_flow/kaduna-kaduna.csv",
+     "id": "benue-ibi",
+     "name": "Benue at Ibi",
+     "file": "river_flow/benue-ibi.csv",
      "first": "1979-01-01",
-     "last": "2026-12-27",
-     "days": 17528
+     "last": "2026-12-29",
+     "days": 17530
     },
     {
-     "id": "rima-sokoto",
-     "name": "Sokoto–Rima at Sokoto",
-     "file": "river_flow/rima-sokoto.csv",
+     "id": "benue-makurdi",
+     "name": "Benue at Makurdi",
+     "file": "river_flow/benue-makurdi.csv",
      "first": "1979-01-01",
-     "last": "2026-12-27",
-     "days": 17528
+     "last": "2026-12-29",
+     "days": 17530
     },
     {
-     "id": "hadejia-hadejia",
-     "name": "Hadejia at Hadejia",
-     "file": "river_flow/hadejia-hadejia.csv",
+     "id": "benue-numan",
+     "name": "Benue at Numan",
+     "file": "river_flow/benue-numan.csv",
      "first": "1979-01-01",
-     "last": "2026-12-27",
-     "days": 17528
-    },
-    {
-     "id": "yobe-gashua",
-     "name": "Komadugu-Yobe at Gashua",
-     "file": "river_flow/yobe-gashua.csv",
-     "first": "1979-01-01",
-     "last": "2026-12-27",
-     "days": 17528
-    },
-    {
-     "id": "katsinaala-town",
-     "name": "Katsina-Ala at Katsina-Ala",
-     "file": "river_flow/katsinaala-town.csv",
-     "first": "1979-01-01",
-     "last": "2026-12-27",
-     "days": 17528
-    },
-    {
-     "id": "cross-ikom",
-     "name": "Cross at Ikom",
-     "file": "river_flow/cross-ikom.csv",
-     "first": "1979-01-01",
-     "last": "2026-12-27",
-     "days": 17528
-    },
-    {
-     "id": "ogun-abeokuta",
-     "name": "Ogun at Abeokuta",
-     "file": "river_flow/ogun-abeokuta.csv",
-     "first": "1979-01-01",
-     "last": "2026-12-27",
-     "days": 17528
-    },
-    {
-     "id": "anambra-otuocha",
-     "name": "Anambra at Otuocha",
-     "file": "river_flow/anambra-otuocha.csv",
-     "first": "1979-01-01",
-     "last": "2026-12-27",
-     "days": 17528
+     "last": "2026-12-29",
+     "days": 17530
     },
     {
      "id": "benue-yola",
      "name": "Benue at Jimeta–Yola",
      "file": "river_flow/benue-yola.csv",
      "first": "1979-01-01",
-     "last": "2026-12-20",
-     "days": 17521
+     "last": "2026-12-29",
+     "days": 17530
+    },
+    {
+     "id": "cross-ikom",
+     "name": "Cross at Ikom",
+     "file": "river_flow/cross-ikom.csv",
+     "first": "1979-01-01",
+     "last": "2026-12-29",
+     "days": 17530
     },
     {
      "id": "gongola-dadinkowa",
      "name": "Gongola at below Dadin Kowa Dam",
      "file": "river_flow/gongola-dadinkowa.csv",
      "first": "1979-01-01",
-     "last": "2026-12-20",
-     "days": 17521
+     "last": "2026-12-29",
+     "days": 17530
+    },
+    {
+     "id": "hadejia-hadejia",
+     "name": "Hadejia at Hadejia",
+     "file": "river_flow/hadejia-hadejia.csv",
+     "first": "1979-01-01",
+     "last": "2026-12-29",
+     "days": 17530
+    },
+    {
+     "id": "kaduna-kaduna",
+     "name": "Kaduna at Kaduna city",
+     "file": "river_flow/kaduna-kaduna.csv",
+     "first": "1979-01-01",
+     "last": "2026-12-29",
+     "days": 17530
+    },
+    {
+     "id": "katsinaala-town",
+     "name": "Katsina-Ala at Katsina-Ala",
+     "file": "river_flow/katsinaala-town.csv",
+     "first": "1979-01-01",
+     "last": "2026-12-29",
+     "days": 17530
+    },
+    {
+     "id": "niger-aboh",
+     "name": "Niger at Aboh (head of the Delta)",
+     "file": "river_flow/niger-aboh.csv",
+     "first": "1979-01-01",
+     "last": "2026-12-29",
+     "days": 17530
+    },
+    {
+     "id": "niger-baro",
+     "name": "Niger at Baro",
+     "file": "river_flow/niger-baro.csv",
+     "first": "1979-01-01",
+     "last": "2026-12-29",
+     "days": 17530
+    },
+    {
+     "id": "niger-border",
+     "name": "Niger at Benin–Niger border (inflow to Nigeria)",
+     "file": "river_flow/niger-border.csv",
+     "first": "1979-01-01",
+     "last": "2026-12-29",
+     "days": 17530
+    },
+    {
+     "id": "niger-jebba",
+     "name": "Niger at Jebba (below the dam)",
+     "file": "river_flow/niger-jebba.csv",
+     "first": "1979-01-01",
+     "last": "2026-12-29",
+     "days": 17530
+    },
+    {
+     "id": "niger-lokoja",
+     "name": "Niger at Lokoja (below the Benue confluence)",
+     "file": "river_flow/niger-lokoja.csv",
+     "first": "1979-01-01",
+     "last": "2026-12-29",
+     "days": 17530
+    },
+    {
+     "id": "niger-onitsha",
+     "name": "Niger at Onitsha",
+     "file": "river_flow/niger-onitsha.csv",
+     "first": "1979-01-01",
+     "last": "2026-12-29",
+     "days": 17530
+    },
+    {
+     "id": "ogun-abeokuta",
+     "name": "Ogun at Abeokuta",
+     "file": "river_flow/ogun-abeokuta.csv",
+     "first": "1979-01-01",
+     "last": "2026-12-29",
+     "days": 17530
+    },
+    {
+     "id": "rima-sokoto",
+     "name": "Sokoto–Rima at Sokoto",
+     "file": "river_flow/rima-sokoto.csv",
+     "first": "1979-01-01",
+     "last": "2026-12-29",
+     "days": 17530
+    },
+    {
+     "id": "yobe-gashua",
+     "name": "Komadugu-Yobe at Gashua",
+     "file": "river_flow/yobe-gashua.csv",
+     "first": "1979-01-01",
+     "last": "2026-12-29",
+     "days": 17530
     }
    ]
   },
@@ -621,5 +621,5 @@
   }
  ],
  "citation": "Amool, S. H. (2026). Nigeria Water Resources Atlas: data archive [Data set]. https://shagbaor.com/water-atlas/archive/",
- "generated": "2026-12-30T05:31Z"
+ "generated": "2026-12-30T06:14Z"
 }
