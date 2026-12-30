@@ -6,15 +6,15 @@
   {
    "id": "river_flow",
    "title": "Daily river flow at the flood-watch gauges",
-   "description": "Modelled daily river discharge (m³/s) at each of the atlas's flood-watch gauges, from the start of the record to yesterday, from the GloFAS v4 reanalysis and recent forecast runs. One CSV per gauge; gauges.csv lists the rivers, places, coordinates and the model grid cell used. Years before 1997 come from the GloFAS v4 consolidated reanalysis in the CEMS Early Warning Data Store, at the same model cell; later years come through the Open-Meteo Flood API.",
+   "description": "Modelled daily river discharge (m³/s) at each of the atlas's flood-watch gauges, from the start of the record to yesterday, from GloFAS version 4 up to 9 December 2026 and version 5 from 10 December 2026. One CSV per gauge; gauges.csv lists the rivers, places, coordinates and the model grid cell used. Years before 1997 come from the GloFAS v4 consolidated reanalysis in the CEMS Early Warning Data Store, at the same model cell; later years come through the Open-Meteo Flood API.",
    "file": "river_flow/gauges.csv",
-   "source": "GloFAS v4, Copernicus Emergency Management Service, via the CEMS Early Warning Data Store (before 1997) and the Open-Meteo Flood API",
+   "source": "GloFAS v4 and v5, Copernicus Emergency Management Service, via the CEMS Early Warning Data Store (before 1997) and the Open-Meteo Flood API",
    "licence": "CC BY 4.0",
    "update": "Weekly",
-   "rows": 315504,
+   "rows": 350546,
    "first": "1979-01-01",
    "last": "2026-12-27",
-   "bytes": 5614238,
+   "bytes": 7612806,
    "fields": [
     {
      "name": "date",
@@ -23,9 +23,13 @@
     {
      "name": "discharge_m3s",
      "desc": "Modelled mean daily river discharge, cubic metres per second"
+    },
+    {
+     "name": "model_version",
+     "desc": "GloFAS version that produced the value: 4.0 or 5.0"
     }
    ],
-   "note": "GloFAS is a global model at about 5 km resolution: good for large rivers and seasonal patterns, weak for small streams, urban drainage and dam releases. It is not a measured gauge record.",
+   "note": "Do not compare or join version 4 and version 5 values: the change of model on 10 December 2026 makes flows jump at most gauges. GloFAS is a global model at about 5 km resolution: good for large rivers and seasonal patterns, weak for small streams, urban drainage and dam releases. It is not a measured gauge record.",
    "gauges": [
     {
      "id": "niger-lokoja",
@@ -170,6 +174,22 @@
      "first": "1979-01-01",
      "last": "2026-12-27",
      "days": 17528
+    },
+    {
+     "id": "benue-yola",
+     "name": "Benue at Jimeta–Yola",
+     "file": "river_flow/benue-yola.csv",
+     "first": "1979-01-01",
+     "last": "2026-12-20",
+     "days": 17521
+    },
+    {
+     "id": "gongola-dadinkowa",
+     "name": "Gongola at below Dadin Kowa Dam",
+     "file": "river_flow/gongola-dadinkowa.csv",
+     "first": "1979-01-01",
+     "last": "2026-12-20",
+     "days": 17521
     }
    ]
   },
@@ -264,10 +284,10 @@
    "source": "GEOGLOWS, ECMWF",
    "licence": "CC BY 4.0",
    "update": "Daily",
-   "rows": 1474,
+   "rows": 1394,
    "first": "2026-10-09",
    "last": "2026-12-29",
-   "bytes": 224988,
+   "bytes": 210744,
    "fields": [
     {
      "name": "issue_date",
@@ -601,5 +621,5 @@
   }
  ],
  "citation": "Amool, S. H. (2026). Nigeria Water Resources Atlas: data archive [Data set]. https://shagbaor.com/water-atlas/archive/",
- "generated": "2026-12-30T02:54Z"
+ "generated": "2026-12-30T05:31Z"
 }

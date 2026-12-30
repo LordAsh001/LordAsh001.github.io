@@ -135,7 +135,7 @@ def main():
         first = min(have) if have else "9999"
         add = sorted((d, v) for d, v in got[g["gauge_id"]].items() if d < first and d not in have and d >= f"{FIRST}-01-01")
         if not add: continue
-        lines = ["date,discharge_m3s"] + [f"{d},{v:g}" for d, v in add] + [f"{r['date']},{r['discharge_m3s']}" for r in rows]
+        lines = ["date,discharge_m3s,model_version"] + [f"{d},{v:g},4.0" for d, v in add] + [f"{r['date']},{r['discharge_m3s']},{r.get('model_version') or '4.0'}" for r in rows]
         p.write_text("\n".join(lines) + "\n", encoding="utf-8")
         g["first_date"] = add[0][0]; g["days"] = str(len(lines) - 1)
         log(f"{g['gauge_id']}: added {len(add)} days, now from {add[0][0]}")

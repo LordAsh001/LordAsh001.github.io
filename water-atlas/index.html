@@ -1010,7 +1010,7 @@ body::after{bottom:0;height:24vh;width:calc(100vw + 2400px);background:linear-gr
 /* water-atlas additions */
 .status{display:inline-flex;align-items:center;gap:5px;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;border:1px solid currentColor;border-radius:999px;padding:2px 8px 2px 6px;white-space:nowrap}
 .status svg{width:12px;height:12px;flex:none}
-.status.s0{color:var(--s0)}.status.s1{color:var(--s1)}.status.s2{color:var(--s2)}.status.s3{color:var(--s3)}.status.sx{color:var(--muted);border-style:dashed}
+.status.s0{color:var(--s0)}.status.s1{color:var(--s1)}.status.s2{color:var(--s2)}.status.s3{color:var(--s3)}.status.s4{color:var(--g1)}.status.sx{color:var(--muted);border-style:dashed}
 .ggrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:14px}
 .gcard{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:6px;min-width:0}
 .gcard h3{font-family:var(--f-display);font-size:16px;margin:0;line-height:1.2}
@@ -1054,6 +1054,7 @@ body::after{bottom:0;height:24vh;width:calc(100vw + 2400px);background:linear-gr
 #v-map,.mapwrap{overflow:clip}
 .facts>.fact:last-child:nth-child(odd){grid-column:1/-1}
 .chart svg.smap{max-width:520px;margin:0 auto}
+@media (min-width:861px) and (max-width:1500px){.maptools #laybtn{display:inline-block}.maptools #ovl{display:none}.maptools.open #ovl{display:flex}}
 @media (max-width:860px){.maptools .seg,.maptools .note{display:none}.maptools.open .seg{display:flex}.maptools.open .note:not([hidden]){display:block}}
 .rcite{font-size:11.5px;color:var(--muted);white-space:nowrap;text-decoration:none}
 a.rcite:hover{color:var(--accent);text-decoration:underline}
@@ -1116,7 +1117,7 @@ ol.refs li{margin:0 0 6px}
             <div><div class="lbl" style="margin-bottom:4px">River basin</div><select id="basin" aria-label="River basin"></select></div>
           </div>
           <div class="row2">
-            <div><div class="lbl" style="margin-bottom:4px">Verification</div><select id="lvl" aria-label="Verification level"><option value="">All levels</option><option value="A">A · documented</option><option value="AB">A–B · sourced</option><option value="D">D · location uncertain</option></select></div>
+            <div><div class="lbl" style="margin-bottom:4px">Verification</div><select id="lvl" aria-label="Verification level"><option value="">All levels</option><option value="A">A · documented</option><option value="AB">A–B · sourced</option><option value="C">C · single listing</option><option value="D">D · location uncertain</option></select></div>
             <div><div class="lbl" style="margin-bottom:4px">Sort</div><select id="sort" aria-label="Sort"><option value="size">Largest first</option><option value="doc">Best documented</option><option value="year">Newest first</option><option value="name">A–Z</option></select></div>
           </div>
           <div class="row2">
@@ -1196,8 +1197,8 @@ const LEVELS={A:'Named record (Global Dam Watch, Wikidata or the Ramsar/WDPA reg
   C:'Location from satellite-mapped reservoirs or a single listing, with no site-specific profile yet.',
   D:'Listed only in the UNICEF Nigeria dam list. Coordinates are rounded to the nearest minute and may be wrong; treat as provisional.'};
 const CITIES={Abuja:[9.0765,7.3986],Lagos:[6.5244,3.3792],Ibadan:[7.3775,3.947],'Port Harcourt':[4.8156,7.0498],Kano:[12.0022,8.592],Enugu:[6.4584,7.5464],Calabar:[4.9757,8.3417],'Benin City':[6.335,5.6037],Jos:[9.8965,8.8583],Kaduna:[10.5105,7.4165],Maiduguri:[11.8311,13.151],Yola:[9.2035,12.4954],Sokoto:[13.0059,5.2476],Ilorin:[8.4966,4.5421],Akure:[7.2571,5.2058],Bauchi:[10.3158,9.8442],Makurdi:[7.7322,8.5391],Lokoja:[7.8023,6.7333]};
-const STATUS=[{k:'Normal',d:'Below the wettest 10% of flows for this time of year (1991–2020).'},{k:'Elevated',d:'Among the wettest 10% of flows for this time of year.'},{k:'High',d:'Well above normal: past the midpoint between the 90th percentile and the highest flow recorded for this time of year.'},{k:'Exceptional',d:'Above the highest flow modelled for this time of year in 1991–2020.'}];
-const SHAPE=['<circle cx="6" cy="6" r="4.5" fill="currentColor"/>','<path d="M6 1.5 11 10.5H1Z" fill="currentColor"/>','<path d="M6 1 11 6 6 11 1 6Z" fill="currentColor"/>','<path d="M4 1h4l3 3v4l-3 3H4L1 8V4Z" fill="currentColor"/>'];
+const STATUS=[{k:'Normal',d:'Between the driest 10% and the wettest 10% of flows for this time of year (1991–2020).'},{k:'Elevated',d:'Among the wettest 10% of flows for this time of year.'},{k:'High',d:'Well above normal: past the midpoint between the 90th percentile and the highest flow recorded for this time of year.'},{k:'Exceptional',d:'Above the highest flow modelled for this time of year in 1991–2020.'},{k:'Below normal',d:'Among the driest 10% of flows for this time of year.'}];
+const SHAPE=['<circle cx="6" cy="6" r="4.5" fill="currentColor"/>','<path d="M6 1.5 11 10.5H1Z" fill="currentColor"/>','<path d="M6 1 11 6 6 11 1 6Z" fill="currentColor"/>','<path d="M4 1h4l3 3v4l-3 3H4L1 8V4Z" fill="currentColor"/>','<path d="M6 10.5 1 1.5H11Z" fill="currentColor"/>'];
 const fmt=new Intl.NumberFormat('en-GB'),fmt1=new Intl.NumberFormat('en-GB',{maximumFractionDigits:1});
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -1254,6 +1255,7 @@ function init(){
 const VIEWS=['map','flood','rain','basins','wq','irrig','reservoirs','stats','visit','ngo','data'];const built={};
 function route(){
   let h=location.hash.slice(1)||'map';let site=null;
+  const mv=(DATA.moved||{})[h];if(mv)h=mv;
   if(!VIEWS.includes(h)){if(BY[h]){site=BY[h];h='map'}else h='map'}
   VIEWS.forEach(v=>{$('#v-'+v).hidden=v!==h});
   $$('nav.views a').forEach(a=>{if(a.dataset.v===h)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
@@ -1504,6 +1506,7 @@ function select(f,fromMap){
     else h+=`<div class="photo off">${f.pics.length} photograph${f.pics.length>1?'s':''} on Wikimedia Commons, e.g. <a href="${pageUrl(P)}" target="_blank" rel="noopener">${esc(capOf(P))}</a>. Photos display on the website.</div>`}
   if(f.c===8)h+=`<div class="box" id="gauge-now"><h3>River flow now <small>GloFAS model via Open-Meteo</small></h3><div class="loading">${LIVE?'Loading the latest modelled flow…':'Live river readings load on the hosted site.'}</div></div>`;
   h+=`<div class="verif"><b class="lvl ${f.v}">${f.v}</b><div><b>Verification level ${f.v}.</b> ${LEVELS[f.v]}</div></div>`;
+  if(f.fixed&&f.fixed.length)h+=`<div class="box"><h3>Atlas correction</h3>${f.fixed.map(x=>`<p style="margin:4px 0">${esc(x)}</p>`).join('')}</div>`;
   if(f.loc_note)h+=`<div class="gap">${esc(f.loc_note)}</div>`;
   const facts=[];const F2=(k,v,w,raw)=>{if(v!=null&&v!=='')facts.push([k,v,w,raw])};
   F2(f.c===7?'States crossed (approx.)':'State',f.s||'Not established',f.c===7);
@@ -1512,7 +1515,7 @@ function select(f,fromMap){
     F2('Upstream catchment',nfmt(f.catch,'km²'));F2('Installed power',nfmt(f.mw,'MW'));F2('Degree of regulation',f.dor!=null?nfmt(f.dor,'% of annual flow',1):null);F2('Elevation',nfmt(f.elev,'m a.s.l.'));F2('Nearest town',f.city);
     if(f.uses&&f.uses.length)F2('Uses',f.uses.join(', '),1);if(f.inv)F2('Name in UNICEF dam list',f.inv)}
   if(f.c===7){F2('Length (whole river)',f.rlen?nfmt(f.rlen,'km'):null);F2('Flows into',f.mouth);F2('Line drawn from',f.geomsrc,1)}
-  if(f.c===8){F2('River',f.river);F2('Average modelled flow, 1997–present',nfmt(f.qmean,'m³/s'));if(f.rec)F2('Highest modelled daily flow',`${fmt.format(f.rec[1])} m³/s on ${new Date(f.rec[2]).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'})}`,1)}
+  if(f.c===8){F2('River',f.river);F2(f.qyr?`Average modelled flow, ${f.qyr[0]}–${f.qyr[1]} (GloFAS version 4)`:'Average modelled flow',nfmt(f.qmean,'m³/s'));if(f.rec)F2('Highest modelled daily flow (GloFAS version 4)',`${fmt.format(f.rec[1])} m³/s on ${new Date(f.rec[2]).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'})}`,1)}
   if(f.c===6){F2('Area',f.a?ha(f.a):f.ar?ha(f.ar):null);F2('Designated',f.y);F2('Managed by',f.auth,1)}
   if(f.c===10)F2('Headquarters',f.hq);
   F2('Coordinates',f.la!=null?`<span class="mono">${f.la.toFixed(3)}° N, ${f.lo.toFixed(3)}° E</span> · ${({gdw:'Global Dam Watch dam point',inventory:'UNICEF dam list (rounded)',wikidata:'Wikidata',wikipedia:'Wikipedia',line:'middle of the mapped river line',glofas:'GloFAS model cell (≈5 km)',hq:'headquarters town',wdpa:'WDPA boundary centre',study:'centre of the study area',gps:'GPS reading in a published study'})[f.q]||'published point'}`:null,1,1);
@@ -1559,48 +1562,55 @@ function closeSheet(){$('#sheet').hidden=true;const p=state.sel;if(p)unhi(p);sta
 const liveCache={};
 async function jget(u){if(liveCache[u])return liveCache[u];const r=await fetch(u);if(!r.ok)throw new Error(r.status);const j=await r.json();liveCache[u]=j;return j}
 const FLOOD_API='https://flood-api.open-meteo.com/v1/flood';
-async function flow(la,lo,past=60,fut=45){return jget(`${FLOOD_API}?latitude=${la}&longitude=${lo}&daily=river_discharge,river_discharge_median,river_discharge_p25,river_discharge_p75,river_discharge_max&past_days=${past}&forecast_days=${fut}`)}
-let GAUGES=null;async function gaugeData(){if(!GAUGES){const d=await loadJSON('gauges.json');GAUGES={};d.g.forEach(g=>GAUGES[g.id]=g);GAUGES._base=d.base}return GAUGES}
+async function flow(la,lo,past=60,fut=FC_DAYS){return jget(`${FLOOD_API}?latitude=${la}&longitude=${lo}&daily=river_discharge,river_discharge_median,river_discharge_p25,river_discharge_p75,river_discharge_max&past_days=${past}&forecast_days=${fut}`)}
+let GAUGES=null;async function gaugeData(){if(!GAUGES){const d=await loadJSON('gauges.json');GAUGES={};d.g.forEach(g=>GAUGES[g.id]=g);GAUGES._base=d.base;GAUGES._v5=d.v5_from||V5_FROM;d.g.forEach(g=>g.v5=GAUGES._v5)}return GAUGES}
+/* GloFAS changed from version 4 to version 5 in December 2026. Flows are only compared with normals from the same version. */
+const V5_FROM='2026-12-10',FC_DAYS=12;
+const climOf=(g,date)=>!g?null:date>=(g.v5||V5_FROM)?g.clim5||null:g.clim;
+const PAUSED='Status paused';
+const V5_NOTE='The model behind these flows, GloFAS, changed to version 5 on 10 December 2026. Flows before and after that date cannot be compared, so the status labels and “× normal” figures are paused until version 5 normals are ready.';
 const doyOf=s=>{const d=new Date(s+'T00:00:00Z');return Math.min(365,Math.floor((d-Date.UTC(d.getUTCFullYear(),0,1))/864e5)+1)};
-function statusOf(v,g,date){if(v==null||!g)return null;const k=doyOf(date)-1,p90=g.clim.p90[k],mx=g.clim.max[k];if(p90==null)return null;if(v>=mx)return 3;if(v>=(p90+mx)/2)return 2;if(v>=p90)return 1;return 0}
+function statusOf(v,g,date){const c=climOf(g,date);if(v==null||!c)return null;const k=doyOf(date)-1,p90=c.p90[k],mx=c.max[k],p10=c.p10?c.p10[k]:null;if(p90==null)return null;if(mx>0&&v>=mx)return 3;if(p90>0&&v>=(p90+mx)/2)return 2;if(p90>0&&v>=p90)return 1;if(p10!=null&&v<p10)return 4;return 0}
 function gaugeSummary(j,g){
   const d=j.daily,t=d.time,i0=t.indexOf(today);const nowI=Math.max(0,(i0<0?t.length:i0)-1);
   const now=d.river_discharge[nowI];const s=statusOf(now,g,t[nowI]);
   let peak=null,pk=-1;for(let i=nowI+1;i<t.length;i++){const v=d.river_discharge_median[i]??d.river_discharge[i];if(v!=null&&v>pk){pk=v;peak=i}}
   const ps=peak!=null?statusOf(pk,g,t[peak]):null;
-  const k=doyOf(t[nowI])-1;return{now,nowDate:t[nowI],s,peak:pk>=0?pk:null,peakDate:peak!=null?t[peak]:null,ps,p50:g?g.clim.p50[k]:null,p90:g?g.clim.p90[k]:null,ratio:g&&g.clim.p50[k]?now/g.clim.p50[k]:null}
+  const k=doyOf(t[nowI])-1,c=climOf(g,t[nowI]);return{now,nowDate:t[nowI],s,peak:pk>=0?pk:null,peakDate:peak!=null?t[peak]:null,ps,paused:!!g&&!c,ratio:c&&c.p50[k]>=5?now/c.p50[k]:null}
 }
 function qchart(el,j,g,o={}){
   const d=j.daily,t=d.time,n=t.length,W=o.w||560,H=o.h||200,pl=46,pr=10,pt=10,pb=22,iw=W-pl-pr,ih=H-pt-pb;
   const i0=Math.max(0,t.indexOf(today));const vals=[];
-  for(let i=0;i<n;i++){[d.river_discharge[i],d.river_discharge_max&&i>=i0?d.river_discharge_p75[i]:null].forEach(v=>v!=null&&vals.push(v));if(g){const k=doyOf(t[i])-1;g.clim.p90[k]!=null&&vals.push(g.clim.p90[k])}}
+  for(let i=0;i<n;i++){[d.river_discharge[i],d.river_discharge_max&&i>=i0?d.river_discharge_p75[i]:null].forEach(v=>v!=null&&vals.push(v));const c=climOf(g,t[i]);if(c){const k=doyOf(t[i])-1;c.p90[k]!=null&&vals.push(c.p90[k])}}
   const hi=Math.max(...vals,1)*1.08;const X=i=>pl+i/(n-1)*iw,Y=v=>pt+ih-v/hi*ih;
   let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="River discharge, last ${i0} days and ${n-i0} day forecast">`;
   niceTicks(0,hi,4).forEach(v=>{s+=`<line class="gridl" x1="${pl}" x2="${W-pr}" y1="${Y(v)}" y2="${Y(v)}"/><text x="${pl-6}" y="${Y(v)+4}" text-anchor="end">${v>=1000?fmt1.format(v/1000)+'k':fmt.format(v)}</text>`});
-  if(g){let up='',lo='';for(let i=0;i<n;i++){const k=doyOf(t[i])-1;up+=(i?'L':'M')+X(i)+' '+Y(g.clim.p90[k]);}for(let i=n-1;i>=0;i--){const k=doyOf(t[i])-1;lo+='L'+X(i)+' '+Y(g.clim.p50[k])}
-    s+=`<path d="${up}${lo}Z" fill="var(--river)" opacity=".18"/>`;
-    let mx='';for(let i=0;i<n;i++){const k=doyOf(t[i])-1;mx+=(i?'L':'M')+X(i)+' '+Y(g.clim.max[k])}if(o.max!==false)s+=`<path d="${mx}" fill="none" stroke="var(--s2)" stroke-width="1" stroke-dasharray="2 3" opacity=".8"/>`}
+  const vi=t.findIndex(x=>x>=(g&&g.v5||V5_FROM));          // first day from GloFAS version 5 in this window
+  const spans=g?(vi>0?[[0,vi-1],[vi,n-1]]:[[0,n-1]]).filter(([a,b])=>climOf(g,t[a])&&b>a):[];
+  spans.forEach(([a,b])=>{const c=climOf(g,t[a]);let up='',lo='',mx='';for(let i=a;i<=b;i++){const k=doyOf(t[i])-1;up+=(i>a?'L':'M')+X(i)+' '+Y(c.p90[k]);mx+=(i>a?'L':'M')+X(i)+' '+Y(c.max[k])}for(let i=b;i>=a;i--)lo+='L'+X(i)+' '+Y(c.p50[doyOf(t[i])-1]);
+    s+=`<path d="${up}${lo}Z" fill="var(--river)" opacity=".18"/>`;if(o.max!==false)s+=`<path d="${mx}" fill="none" stroke="var(--s2)" stroke-width="1" stroke-dasharray="2 3" opacity=".8"/>`});
   if(d.river_discharge_p25){let up='',lo='';for(let i=i0;i<n;i++)up+=(i>i0?'L':'M')+X(i)+' '+Y(d.river_discharge_p75[i]??d.river_discharge[i]);for(let i=n-1;i>=i0;i--)lo+='L'+X(i)+' '+Y(d.river_discharge_p25[i]??d.river_discharge[i]);s+=`<path d="${up}${lo}Z" fill="var(--bar)" opacity=".15"/>`}
-  let past='',fut='';for(let i=0;i<n;i++){const v=d.river_discharge[i];if(v==null)continue;if(i<=i0)past+=(past?'L':'M')+X(i)+' '+Y(v);if(i>=i0)fut+=(fut?'L':'M')+X(i)+' '+Y(d.river_discharge_median?d.river_discharge_median[i]??v:v)}
+  let past='',fut='';for(let i=0;i<n;i++){const v=d.river_discharge[i];if(v==null)continue;if(i<=i0)past+=(past&&i!==vi?'L':'M')+X(i)+' '+Y(v);if(i>=i0)fut+=(fut?'L':'M')+X(i)+' '+Y(d.river_discharge_median?d.river_discharge_median[i]??v:v)}
   s+=`<path d="${past}" fill="none" stroke="var(--bar)" stroke-width="2"/><path d="${fut}" fill="none" stroke="var(--bar)" stroke-width="2" stroke-dasharray="5 4"/>`;
+  if(vi>0)s+=`<line x1="${X(vi)}" x2="${X(vi)}" y1="${pt}" y2="${pt+ih}" stroke="var(--s2)" stroke-width="1" stroke-dasharray="3 3"/><text x="${X(vi)+(X(i0)-X(vi)<90?-4:4)}" y="${pt+22}" text-anchor="${X(i0)-X(vi)<90?'end':'start'}">new model</text>`;
   s+=`<line x1="${X(i0)}" x2="${X(i0)}" y1="${pt}" y2="${pt+ih}" stroke="var(--ink)" stroke-width="1" opacity=".5"/><text x="${X(i0)+4}" y="${pt+10}">today</text>`;
   [0,Math.round((n-1)/2),n-1].forEach(i=>{s+=`<text x="${X(i)}" y="${H-6}" text-anchor="${i===0?'start':i===n-1?'end':'middle'}">${new Date(t[i]).toLocaleDateString('en-GB',{day:'numeric',month:'short'})}</text>`});
   s+=`<rect class="hit" x="${pl}" y="${pt}" width="${iw}" height="${ih}" fill="transparent"/><line class="xh" x1="0" x2="0" y1="${pt}" y2="${pt+ih}" stroke="var(--muted)" stroke-width="1" opacity="0"/></svg>`;
-  el.className='qchart';el.innerHTML=s+`<div class="qkey"><span><i style="--c:var(--bar)"></i>Modelled flow</span><span><i class="dash" style="--c:var(--bar)"></i>Forecast (ensemble median)</span>${d.river_discharge_p25?'<span><i class="band" style="--c:var(--bar)"></i>Forecast range (25–75%)</span>':''}${g?'<span><i class="band" style="--c:var(--river)"></i>Normal to wet (median–90th percentile, 1991–2020)</span>'+(o.max!==false?'<span><i class="dash" style="--c:var(--s2)"></i>Highest for the time of year</span>':''):''}</div>`;
+  el.className='qchart';el.innerHTML=s+`<div class="qkey"><span><i style="--c:var(--bar)"></i>Modelled flow</span><span><i class="dash" style="--c:var(--bar)"></i>Forecast (ensemble median)</span>${d.river_discharge_p25?'<span><i class="band" style="--c:var(--bar)"></i>Forecast range (25–75%)</span>':''}${spans.length?'<span><i class="band" style="--c:var(--river)"></i>Normal to wet (median–90th percentile, 1991–2020)</span>'+(o.max!==false?'<span><i class="dash" style="--c:var(--s2)"></i>Highest for the time of year</span>':''):''}</div>`;
   const svg=el.querySelector('svg'),hit=svg.querySelector('.hit'),xh=svg.querySelector('.xh');
   hit.onmousemove=e=>{const r=svg.getBoundingClientRect();const x=(e.clientX-r.left)/r.width*W;const i=Math.max(0,Math.min(n-1,Math.round((x-pl)/iw*(n-1))));xh.setAttribute('x1',X(i));xh.setAttribute('x2',X(i));xh.setAttribute('opacity',.6);
-    const k=doyOf(t[i])-1;const v=i>i0&&d.river_discharge_median?d.river_discharge_median[i]:d.river_discharge[i];
-    tip(el,`<b>${new Date(t[i]).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'})}</b><br>${i>i0?'Forecast':'Modelled'}: ${v!=null?fmt.format(Math.round(v))+' m³/s':'–'}${g?`<br>Normal: ${fmt.format(g.clim.p50[k])} · wet (90th): ${fmt.format(g.clim.p90[k])}`:''}`,(X(i)/W)*r.width,(Y(v||0)/H)*r.height)};
+    const k=doyOf(t[i])-1,c=climOf(g,t[i]);const v=i>i0&&d.river_discharge_median?d.river_discharge_median[i]:d.river_discharge[i];
+    tip(el,`<b>${new Date(t[i]).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'})}</b><br>${i>i0?'Forecast':'Modelled'}: ${v!=null?fmt.format(Math.round(v))+' m³/s':'–'}${c?`<br>Normal: ${fmt.format(c.p50[k])} · wet (90th): ${fmt.format(c.p90[k])}`:''}`,(X(i)/W)*r.width,(Y(v||0)/H)*r.height)};
   hit.onmouseleave=()=>{xh.setAttribute('opacity',0);hideTip()};
 }
 async function loadLive(f,b){
   const me=f;
-  if(f.c===8)(async()=>{try{const [j,G]=await Promise.all([flow(f.la,f.lo,60,45),gaugeData()]);if(state.sel!==me)return;const g=G[f.gauge];const sm=gaugeSummary(j,g);
-    $('#gauge-now').innerHTML=`<h3>River flow now <small>GloFAS model via Open-Meteo</small></h3><div class="row" style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:center"><div><b style="font-family:var(--f-display);font-size:24px">${fmt.format(Math.round(sm.now))} m³/s</b> <span style="color:var(--muted);font-size:12px">on ${new Date(sm.nowDate).toLocaleDateString('en-GB',{day:'numeric',month:'short'})}${sm.ratio?` · ${fmt1.format(sm.ratio)}× the normal for the date`:''}</span></div>${statusChip(sm.s)}</div><p style="margin:6px 0;font-size:12.5px">Forecast peak in the next 45 days: <b>${sm.peak!=null?fmt.format(Math.round(sm.peak))+' m³/s':'–'}</b>${sm.peakDate?` around ${new Date(sm.peakDate).toLocaleDateString('en-GB',{day:'numeric',month:'short'})}`:''} ${statusChip(sm.ps,sm.ps!=null?STATUS[sm.ps].k+' (forecast)':'')}</p><div id="qc"></div><p class="loading" style="margin:6px 0 0">Modelled, not measured: use it to see patterns and compare with normal; follow NIHSA and NEMA for official warnings.</p>`;
+  if(f.c===8)(async()=>{try{const [j,G]=await Promise.all([flow(f.la,f.lo,60),gaugeData()]);if(state.sel!==me)return;const g=G[f.gauge];const sm=gaugeSummary(j,g);
+    $('#gauge-now').innerHTML=`<h3>River flow now <small>GloFAS model via Open-Meteo</small></h3><div class="row" style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:center"><div><b style="font-family:var(--f-display);font-size:24px">${fmt.format(Math.round(sm.now))} m³/s</b> <span style="color:var(--muted);font-size:12px">on ${new Date(sm.nowDate).toLocaleDateString('en-GB',{day:'numeric',month:'short'})}${sm.ratio?` · ${fmt1.format(sm.ratio)}× the normal for the date`:''}</span></div>${statusChip(sm.s,sm.paused?PAUSED:null)}</div><p style="margin:6px 0;font-size:12.5px">Forecast peak in the next ${FC_DAYS} days: <b>${sm.peak!=null?fmt.format(Math.round(sm.peak))+' m³/s':'–'}</b>${sm.peakDate?` around ${new Date(sm.peakDate).toLocaleDateString('en-GB',{day:'numeric',month:'short'})}`:''} ${sm.ps!=null?statusChip(sm.ps,STATUS[sm.ps].k+' (forecast)'):''}</p>${sm.paused?`<p class="sm-note">${V5_NOTE}</p>`:''}<div id="qc"></div><p class="loading" style="margin:6px 0 0">Modelled, not measured: use it to see patterns and compare with normal; follow NIHSA and NEMA for official warnings.</p>`;
     qchart($('#qc'),j,g);
     if(g&&g.annual&&g.annual.length){$('#gauge-now').insertAdjacentHTML('afterend',`<div class="box"><h3>Yearly peak flow, ${g.annual[0][0]}–${g.annual[g.annual.length-1][0]} <small>GloFAS reanalysis</small></h3><div id="ann" class="chart"></div></div>`);cols($('#ann'),g.annual.map(a=>({l:String(a[0]),v:a[1],c:a===g.record?'var(--s2)':null})),{f:v=>fmt.format(v)+' m³/s',tf:v=>v>=1000?fmt1.format(v/1000)+'k':fmt.format(v)})}
   }catch(e){$('#gauge-now').innerHTML='<h3>River flow now</h3><p class="loading" style="margin:0">The flow service did not respond. Try again later.</p>'}})();
-  if($('#qbox'))(async()=>{try{const j=await flow(f.la,f.lo,60,30);if(state.sel!==me)return;const d=j.daily;const ok=d.river_discharge.some(v=>v!=null&&v>0.5);
+  if($('#qbox'))(async()=>{try{const j=await flow(f.la,f.lo,60);if(state.sel!==me)return;const d=j.daily;const ok=d.river_discharge.some(v=>v!=null&&v>0.5);
     if(!ok){$('#qbox').textContent='No modelled river channel at this point (GloFAS cells are about 5 km wide; small streams are not resolved).';return}
     $('#qbox').innerHTML=`<p style="margin:0 0 6px;font-size:12.5px">Nearest GloFAS model cell (${j.latitude.toFixed(2)}° N, ${j.longitude.toFixed(2)}° E). For reservoirs this may show inflow or the lake itself, not dam releases.</p><div id="qc2"></div>`;qchart($('#qc2'),j,null)}catch(e){$('#qbox').textContent='Flow service unavailable.'}})();
   if(f.la!=null)(async()=>{try{
@@ -1664,18 +1674,25 @@ function card(o){
 </script>
 <script>
 /* ---------- flood watch ---------- */
+/* Peaks of the 2012 flood: GloFAS v4 values from the atlas archive; measured values from NIHSA records as published. */
+const PEAK12=[['Niger at Lokoja',30548,'23 Aug',31692,'29 Sep'],['Benue at Makurdi',23120,'22 Aug',16387,'29 Sep'],['Niger at Jebba (below the dam)',9527,'11 Sep',1567,'14 Sep']];
+function modelCheck(){return`<h3 class="sh" id="model-check">How close is the model to measured flow?</h3><p class="lede" style="margin-bottom:12px">The model can be far from what gauges measure. This table compares the highest flow of the 2012 flood in GloFAS version 4 with the flow measured by the Nigeria Hydrological Services Agency (NIHSA).</p>
+  <div class="tbl-wrap" style="max-height:none"><table class="dt"><thead><tr><th>Place</th><th class="n">Model peak, m³/s</th><th>Model date</th><th class="n">Measured peak, m³/s</th><th>Measured date</th><th class="n">Model ÷ measured</th></tr></thead><tbody>${PEAK12.map(r=>`<tr><td><b>${r[0]}</b></td><td class="n">${fmt.format(r[1])}</td><td>${r[2]}</td><td class="n">${fmt.format(r[3])}</td><td>${r[4]}</td><td class="n">${fmt1.format(r[1]/r[3])}×</td></tr>`).join('')}</tbody></table></div>
+  <p class="sm-note">At Lokoja the size of the peak was close, but the model placed it five weeks early. At Jebba, Kainji Dam controls the flow and the model did not capture that. One flood at three places is a small test, and version 5 has not been checked here yet. Measured values: <a href="https://piahs.copernicus.org/articles/370/97/2015/" target="_blank" rel="noopener">PIAHS 370, 97 (2015)</a>, Table 2.</p>`}
 async function buildFlood(){
   const gs=F.filter(f=>f.c===8);const fl=DATA.fl||{bystate:{}};
   const bys=Object.entries(fl.bystate||{}).map(([s,v])=>({s,...v})).sort((a,b)=>b.High-a.High||b.Medium-a.Medium);
   const totH=bys.reduce((a,b)=>a+b.High,0),totM=bys.reduce((a,b)=>a+b.Medium,0),totL=bys.reduce((a,b)=>a+b.lgas,0);
-  $('#flood').innerHTML=`<h2 class="title">River flood watch</h2><p class="lede">Modelled river flow at ${gs.length} points on Nigeria’s main rivers, compared with what is normal for the same time of year, with the next 45 days of forecast. Flood season on the Niger and Benue usually peaks between August and October.</p>
+  $('#flood').innerHTML=`<h2 class="title">River flood watch</h2><p class="lede">Modelled river flow at ${gs.length} points on Nigeria’s main rivers, compared with what is normal for the same time of year, with a ${FC_DAYS}-day forecast. Flood season on the Niger and Benue usually peaks between August and October.</p>
   <div class="callout warn" style="margin-bottom:18px"><b>For awareness, not for decisions.</b> These are GloFAS model estimates (Copernicus Emergency Management Service, served by Open-Meteo), not gauge measurements, and they can miss local flash floods and dam releases. Official warnings come from the <a href="https://nihsa.gov.ng" target="_blank" rel="noopener">Nigeria Hydrological Services Agency</a> (Annual Flood Outlook), <a href="https://nema.gov.ng" target="_blank" rel="noopener">NEMA</a> and state emergency agencies; rainfall outlooks from <a href="https://nimet.gov.ng" target="_blank" rel="noopener">NiMet</a>.</div>
+  <div class="callout warn" id="v5-note" style="margin-bottom:18px" hidden><b>Status labels are paused.</b> ${V5_NOTE} Official GloFAS flood alerts, just below, are not affected.</div>
   <div id="fw-host"></div>
   <div id="nm-host"></div>
   <h3 class="sh" style="margin-top:4px">Atlas flow gauges</h3>
   <div class="kpis" id="fkpi"><div class="kpi"><b>…</b><span>gauges loading</span></div></div>
   <div class="filterbar"><div><div class="lbl">Order</div><select id="g-sort"><option value="status">Highest status first</option><option value="river">By river, upstream to downstream</option><option value="ratio">Most above normal</option></select></div></div>
-  <div class="ggrid" id="ggrid">${gs.map(f=>`<article class="gcard" data-g="${f.gauge}"><div class="row"><h3>${esc(f.n)}</h3><span class="gs">${statusChip(null,LIVE?'Loading…':'Live on website')}</span></div><div class="meta">Average ${fmt.format(f.qmean||0)} m³/s${f.rec?` · record ${fmt.format(f.rec[1])} m³/s (${f.rec[2].slice(0,4)})`:''}</div><div class="gbody"></div><div class="meta ggl"></div><div class="bt" style="display:flex;gap:6px;flex-wrap:wrap"><a class="btn sm" href="#${f.i}">Open on map</a></div></article>`).join('')}</div>
+  <div class="ggrid" id="ggrid">${gs.map(f=>`<article class="gcard" data-g="${f.gauge}"><div class="row"><h3>${esc(f.n)}</h3><span class="gs">${statusChip(null,LIVE?'Loading…':'Live on website')}</span></div><div class="meta">Average ${fmt.format(f.qmean||0)} m³/s${f.rec?` · highest ${fmt.format(f.rec[1])} m³/s (${f.rec[2].slice(0,4)})`:''}${f.qyr?` · GloFAS version 4, ${f.qyr[0]}–${f.qyr[1]}`:''}</div><div class="gbody"></div><div class="meta ggl"></div><div class="bt" style="display:flex;gap:6px;flex-wrap:wrap"><a class="btn sm" href="#${f.i}">Open on map</a></div></article>`).join('')}</div>
+  ${modelCheck()}
   ${bys.length?`<h3 class="sh">Flood-risk areas, 2024</h3><p class="lede" style="margin-bottom:12px">${fmt.format(totH)} of ${fmt.format(totL)} local government areas were rated high and ${fmt.format(totM)} medium for flooding (riverine, flash or coastal) in UNICEF Nigeria’s 2024 flood risk analysis. <button class="btn sm" id="show-flood" type="button">Show on the map</button></p><div class="grid2" id="fcards"></div>`:''}
   <div id="fh-host"></div>
   <div id="nm-socn"></div>
@@ -1683,7 +1700,7 @@ async function buildFlood(){
   ${DATA.wiki&&DATA.wiki['Lagdo Dam']?`<article class="card"><h3>Lagdo Dam, Cameroon</h3><p class="wiki">${esc(DATA.wiki['Lagdo Dam'].t)}</p><div class="foot"><span>From <a href="${esc(DATA.wiki['Lagdo Dam'].u)}" target="_blank" rel="noopener">Wikipedia</a> (CC BY-SA 4.0). Watch the “Benue at the Cameroon border” gauge for its effect.</span></div></article>`:''}</div>
   <div id="nm-ew4"></div>
   ${floodDashboards()}
-  <h3 class="sh">How the status is worked out</h3><ul class="prose" style="padding-left:18px;max-width:80ch">${STATUS.map((s,i)=>`<li>${statusChip(i)} ${esc(s.d)}</li>`).join('')}<li>Normal ranges come from 30 years (1991–2020) of daily GloFAS reanalysis at each point, using a 15-day window around each date. The forecast is the median of the GloFAS ensemble.</li><li>Each point is snapped to the 5 km model cell with the most flow nearby so it sits on the main channel.</li></ul>`;
+  <h3 class="sh">How the status is worked out</h3><ul class="prose" style="padding-left:18px;max-width:80ch">${STATUS.map((s,i)=>`<li>${statusChip(i)} ${esc(s.d)}</li>`).join('')}<li>Normal ranges come from 30 years (1991–2020) of daily GloFAS reanalysis at each point, using a 15-day window around each date. The forecast is the median of the GloFAS ensemble.</li><li>A flow is only compared with normals from the same GloFAS version. Version 5 replaced version 4 on 10 December 2026.</li><li>The forecast stops at ${FC_DAYS} days. After that the data service blends in a different long-range forecast, and the flow jumps.</li><li>Each point is snapped to the 5 km model cell with the most flow nearby so it sits on the main channel.</li></ul>`;
   addFloodRain();addFloodLive();addFloodHistory();addNimet();
   if($('#show-flood'))$('#show-flood').onclick=()=>{location.hash='map';setTimeout(()=>{if(!ovl.flood)toggleOverlay('flood')},120)};
   if(bys.length){const top=bys.filter(b=>b.High).slice(0,20);const c1=card({t:'States with the most high flood-risk LGAs, 2024',s:'Number of LGAs rated high overall (riverine, flash or coastal).',src:esc(fl.src),file:'flood_risk_lgas_by_state_2024',page:'flood',
@@ -1696,20 +1713,20 @@ async function buildFlood(){
   if(!LIVE){$('#fkpi').innerHTML=`<div class="kpi"><b>${gs.length}</b><span>flood-watch points</span><small>Live readings load on the website</small></div><div class="kpi"><b>${fmt.format(totH)}</b><span>LGAs at high flood risk (2024)</span><small>UNICEF Nigeria analysis</small></div>`;return}
   try{
     const G=await gaugeData();const res={};
-    await Promise.all(gs.map(async f=>{try{const j=await flow(f.la,f.lo,30,45);const g=G[f.gauge];const sm=gaugeSummary(j,g);res[f.gauge]=sm;
-      const el=$(`.gcard[data-g="${f.gauge}"]`);if(!el)return;el.dataset.s=sm.s??-1;el.dataset.r=sm.ratio||0;
-      el.querySelector('.gs').innerHTML=statusChip(sm.s);
-      el.querySelector('.gbody').innerHTML=`<div class="row"><span class="num">${fmt.format(Math.round(sm.now))} <small>m³/s on ${new Date(sm.nowDate).toLocaleDateString('en-GB',{day:'numeric',month:'short'})}</small></span><span class="meta">${sm.ratio?fmt1.format(sm.ratio)+'× normal':''}</span></div><div class="meta">Forecast peak ${sm.peak!=null?fmt.format(Math.round(sm.peak))+' m³/s':'–'}${sm.peakDate?' around '+new Date(sm.peakDate).toLocaleDateString('en-GB',{day:'numeric',month:'short'}):''} ${sm.ps!=null&&sm.ps>0?statusChip(sm.ps,STATUS[sm.ps].k+' expected'):''}</div><div class="qc"></div>`;
+    await Promise.all(gs.map(async f=>{try{const j=await flow(f.la,f.lo,30);const g=G[f.gauge];const sm=gaugeSummary(j,g);res[f.gauge]=sm;
+      const el=$(`.gcard[data-g="${f.gauge}"]`);if(!el)return;el.dataset.s=sm.s==null?-1:sm.s===4?.5:sm.s;el.dataset.r=sm.ratio||0;
+      el.querySelector('.gs').innerHTML=statusChip(sm.s,sm.paused?PAUSED:null);
+      el.querySelector('.gbody').innerHTML=`<div class="row"><span class="num">${fmt.format(Math.round(sm.now))} <small>m³/s on ${new Date(sm.nowDate).toLocaleDateString('en-GB',{day:'numeric',month:'short'})}</small></span><span class="meta">${sm.ratio?fmt1.format(sm.ratio)+'× normal':''}</span></div><div class="meta">Forecast peak ${sm.peak!=null?fmt.format(Math.round(sm.peak))+' m³/s':'–'}${sm.peakDate?' around '+new Date(sm.peakDate).toLocaleDateString('en-GB',{day:'numeric',month:'short'}):''} ${sm.ps>0&&sm.ps<4?statusChip(sm.ps,STATUS[sm.ps].k+' expected'):''}</div><div class="qc"></div>`;
       qchart(el.querySelector('.qc'),j,g,{h:150,max:false});
     }catch(e){const el=$(`.gcard[data-g="${f.gauge}"]`);if(el)el.querySelector('.gs').innerHTML=statusChip(null,'No reading')}}));
-    const cnt=[0,0,0,0];let fut=0;Object.values(res).forEach(r=>{if(r.s!=null)cnt[r.s]++;if(r.ps!=null&&r.ps>=1)fut++});
-    $('#fkpi').innerHTML=STATUS.map((s,i)=>`<div class="kpi"><b>${cnt[i]}</b><span>${statusChip(i)}</span><small>points now</small></div>`).join('')+`<div class="kpi"><b>${fut}</b><span>points forecast to reach Elevated or higher</span><small>next 45 days</small></div>`;
-    sortGauges();track('flood-watch','Viewed flood watch');
+    const cnt=[0,0,0,0,0];const paused=Object.values(res).filter(r=>r.paused).length;let fut=0;Object.values(res).forEach(r=>{if(r.s!=null)cnt[r.s]++;if(r.ps>=1&&r.ps<4)fut++});
+    $('#fkpi').innerHTML=paused?`<div class="kpi"><b>${Object.keys(res).length}</b><span>river points with a flow reading</span><small>GloFAS version 5</small></div><div class="kpi"><b>Paused</b><span>status labels</span><small>until version 5 normals are ready</small></div>`:STATUS.map((s,i)=>`<div class="kpi"><b>${cnt[i]}</b><span>${statusChip(i)}</span><small>points now</small></div>`).join('')+`<div class="kpi"><b>${fut}</b><span>points forecast to reach Elevated or higher</span><small>next ${FC_DAYS} days</small></div>`;
+    if(paused)$('#v5-note').hidden=false;sortGauges();track('flood-watch','Viewed flood watch');
   }catch(e){$('#fkpi').innerHTML='<div class="kpi"><b>–</b><span>Flow service unavailable; try again later</span></div>'}
 }
 const UPDOWN=['niger-border','niger-jebba','kaduna-kaduna','niger-baro','benue-border','benue-yola','benue-numan','benue-ibi','katsinaala-town','benue-makurdi','niger-lokoja','anambra-otuocha','niger-onitsha','niger-aboh','rima-sokoto','hadejia-hadejia','yobe-gashua','gongola-dadinkowa','cross-ikom','ogun-abeokuta'];
 function sortGauges(){const g=$('#ggrid');if(!g)return;const m=$('#g-sort').value;const cards=[...g.children];
-  cards.sort((a,b)=>m==='river'?UPDOWN.indexOf(a.dataset.g)-UPDOWN.indexOf(b.dataset.g):m==='ratio'?(+b.dataset.r||0)-(+a.dataset.r||0):((+b.dataset.s||-1)-(+a.dataset.s||-1))||((+b.dataset.r||0)-(+a.dataset.r||0)));cards.forEach(c=>g.appendChild(c))}
+  cards.sort((a,b)=>m==='river'?UPDOWN.indexOf(a.dataset.g)-UPDOWN.indexOf(b.dataset.g):m==='ratio'?(+b.dataset.r||0)-(+a.dataset.r||0):((b.dataset.s==null?-1:+b.dataset.s)-(a.dataset.s==null?-1:+a.dataset.s))||((+b.dataset.r||0)-(+a.dataset.r||0)));cards.forEach(c=>g.appendChild(c))}
 
 /* ---------- basins & groundwater ---------- */
 function buildBasins(){
@@ -2077,7 +2094,7 @@ function renderWatch(){const el=$('#watch');if(!el)return;const w=watchlist().ma
   if($('#dl-watch'))$('#dl-watch').onclick=()=>saveFile('watchlist.csv',toCSV(w.map(exportRow)),'text/csv');}
 
 /* ---------- data & sources ---------- */
-function exportRow(f){return{id:f.i,name:f.n,type:CATN(f),state:f.s||'',lat:f.la??'',lon:f.lo??'',river:f.river||'',basin:f.basin||'',year_completed:(f.cond&&f.cond.yr?f.cond.yr.v:f.y)||'',dam_height_m:(f.cond&&f.cond.h?f.cond.h.v:f.hgt)??'',crest_length_m:f.len??'',capacity_million_m3:f.cap??'',capacity_source:f.cap!=null?capSrc(f):'',capacity_definition:f.cap==null?'':f.gdw&&f.osrc&&f.osrc!=='GRanD'?'modelled total volume, estimated from reservoir area':'not stated',capacity_fao_million_m3:faoCap(f)??'',capacity_fao_definition:faoCap(f)==null?'':'not stated',capacity_fao_note:f.facts&&f.facts.faox||'',capacity_other:((f.facts&&f.facts.caps)||[]).map(c=>`${c.v} (${c.by}${c.date?', '+c.date:''}; measures: ${(c.what||'not stated').replace(/^Not stated/,'not stated')})`).join(' | '),capacity_figures_disagree:capConflict(f),operator:f.cond?(f.cond.op?f.cond.op.n:'No public record found'):(f.facts&&f.facts.op?f.facts.op.n:(isDam(f)?'not yet checked':'')),operator_basis:f.cond&&f.cond.op?(f.cond.op.b==='confirmed'?'confirmed by a source':'inferred'):(f.facts&&f.facts.op?'confirmed by a source':''),operator_source:f.cond?(f.cond.op&&f.cond.op.u||''):(f.facts&&f.facts.op?f.facts.op.u:''),year_completed_source:f.cond&&f.cond.yr?f.cond.yr.u:(f.y&&f.gdw?GDWU:''),dam_height_source:f.cond&&f.cond.h?f.cond.h.u:(f.hgt&&f.gdw?GDWU:''),operating_status:isDam(f)?dstat(f):'',status_latest_report:f.cond?(f.cond.st.d||''):'',status_source:f.cond?(f.cond.st.u||''):'',status_note:f.cond?f.cond.st.note:'',last_inspection_or_rehabilitation:f.cond?(f.cond.insp?f.cond.insp.what:'No public record found'):(isDam(f)?'not yet checked':''),last_inspection_date:f.cond&&f.cond.insp?(f.cond.insp.d||''):'',last_inspection_source:f.cond&&f.cond.insp?f.cond.insp.u:'',condition_checked:f.cond?f.cond.chk:'',reservoir_area_km2:f.akm??'',mean_depth_m:f.dep??'',average_inflow_m3s:f.dis??'',catchment_km2:f.catch??'',power_mw:f.mw??'',main_use:f.use||'',uses:(f.uses||[]).join('; '),river_length_km:f.rlen??'',gdw_id:f.gdw||'',grand_id:f.grand||'',wikidata:f.wd||'',wdpa_id:f.w||'',verification_level:f.v,location_basis:f.q||'',location_note:f.loc_note||'',wikipedia:f.wt?f.wt.u:'',sources:(f.src||[]).join(' | ')}}
+function exportRow(f){return{id:f.i,name:f.n,type:CATN(f),state:f.s||'',lat:f.la??'',lon:f.lo??'',river:f.river||'',basin:f.basin||'',year_completed:(f.cond&&f.cond.yr?f.cond.yr.v:f.y)||'',dam_height_m:(f.cond&&f.cond.h?f.cond.h.v:f.hgt)??'',crest_length_m:f.len??'',capacity_million_m3:f.cap??'',capacity_source:f.cap!=null?capSrc(f):'',capacity_definition:f.cap==null?'':!f.csrc&&f.gdw&&f.osrc&&f.osrc!=='GRanD'?'modelled total volume, estimated from reservoir area':'not stated',capacity_fao_million_m3:faoCap(f)??'',capacity_fao_definition:faoCap(f)==null?'':'not stated',capacity_fao_note:f.facts&&f.facts.faox||'',capacity_other:((f.facts&&f.facts.caps)||[]).map(c=>`${c.v} (${c.by}${c.date?', '+c.date:''}; measures: ${(c.what||'not stated').replace(/^Not stated/,'not stated')})`).join(' | '),capacity_figures_disagree:capConflict(f),operator:f.cond?(f.cond.op?f.cond.op.n:'No public record found'):(f.facts&&f.facts.op?f.facts.op.n:(isDam(f)?'not yet checked':'')),operator_basis:f.cond&&f.cond.op?(f.cond.op.b==='confirmed'?'confirmed by a source':'inferred'):(f.facts&&f.facts.op?'confirmed by a source':''),operator_source:f.cond?(f.cond.op&&f.cond.op.u||''):(f.facts&&f.facts.op?f.facts.op.u:''),year_completed_source:f.cond&&f.cond.yr?f.cond.yr.u:(f.y&&f.gdw?GDWU:''),dam_height_source:f.cond&&f.cond.h?f.cond.h.u:(f.hgt&&f.gdw?GDWU:''),operating_status:isDam(f)?dstat(f):'',status_latest_report:f.cond?(f.cond.st.d||''):'',status_source:f.cond?(f.cond.st.u||''):'',status_note:f.cond?f.cond.st.note:'',last_inspection_or_rehabilitation:f.cond?(f.cond.insp?f.cond.insp.what:'No public record found'):(isDam(f)?'not yet checked':''),last_inspection_date:f.cond&&f.cond.insp?(f.cond.insp.d||''):'',last_inspection_source:f.cond&&f.cond.insp?f.cond.insp.u:'',condition_checked:f.cond?f.cond.chk:'',reservoir_area_km2:f.akm??'',mean_depth_m:f.dep??'',average_inflow_m3s:f.dis??'',catchment_km2:f.catch??'',power_mw:f.mw??'',main_use:f.use||'',uses:(f.uses||[]).join('; '),river_length_km:f.rlen??'',gdw_id:f.gdw||'',grand_id:f.grand||'',wikidata:f.wd||'',wdpa_id:f.w||'',verification_level:f.v,location_basis:f.q||'',location_note:f.loc_note||'',wikipedia:f.wt?f.wt.u:'',sources:(f.src||[]).join(' | ')}}
 function buildData(){
   const dsCite=`Nigeria Water Resources Atlas (2026). Nigeria dams, reservoirs, rivers, lakes and wetlands dataset, version ${DATA.meta.version} [Data set]. ${CONFIG.siteUrl}. Includes data from Global Dam Watch v1.0 (Lehner, B. et al., 2024, Scientific Data 11:1069), DIVA-GIS/Digital Chart of the World, Wikidata, GRID3 Nigeria, the DHS Program and GloFAS (Copernicus EMS).`;
   const SRC=[
@@ -2088,7 +2105,7 @@ function buildData(){
    ['HydroBASINS level 4 (Lehner & Grill 2013)','Watershed boundaries','Basins layer','https://www.hydrosheds.org/products/hydrobasins','Free with attribution'],
    ['Wikidata and Wikipedia','Lakes, waterfalls, springs, extra dams, river lengths, descriptions and photographs (Wikimedia Commons)','Profiles and photos','https://www.wikidata.org','CC0 (Wikidata); CC BY-SA (text); per-file licences (photos)'],
    ['Ramsar Sites Information Service and WDPA, via the Nigeria Forest Reserves Atlas','Ramsar wetland boundaries and profiles','Wetlands',CONFIG.forestUrl,'Per source'],
-   ['GloFAS v4 river discharge (Copernicus EMS) via the Open-Meteo Flood API','Daily modelled river flow since 1997 and ensemble forecasts','Flood watch and river-flow charts','https://open-meteo.com/en/docs/flood-api','CC BY 4.0'],
+   ['GloFAS river discharge (Copernicus EMS) via the Open-Meteo Flood API and the CEMS Early Warning Data Store','Daily modelled river flow since 1979 (version 4 to 9 December 2026, version 5 after) and ensemble forecasts','Flood watch and river-flow charts','https://open-meteo.com/en/docs/flood-api','CC BY 4.0'],
    ['Dam operator and condition records: news reports, federal, state and River Basin Development Authority announcements, World Bank, IsDB and AfDB project documents, OCHA/ReliefWeb, the Hydropower Sustainability Alliance and Wikipedia','Who runs each dam, its operating status and date of the latest report, the last public inspection or rehabilitation, and sourced year and height','“Who runs it and its condition” box, dam status filter, Statistics page and CSV','data/curated.json','Each fact links to its own source on the dam page and in the CSV'],
    ['Multiple Indicator Cluster Survey 2016-17 (National Bureau of Statistics and UNICEF), Tables WQ.1 and WQ.2','E. coli in drinking water at the source and in the home, by state, urban/rural and risk level','Floods and public health; E. coli map layer','https://washdata.org/sites/default/files/2020-09/Nigeria%202016-17%20MICS_English.pdf','Published survey report'],
    ['Nigeria Centre for Disease Control and Prevention (NCDC), cholera situation reports','Suspected cholera cases and deaths by state: full years 2021–2023 and January–September 2024','Floods and public health','https://ncdc.gov.ng/diseases/sitreps','Government reports'],
@@ -2146,8 +2163,9 @@ function buildData(){
    <li>Global Dam Watch is the backbone for dams. UNICEF-list and Wikidata entries were matched to it by name and distance; unmatched UNICEF-list dams are kept as level D so they can be located.</li>
    <li>Unnamed satellite-mapped reservoirs take a name only when a UNICEF-list or Wikidata entry lies within a few kilometres, and the profile says so.</li>
    <li>Each record is assigned to a state by where its point falls (geoBoundaries). Rivers list the states their mapped line crosses.</li>
+   <li>Errors found in the source data are corrected by hand. Each correction and its reason is in <a href="data/corrections.json">corrections.json</a> and on the record’s own page.</li>
    <li>Wikidata duplicates (the same waterfall entered two or three times) were merged when within 2.5 km and of the same kind.</li>
-   <li>Flood-watch normals use 1991–2020 GloFAS reanalysis at each point in a 15-day window around each date. GloFAS is a model at about 5 km resolution: it is good at large rivers and seasonal patterns and weak at small streams, urban drainage and dam operations.</li>
+   <li>Flood-watch normals use 1991–2020 GloFAS reanalysis at each point in a 15-day window around each date. Flows are only compared with normals from the same GloFAS version. GloFAS is a model at about 5 km resolution: it is good at large rivers and seasonal patterns and weak at small streams, urban drainage and dam operations.</li>
    <li>River lines are simplified to about 500 m, reservoir outlines to about 150 m and roads to about 200 m for display.</li>
    <li>Major roads are OpenStreetMap expressways, trunk and primary roads, joined by route number. They show how places connect, not road condition or seasonal access; volunteer mapping is more complete around cities than in rural areas.</li></ul>
   <h3>Updates</h3><p>A scheduled job re-downloads every source each Monday and rebuilds the data; a second job refreshes the flood alerts, forecasts, NiMet warnings and 3-day forecasts, and the flood history every hour (NiMet’s seasonal rainfall prediction daily), and a third job refreshes the aquifer map, state water-stress rankings, FAO dam records, donor projects, oil spills, water-point status, water conflicts and WASH health figures each month, and the flood watch page fetches NiMet warnings, GDACS events and GEOGLOWS river forecasts live and re-checks them every 15 minutes while it is open; river flows, weather and nearby photos are fetched live when you open a profile. Hand-written content (basins, groundwater, agencies) lives in <a href="data/curated.json">curated.json</a> with its sources. Each release is versioned; cite the version you used. Every hour the flood watch is also added to the <a href="#archive" onclick="document.getElementById('archive').scrollIntoView({behavior:'smooth'});return false">historical data archive</a>, so nothing it has shown is lost.</p>
@@ -2836,13 +2854,14 @@ function condBox(f){
 }
 const DSTC={'working':'var(--g6)','breached or failed':'var(--s1)','under repair':'var(--s2)','out of use':'var(--muted)','unknown':'var(--muted)'};
 /* ---------- capacity: every published figure side by side ---------- */
-const capSrc=f=>f.gdw?('Global Dam Watch'+(f.osrc&&f.osrc!=='GRanD'?', estimated from reservoir area':'')):f.q==='wikidata'?'Wikidata':'source not recorded';
+const capSrc=f=>f.csrc?f.csrc:f.gdw?('Global Dam Watch'+(f.osrc&&f.osrc!=='GRanD'?', estimated from reservoir area':'')):f.q==='wikidata'?'Wikidata':'source not recorded';
 const faoRec=f=>{const D=X9['fao_dams.json'];return D?D.dams.find(x=>x.atlas===f.i):null};
 const faoCap=f=>{const d=faoRec(f);const v=d&&d['Reservoir capacity (million m3)'];return typeof v==='number'?v:null};
 function capFigures(f){const L=[];
-  if(f.cap!=null)L.push({v:f.cap,by:capSrc(f),u:f.gdw?'https://www.globaldamwatch.org':'',what:f.gdw&&f.osrc&&f.osrc!=='GRanD'?'Modelled total volume':'Not stated'});
-  const fc=faoCap(f),fx=f.facts&&f.facts.faox;if(fc!=null)L.push({v:fc,by:'FAO AQUASTAT dams database',u:'https://www.fao.org/aquastat/en/databases/dams',what:fx||'“Reservoir capacity”, not defined further',x:!!fx});
-  ((f.facts&&f.facts.caps)||[]).forEach(c=>L.push({v:c.v,by:c.by+(c.date?', '+c.date:''),u:c.u,what:c.what||'Not stated'}));return L}
+  if(f.cap!=null)L.push({v:f.cap,by:capSrc(f),u:f.csrcu||(f.gdw?'https://www.globaldamwatch.org':''),what:!f.csrc&&f.gdw&&f.osrc&&f.osrc!=='GRanD'?'Modelled total volume':'Not stated'});
+  const fc=faoCap(f),fx=f.facts&&f.facts.faox;if(f.cap_gdw!=null)L.push({v:f.cap_gdw,by:'Global Dam Watch',u:'https://www.globaldamwatch.org',what:'Not used by the atlas: see “Atlas correction”',x:true});
+  if(fc!=null&&!(f.csrc&&fc===f.cap))L.push({v:fc,by:'FAO AQUASTAT dams database',u:'https://www.fao.org/aquastat/en/databases/dams',what:fx||'“Reservoir capacity”, not defined further',x:!!fx});
+  ((f.facts&&f.facts.caps)||[]).filter(c=>!(f.csrc&&c.v===f.cap)).forEach(c=>L.push({v:c.v,by:c.by+(c.date?', '+c.date:''),u:c.u,what:c.what||'Not stated'}));return L}
 function capConflict(f){const v=capFigures(f).filter(x=>!x.x).map(x=>x.v).filter(x=>x>0);if(v.length<2)return'';return Math.max(...v)/Math.min(...v)>1.25?'yes':'no'}
 async function fillCap(f){const box=$('#capbox');if(!box||![0,1].includes(f.c))return;await x9('fao_dams.json');if(state.sel!==f)return;
   const L=capFigures(f);if(L.length<2&&!(f.facts&&f.facts.caps)){box.innerHTML='';return}const bad=capConflict(f)==='yes';
@@ -3359,8 +3378,8 @@ const L_=[
   get:async()=>{await x9('fao_dams.json');return F.filter(f=>[2,3,4,5,9].includes(f.c)&&f.la!=null).map(f=>({g:ptOf(f),a:clean(exportRow(f))}))}},
  {k:'ramsar_sites',n:'Ramsar wetlands (points)',g:'Point',src:'Ramsar Sites Information Service; WDPA id where known',lic:'Points only. The official boundaries come from WDPA, whose terms do not allow redistribution; get them from protectedplanet.net.',
   get:async()=>F.filter(f=>f.c===6&&f.la!=null).map(f=>({g:ptOf(f),a:clean({id:f.i,name:f.n,state:f.s,area_ha:f.a||f.ar||'',wdpa_id:f.w||'',protected_planet:f.w?'https://www.protectedplanet.net/'+f.w:'',verification_level:f.v,sources:(f.src||[]).join(' | ')})}))},
- {k:'flood_gauges',n:'Flood-watch gauges',g:'Point',src:'GloFAS v4 (Copernicus EMS) model points used by the atlas flood watch',lic:'CC BY 4.0',
-  get:async()=>F.filter(f=>f.c===8&&f.la!=null).map(f=>({g:ptOf(f),a:clean({id:f.i,name:f.n,river:f.river,state:f.s,source:'GloFAS v4 via Open-Meteo Flood API'})}))},
+ {k:'flood_gauges',n:'Flood-watch gauges',g:'Point',src:'GloFAS (Copernicus EMS) model points used by the atlas flood watch',lic:'CC BY 4.0',
+  get:async()=>F.filter(f=>f.c===8&&f.la!=null).map(f=>({g:ptOf(f),a:clean({id:f.i,name:f.n,river:f.river,state:f.s,source:'GloFAS via Open-Meteo Flood API'})}))},
  {k:'rbda_headquarters',n:'River Basin Development Authority headquarters',g:'Point',src:'River Basin Development Authorities Act (Cap. R9); Wikipedia',lic:'Public information',
   get:async()=>F.filter(f=>f.c===10&&f.la!=null).map(f=>({g:ptOf(f),a:clean({id:f.i,name:f.n,headquarters:f.hq,notes:f.notes,source:(f.src||[]).join(' | ')})}))},
  {k:'river_basins',n:'River basins (HydroBASINS level 4, clipped to Nigeria)',g:'Poly',src:'HydroBASINS level 4 (Lehner & Grill 2013); names assigned by the atlas',lic:'Free to use with attribution (HydroSHEDS licence).',

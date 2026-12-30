@@ -173,7 +173,8 @@ gauges_out = []
 for f in sorted((ROOT / "water-atlas" / "archive" / "river_flow").glob("*.csv")):
     gid = f.stem
     if gid not in GA: continue
-    rows = [(r["date"], float(r["discharge_m3s"])) for r in csv.DictReader(f.open()) if r.get("discharge_m3s") not in (None, "")]
+    rows = [(r["date"], float(r["discharge_m3s"])) for r in csv.DictReader(f.open()) if r.get("discharge_m3s") not in (None, "")
+            and r.get("model_version", "4.0") == "4.0"]   # one model version only
     if len(rows) < 3650: continue
     dates = [r[0] for r in rows]; q = [max(0.0, r[1]) for r in rows]
     b = lyne_hollick(q)

@@ -19,6 +19,9 @@ Files are only rewritten when their content changes.
 """
 import csv, io, sys, json, gzip, hashlib, pathlib, datetime
 
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import water_atlas_gauges as W
+
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 DATA = ROOT / "water-atlas" / "data"
 ARC = ROOT / "water-atlas" / "archive"
@@ -114,19 +117,25 @@ def river_flow(raw):
     idx = []
     for g in gs:
         q = g.get("q") or []; t0 = datetime.date.fromisoformat(g["t0"])
-        rows = [(t0 + datetime.timedelta(days=i)).isoformat() + "," + ("" if v is None else f"{v:g}") for i, v in enumerate(q)]
-        while rows and rows[-1].endswith(","): rows.pop()          # trailing days without a value
-        while rows and rows[0].endswith(","): rows.pop(0)          # leading days before the record starts
-        if not rows: continue
+        new = [((t0 + datetime.timedelta(days=i)).isoformat(), v) for i, v in enumerate(q)]
+        while new and new[-1][1] is None: new.pop()                # trailing days without a value
+        while new and new[0][1] is None: new.pop(0)                # leading days before the record starts
+        if not new: continue
         fn = f"river_flow/{g['id']}.csv"
-        # keep earlier years added by the GloFAS backfill (water_atlas_glofas_backfill.py), which Open-Meteo does not serve
-        old = [r for r in read_csv(ARC / fn) if r.get("date", "") < rows[0][:10]]
-        rows = [f"{r['date']},{r['discharge_m3s']}" for r in old] + rows
-        write_if_changed(ARC / fn, "date,discharge_m3s\n" + "\n".join(rows) + "\n")
+        # The version 4 record is finished and is never rewritten, even if Open-Meteo later replaces its history with
+        # version 5. Only days from the switch onwards are added or updated, and they are labelled version 5.
+        rows = [r for r in W.read_rows(g["id"]) if r[2] == "4.0"]
+        if not rows: rows = [(d, v, "4.0") for d, v in new if d < W.V5_FROM]
+        keep = {d: (d, v, m) for d, v, m in W.read_rows(g["id"]) if m == "5.0"}
+        keep.update({d: (d, v, "5.0") for d, v in new if d >= W.V5_FROM and v is not None})
+        rows += [keep[d] for d in sorted(keep)]
+        write_if_changed(ARC / fn, W.csv_lines(rows))
         idx.append({"gauge_id": g["id"], "river": g.get("river"), "place": g.get("place"), "lat": g.get("la"), "lon": g.get("lo"),
-                    "model_cell_lat": g.get("sla"), "model_cell_lon": g.get("slo"), "first_date": rows[0][:10], "last_date": rows[-1][:10],
+                    "model_cell_lat": g.get("sla"), "model_cell_lon": g.get("slo"), "first_date": rows[0][0], "last_date": rows[-1][0],
                     "days": len(rows), "file": fn})
-    write_if_changed(ARC / "river_flow" / "gauges.csv", csv_text(F_GAUGES, idx))
+    got = {r["gauge_id"] for r in idx}                              # a gauge whose download failed keeps its last entry
+    idx += [r for r in read_csv(ARC / "river_flow" / "gauges.csv") if r["gauge_id"] not in got]
+    write_if_changed(ARC / "river_flow" / "gauges.csv", csv_text(F_GAUGES, sorted(idx, key=lambda r: r["gauge_id"])))
 
 # ---------------------------------------------------------------- monthly snapshots of the live files
 def snapshot():
@@ -143,10 +152,10 @@ def snapshot():
 CC = "CC BY 4.0"
 CAT = [
  ("river_flow", "Daily river flow at the flood-watch gauges",
-  "Modelled daily river discharge (m³/s) at each of the atlas's flood-watch gauges, from the start of the record to yesterday, from the GloFAS v4 reanalysis and recent forecast runs. One CSV per gauge; gauges.csv lists the rivers, places, coordinates and the model grid cell used.",
-  "river_flow/gauges.csv", "GloFAS v4, Copernicus Emergency Management Service, via the Open-Meteo Flood API", CC, "Weekly",
-  [("date", "Day (UTC)"), ("discharge_m3s", "Modelled mean daily river discharge, cubic metres per second")],
-  "GloFAS is a global model at about 5 km resolution: good for large rivers and seasonal patterns, weak for small streams, urban drainage and dam releases. It is not a measured gauge record."),
+  "Modelled daily river discharge (m³/s) at each of the atlas's flood-watch gauges, from the start of the record to yesterday, from GloFAS version 4 up to 9 December 2026 and version 5 from 10 December 2026. One CSV per gauge; gauges.csv lists the rivers, places, coordinates and the model grid cell used.",
+  "river_flow/gauges.csv", "GloFAS v4 and v5, Copernicus Emergency Management Service, via the Open-Meteo Flood API", CC, "Weekly",
+  [("date", "Day (UTC)"), ("discharge_m3s", "Modelled mean daily river discharge, cubic metres per second"), ("model_version", "GloFAS version that produced the value: 4.0 or 5.0")],
+  "Do not compare or join version 4 and version 5 values: the change of model on 10 December 2026 makes flows jump at most gauges. GloFAS is a global model at about 5 km resolution: good for large rivers and seasonal patterns, weak for small streams, urban drainage and dam releases. It is not a measured gauge record."),
  ("flood_alerts_glofas.csv", "GloFAS flood alerts at reporting points, daily",
   "The official GloFAS flood-alert status of every reporting point in and around Nigeria, recorded once a day: alert level, the probability of exceeding the 2-, 5- and 20-year flood, onset and expected peak.",
   "flood_alerts_glofas.csv", "GloFAS, Copernicus Emergency Management Service", "Copernicus licence; free with attribution", "Daily",
@@ -191,7 +200,7 @@ def catalogue():
             if gs: item["first"], item["last"] = min(g["first_date"] for g in gs), max(g["last_date"] for g in gs)
             if item.get("first") and item["first"] < "1997":
                 item["description"] += " Years before 1997 come from the GloFAS v4 consolidated reanalysis in the CEMS Early Warning Data Store, at the same model cell; later years come through the Open-Meteo Flood API."
-                item["source"] = "GloFAS v4, Copernicus Emergency Management Service, via the CEMS Early Warning Data Store (before 1997) and the Open-Meteo Flood API"
+                item["source"] = "GloFAS v4 and v5, Copernicus Emergency Management Service, via the CEMS Early Warning Data Store (before 1997) and the Open-Meteo Flood API"
             item["rows"] = sum(int(g["days"]) for g in gs); item["bytes"] = sum((ARC / g["file"]).stat().st_size for g in gs if (ARC / g["file"]).exists())
         out.append(item)
     snaps = []

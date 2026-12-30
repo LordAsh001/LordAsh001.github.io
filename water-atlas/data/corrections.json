@@ -1,0 +1,120 @@
+{
+ "_note": "Hand-checked corrections to source data, applied by .github/scripts/water_atlas_corrections.py after every rebuild. Each entry says what was wrong and why it was changed.",
+ "checked": "2026-12-30",
+ "state": {
+  "gauge-niger-onitsha": {
+   "s": "Anambra",
+   "why": "Onitsha is in Anambra State. The model cell sits on the Delta side of the river."
+  },
+  "gauge-niger-baro": {
+   "s": "Niger",
+   "why": "Baro is in Niger State. The model cell sits on the Kogi side of the river."
+  }
+ },
+ "glofas_station_state": {
+  "6,922": "Anambra",
+  "7,443": "Niger"
+ },
+ "states_add": {
+  "riv-kaduna": {
+   "add": [
+    "Kaduna",
+    "Plateau"
+   ],
+   "why": "The mapped line covers only the lower river. The river rises on the Jos Plateau and passes Kaduna city."
+  },
+  "riv-zamfara": {
+   "add": [
+    "Kebbi"
+   ],
+   "why": "The river joins the Sokoto River in Kebbi State."
+  },
+  "riv-orashi": {
+   "add": [
+    "Imo"
+   ],
+   "why": "The river rises at Dikenafai, Imo State."
+  },
+  "riv-osun": {
+   "add": [
+    "Ekiti",
+    "Ogun"
+   ],
+   "why": "The river rises in Ekiti State and crosses Ogun State."
+  }
+ },
+ "wrong_article": {
+  "riv-kano": "The linked Wikipedia article described the Kano River in Japan.",
+  "riv-osse": "The linked Wikipedia article described the Osse River in France.",
+  "riv-pai": "The linked Wikipedia article described the Pai River in Thailand."
+ },
+ "merge": {
+  "w127413840": {
+   "into": "g6611",
+   "alt": "Erelu Dam",
+   "why": "Erelu Dam is the dam on the Awon River that supplies Oyo town.",
+   "src": "https://ijog.geologi.esdm.go.id/index.php/IJOG/article/view/659/340"
+  },
+  "w127618392": {
+   "into": "g5166",
+   "alt": "Kusalla (Kusala) Dam",
+   "why": "Kusalla reservoir is in Karaye LGA, at the same place as Karaye Dam.",
+   "src": "https://kubanni.abu.edu.ng/handle/123456789/8113"
+  },
+  "w128582482": {
+   "into": "g5180",
+   "alt": "Galma Dam",
+   "why": "Zaria Dam is the dam on the Galma River at Zaria, at the same place.",
+   "src": "https://www.fao.org/aquastat/en/databases/dams"
+  },
+  "g40407": {
+   "into": "xzungeru",
+   "alt": null,
+   "why": "The unnamed satellite record is at the same place as Zungeru Dam."
+  }
+ },
+ "note": {
+  "g1968": "Wikidata also lists an “Owala dam” about 400 m away. It may be the same dam. No source was found that settles it, so both records are kept.",
+  "w127984677": "This may be the same dam as Erinle Dam, about 400 m away. No source was found that settles it, so both records are kept."
+ },
+ "area": {
+  "g5201": {
+   "km2": 39,
+   "why": "Global Dam Watch maps only 2.4 km² of water, which cannot hold 340 million m³ behind a 32 m dam. The area used here is from FAO AQUASTAT."
+  },
+  "g6594": {
+   "km2": 9.4,
+   "why": "Global Dam Watch maps only 0.9 km² of water, which cannot hold 75 million m³ behind a 17 m dam. The area used here is from FAO AQUASTAT."
+  },
+  "g6588": {
+   "km2": 2.145,
+   "why": "Global Dam Watch maps only 0.2 km² of water, which cannot hold 6.8 million m³ behind a 11 m dam. The area used here is from FAO AQUASTAT."
+  },
+  "g6596": {
+   "km2": 4.5,
+   "why": "Global Dam Watch maps only 0.4 km² of water, which cannot hold 21 million m³ behind a 23 m dam. The area used here is from FAO AQUASTAT."
+  },
+  "g6602": {
+   "km2": 5,
+   "why": "Global Dam Watch maps only 0.8 km² of water, which cannot hold 30 million m³ behind a 35 m dam. The area used here is from FAO AQUASTAT."
+  }
+ },
+ "capacity": {
+  "g5196": {
+   "v": 5,
+   "by": "FAO AQUASTAT dams database",
+   "u": "https://www.fao.org/aquastat/en/databases/dams",
+   "why": "Global Dam Watch gives 16 million m³, which would need water deeper than the 9 m dam. The capacity used here is from FAO AQUASTAT."
+  },
+  "g7670": {
+   "v": 112,
+   "by": "Chad Basin Development Authority, quoted by News Agency of Nigeria, 2023",
+   "u": "https://nannews.ng/goronyo-commends-rehabilitation-drive-to-restore-collapsed-alau-dam/",
+   "why": "Global Dam Watch gives 254.5 million m³, a figure modelled from reservoir area. The capacity used here is the operator’s figure."
+  }
+ },
+ "shared_point_ok": [
+  "Akure",
+  "Usama"
+ ]
+}

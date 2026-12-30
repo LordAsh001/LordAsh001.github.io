@@ -438,44 +438,15 @@ if ne_l is not None:
             if pc: LAKES.append({"n": "Lake Chad (open water, Natural Earth)", "t": "Lake", "g": pc})
 
 # ---------------------------------------------------------------- 7. flood-watch gauges
-GAUGES_OUT = []
-gg = raw("glofas_gauges.json")
-if gg:
-    for g in gg:
-        q = [x for x in g["q"]]
-        t0 = datetime.date.fromisoformat(g["t0"])
-        doy = {}
-        ann = {}
-        for i, v in enumerate(q):
-            if v is None: continue
-            d = t0 + datetime.timedelta(days=i)
-            if 1991 <= d.year <= 2020:
-                k = min(d.timetuple().tm_yday, 365)
-                doy.setdefault(k, []).append(v)
-            ann.setdefault(d.year, (0, None))
-            if v > ann[d.year][0]: ann[d.year] = (v, d.isoformat())
-        def pct(vals, p):
-            vals = sorted(vals); k = (len(vals) - 1) * p; f0 = math.floor(k); c0 = math.ceil(k)
-            return vals[f0] if f0 == c0 else vals[f0] + (vals[c0] - vals[f0]) * (k - f0)
-        clim = {"p50": [], "p90": [], "max": []}
-        for k in range(1, 366):
-            win = []
-            for j in range(k - 7, k + 8):
-                win += doy.get((j - 1) % 365 + 1, [])
-            if not win: clim["p50"].append(None); clim["p90"].append(None); clim["max"].append(None); continue
-            clim["p50"].append(round(pct(win, .5))); clim["p90"].append(round(pct(win, .9))); clim["max"].append(round(max(win)))
-        this_year = datetime.date.today().year
-        annual = [[y, round(v), dt] for y, (v, dt) in sorted(ann.items()) if y < this_year and dt]
-        rec = max(annual, key=lambda a: a[1]) if annual else None
-        mean = round(statistics.mean([v for v in q if v is not None]))
-        GAUGES_OUT.append({"id": g["id"], "river": g["river"], "place": g["place"], "la": g["sla"], "lo": g["slo"], "clim": clim,
-                           "annual": annual, "record": rec, "mean": mean})
-        if mean < 5:
-            print("dropping gauge with no modelled channel:", g["id"]); GAUGES_OUT.pop(); continue
-        add({"i": "gauge-" + g["id"], "n": f"{g['river']} {g['place']}" if g["place"][:1].islower() else f"{g['river']} at {g['place']}", "c": 8, "la": r4(g["sla"]), "lo": r4(g["slo"]), "q": "glofas",
-             "gauge": g["id"], "river": g["river"], "qmean": mean, "rec": rec, "src": [], "v": "B"})
-elif PREV.get("gauges"):
-    GAUGES_OUT = None  # keep previous gauges.json
+# Built from the river-flow archive (updated just before this script runs), so a failed download never drops a gauge
+# and GloFAS v4 and v5 values are never mixed. See water_atlas_gauges.py.
+import water_atlas_corrections as FIX
+GA = {}
+F += [dict(f) for f in PREV.get("f", []) if f.get("c") == 8]
+for f in F:
+    if f["c"] == 8: [f.pop(k, None) for k in ("s", "bn", "fixed")]
+FIX.gauges(F, GA)
+BYID.update({f["i"]: f for f in F if f["c"] == 8})
 
 # ---------------------------------------------------------------- 8. River Basin Development Authorities (HQ points)
 for r in CUR["rbdas"]:
@@ -692,7 +663,10 @@ atlas = {"meta": meta, "cats": CATS, "f": F, "st": [{"n": s["n"], "c": s["c"], "
          "gw": CUR["groundwater"], "gw_src": CUR["groundwater_source"], "gw_facts": CUR["groundwater_facts"], "ag": CUR["agencies"],
          "dhs": DHS, "wb": WB, "wp": WP, "fl": FL, "ev": EV or PREV.get("ev"), "wiki": {k: v for k, v in EXTRA.items() if v} or PREV.get("wiki"),
          "rain": RAIN, "sdg": SDG, "ww": WW,
-         "gauges": [{k: g[k] for k in ("id", "river", "place", "la", "lo", "mean", "record")} for g in GAUGES_OUT] if GAUGES_OUT else PREV.get("gauges")}
+         "gauges": GA["gauges"]}
+# hand-checked corrections to source data (water-atlas/data/corrections.json)
+atlas["moved"] = FIX.apply(F)
+F.sort(key=lambda f: (f["c"], f["n"]))
 # ---------------------------------------------------------------- repair invalid polygons (needed for clean GIS exports)
 import shapely as _shp
 def _valid_mp(c):
@@ -717,7 +691,6 @@ for _f in atlas["f"]:
 for _k in ("lakes", "bas"):
     for _x in (atlas.get(_k) or []): _x["g"] = _valid_mp(_x["g"]) or _x["g"]
 (OUT / "atlas.json").write_text(json.dumps(atlas, separators=(",", ":"), ensure_ascii=False))
-if GAUGES_OUT: (OUT / "gauges.json").write_text(json.dumps({"refreshed": TODAY, "base": "1991–2020", "g": GAUGES_OUT}, separators=(",", ":")))
 if WPTS: (OUT / "waterpoints.json").write_text(json.dumps(WPTS, separators=(",", ":")))
 if FLOOD_LGA: (OUT / "flood_lga.json").write_text(json.dumps({"src": FL["src"], "f": FLOOD_LGA}, separators=(",", ":"), ensure_ascii=False))
 for p in OUT.glob("*.json"): print(p.name, round(p.stat().st_size / 1024), "KB")

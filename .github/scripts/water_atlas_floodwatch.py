@@ -154,6 +154,9 @@ def num(s):
     m = re.search(r"-?\d[\d,]*\.?\d*", s or "")
     return float(m.group(0).replace(",", "")) if m else None
 
+try: STATION_STATE = json.loads((ROOT / "water-atlas" / "data" / "corrections.json").read_text(encoding="utf-8"))["glofas_station_state"]
+except Exception: STATION_STATE = {}
+
 def glofas_points(prev):
     t = glofas_latest_time(); log("GloFAS forecast time", t)
     blobs = glofas_station_positions(t); log("GloFAS point symbols found:", len(blobs))
@@ -167,7 +170,7 @@ def glofas_points(prev):
             pk = next((k for k in f if k.startswith("Peak")), None)
             pts[sid] = {"id": sid, "n": o.get("Station Name"), "river": o.get("River"), "basin": o.get("Basin"), "country": o.get("Country"),
                         "lo": lo_, "la": lat if la_ is None else la_, "area": num(o.get("LISFLOOD Drainage Area [km2]")),
-                        "st": state_of(lo_, la_) if o.get("Country") == "Nigeria" else None,
+                        "st": (STATION_STATE.get(sid) or state_of(lo_, la_)) if o.get("Country") == "Nigeria" else None,
                         "p2": probs[0] if len(probs) > 0 else None, "p5": probs[1] if len(probs) > 1 else None, "p20": probs[2] if len(probs) > 2 else None,
                         "alert": f.get("Alert level"), "step": f.get(next((k for k in f if "probability step" in k), ""), None),
                         "tend": (lambda t: "rising" if "up" in t else "falling" if "down" in t else "steady" if ("stable" in t or "flat" in t or "equal" in t) else None)((f.get("Discharge tendency") or "").lower()), "peak": f.get(pk) if pk else None, "fdate": f.get("Forecast Date")}
@@ -178,6 +181,9 @@ def glofas_points(prev):
 # ------------------------------------------------------------- GEOGLOWS (ECMWF) river forecasts
 GG_FEED = "https://livefeeds3.arcgis.com/arcgis/rest/services/GEOGLOWS/GlobalWaterModel_Medium/MapServer/0/query"
 GG_API = "https://geoglows.ecmwf.int/api/v2"
+
+# reaches fixed by hand where the largest river nearby is the wrong one (at Otuocha that is the Niger, not the Anambra)
+GG_FIXED = {"anambra-otuocha": 140432280}
 
 def gg_comid(lon, lat):
     j = http(GG_FEED, {"f": "json", "geometry": f"{lon},{lat}", "geometryType": "esriGeometryPoint", "inSR": 4326, "distance": 6000,
@@ -190,7 +196,7 @@ def geoglows(prev):
     old = (prev.get("geoglows") or {}).get("gauges") or {}
     out = {}; gen = None
     for g in GAUGES:
-        key = g.get("gauge"); comid = (old.get(key) or {}).get("comid")
+        key = g.get("gauge"); comid = GG_FIXED.get(key) or (old.get(key) or {}).get("comid")
         try:
             if not comid: comid = gg_comid(g["lo"], g["la"])
             if not comid: continue
@@ -211,7 +217,7 @@ def geoglows(prev):
                         "hi": [round(v[2], 1) for _, v in ds], "now": round(ds[0][1][0], 1), "peak": round(pk[1][0], 1), "peakDate": pk[0], "rp": rp}
         except Exception as e:
             log(f"GEOGLOWS {key}: {e!r}")
-            if key in old: out[key] = old[key]
+            if key in old and old[key].get("comid") == comid: out[key] = old[key]
         time.sleep(.2)
     # rivers in Nigeria forecast above a return-period flow
     reaches = []; counts = collections.Counter()

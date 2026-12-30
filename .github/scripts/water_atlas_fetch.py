@@ -316,12 +316,20 @@ GAUGES = [
 ]
 FLOOD = "https://flood-api.open-meteo.com/v1/flood"
 
+def pinned_cells():
+    """Model cells already used in the archive. A gauge must keep its cell, or its record would jump."""
+    import csv
+    p = pathlib.Path(__file__).resolve().parents[2] / "water-atlas" / "archive" / "river_flow" / "gauges.csv"
+    if not p.exists(): return {}
+    return {r["gauge_id"]: (float(r["model_cell_lat"]), float(r["model_cell_lon"])) for r in csv.DictReader(p.open(encoding="utf-8"))}
+
 def gauges():
-    out = []
+    out = []; pinned = pinned_cells()
     end = (datetime.date.today() - datetime.timedelta(days=1)).isoformat()
     for gid, river, place, la, lo in GAUGES:
         try:
-            cand = [(round(la + dy, 3), round(lo + dx, 3)) for dy in (-0.05, 0, 0.05) for dx in (-0.05, 0, 0.05)]
+            if gid in pinned: cand = [pinned[gid]]
+            else: cand = [(round(la + dy, 3), round(lo + dx, 3)) for dy in (-0.05, 0, 0.05) for dx in (-0.05, 0, 0.05)]
             j = http(FLOOD, {"latitude": ",".join(str(c[0]) for c in cand), "longitude": ",".join(str(c[1]) for c in cand),
                              "daily": "river_discharge", "start_date": "2024-01-01", "end_date": "2024-12-31"})
             j = j if isinstance(j, list) else [j]
