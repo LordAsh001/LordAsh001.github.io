@@ -10,14 +10,15 @@ Run from the Actions tab: "Water atlas: GloFAS v5 normals". The data store can t
 each finished year is saved in water-atlas/archive/river_flow_v5/ and the next run carries on from there. The normals
 are only written when all 30 years are in and every check passes.
 """
-import os, sys, json, csv, pathlib, tempfile, zipfile, glob
+import os, sys, json, csv, time, pathlib, tempfile, zipfile, glob
 from concurrent.futures import ThreadPoolExecutor, as_completed
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import water_atlas_gauges as W, water_atlas_glofas_backfill as B
 
 Y0, Y1 = 1991, 2020
 OUT = W.ROOT / "water-atlas" / "archive" / "river_flow_v5"
-AT_ONCE = 4                                 # requests waiting in the data store queue at the same time
+AT_ONCE = 1                                 # the data store limits queued requests per user, so ask for one year at a time
+WAIT = 300                                  # seconds to wait when the data store says the queue is full
 
 def save(path, text):
     OUT.mkdir(parents=True, exist_ok=True); t = path.with_suffix(".part"); t.write_text(text, encoding="utf-8"); t.replace(path)
@@ -62,7 +63,12 @@ def main():
 
     todo = [y for y in range(Y0, Y1 + 1) if not (OUT / f"{y}.csv").exists()]
     B.log(f"{Y1 - Y0 + 1 - len(todo)} years already saved, {len(todo)} to download")
-    get = lambda y: fetch5(new_client(), y, f"{tmp}/v5_{y}.nc")
+    def get(y):
+        while True:                                 # the job's own time limit ends this if the queue stays full
+            try: return fetch5(new_client(), y, f"{tmp}/v5_{y}.nc")
+            except Exception as e:
+                if "queued request" not in str(e).lower(): raise
+                B.log(f"{y}: the data store queue is full, waiting"); time.sleep(WAIT)
     failed = []
     with ThreadPoolExecutor(AT_ONCE) as ex:
         jobs = {ex.submit(get, y): y for y in todo}
