@@ -1,5 +1,5 @@
 name: "Water atlas: GloFAS v5 normals"
-# Run once by hand. Works out 1991-2020 normals from GloFAS version 5 and turns the flood watch status labels back on.
+# Run by hand until it says "normals written". Each run saves finished years and the next one carries on. Works out 1991-2020 normals from GloFAS version 5 and turns the flood watch status labels back on.
 on:
   workflow_dispatch:
 
@@ -21,12 +21,17 @@ jobs:
       - name: Work out version 5 normals
         env:
           EWDS_API_KEY: ${{ secrets.EWDS_API_KEY }}
-        run: python3 .github/scripts/water_atlas_glofas5_normals.py
-      - name: Commit
         run: |
-          if [ -z "$(git status --porcelain water-atlas/data)" ]; then echo "Nothing new."; exit 0; fi
+          code=0; timeout 320m python3 -u .github/scripts/water_atlas_glofas5_normals.py || code=$?
+          if [ $code -eq 124 ]; then echo "Out of time. Finished years are saved; run the job again."; exit 0; fi
+          exit $code
+      - name: Commit
+        if: always()
+        run: |
+          if [ -z "$(git status --porcelain water-atlas/data water-atlas/archive/river_flow_v5)" ]; then echo "Nothing new."; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add water-atlas/data/gauges.json
+          [ -d water-atlas/archive/river_flow_v5 ] && git add water-atlas/archive/river_flow_v5/*.csv water-atlas/archive/river_flow_v5/cells.json
           git commit -m "Water atlas: GloFAS v5 normals"
           for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
