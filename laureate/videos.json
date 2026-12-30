@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-30",
  "items": {
   "chevening": [
    {
@@ -7,12 +7,6 @@
     "t": "How I Got the Chevening Scholarship | Application Process PART 1 🇬🇧 | Resham Fatma",
     "by": "Resham Fatma",
     "date": "2026-08-08"
-   },
-   {
-    "id": "0mroaQEbTv4",
-    "t": "Study in the UK for FREE | Chevening Scholarship 2027",
-    "by": "TheGreaterYOU ®",
-    "date": "2026-08-02"
    },
    {
     "id": "gDk3t5G_5OM",
@@ -25,32 +19,38 @@
     "t": "Why Most People Don’t Win the Chevening Scholarship (And What Winners Do Differently) #chevening",
     "by": "ABIGAIL AYUMA ",
     "date": "2026-08-04"
+   },
+   {
+    "id": "0mroaQEbTv4",
+    "t": "Study in the UK for FREE | Chevening Scholarship 2027",
+    "by": "TheGreaterYOU ®",
+    "date": "2026-08-02"
    }
   ],
   "csc-masters": [
    {
-    "id": "9LGn6OeUjWg",
-    "t": "Commonwealth Master’s scholarships for the 2027/28 step by step to Apply Deadline 20 October 2026",
-    "by": "Scholarship Success Stories",
-    "date": "2026-09-08"
-   },
-   {
-    "id": "RMNyOUoFtMM",
-    "t": "Apply for the Commonwealth Master’s Scholarship 2027 | Step-by-Step Guide",
-    "by": "Brimsom Scholarship Analyst",
-    "date": "2026-09-24"
-   },
-   {
-    "id": "ykQuvxjAE6o",
-    "t": "Scholarships Hub: Workshop on Commonwealth Master's Scholarship",
-    "by": "Project EduAccess",
-    "date": "2026-09-20"
+    "id": "-tkpAF3VSqE",
+    "t": "Don't Apply for Commonwealth Scholarship 2027 Until You Watch This! COMMONWEALTH SCHOLARSHIP GUIDE",
+    "by": "ScholarshipTab",
+    "date": "2026-08-22"
    },
    {
     "id": "F2VkLmoLZuw",
     "t": "How to Apply for the Commonwealth Master’s Scholarship 2027/2028 | Step-by-Step Guide",
     "by": "ScholarshipTab",
     "date": "2026-09-16"
+   },
+   {
+    "id": "YWW6kGvQ9iQ",
+    "t": "Commonwealth Masters Scholarship Application & Essay Guide",
+    "by": "ScholarshipTab",
+    "date": "2026-09-08"
+   },
+   {
+    "id": "fljNUWHVe0U",
+    "t": "Commonwealth Scholarship Explained | Learn how to prepare",
+    "by": "ScholarshipTab",
+    "date": "2026-09-07"
    }
   ],
   "csc-phd": [
@@ -87,48 +87,48 @@
     "date": "2026-09-12"
    },
    {
-    "id": "r4CrFGu51E4",
-    "t": "Gates Cambridge Scholarship UK 2027 | Fully Funded Masters, MPhil & PhD at Cambridge UK | Apply Now",
-    "by": "Full Scholarships",
-    "date": "2026-09-16"
-   },
-   {
     "id": "1itanUWfHbg",
     "t": "Gates Cambridge Scholarship 2027 UK | Fully Funded | Complete Details + How to Apply",
     "by": "EDUCATIONAL MATRIX",
     "date": "2026-09-26"
    },
    {
-    "id": "-yuw57o_oBs",
-    "t": "Scholarships Hub: Workshop on Gates Cambridge Scholarship",
-    "by": "Project EduAccess",
-    "date": "2026-11-15"
+    "id": "wrOK5n1mU_U",
+    "t": "Applying for Gates Cambridge: What does improving the lives of others mean?",
+    "by": "GatesCambridge",
+    "date": "2026-09-01"
+   },
+   {
+    "id": "uAHCvQsXIoE",
+    "t": "Gates Scholarships 2027 Process at Cambridge University (Step by Step)",
+    "by": "Scholarships",
+    "date": "2026-08-26"
    }
   ],
   "knight": [
+   {
+    "id": "3idWDa2m9BQ",
+    "t": "Knight-Hennessy Scholarship 2027: How to Study at Stanford Fully Funded",
+    "by": "Dr Sylvie Watikum ",
+    "date": "2026-08-23"
+   },
+   {
+    "id": "AZwfbxPxHdc",
+    "t": "Stanford Scholarship 2027 — Last Date to Apply (Knight-Hennessy Scholars)",
+    "by": "Career Compass",
+    "date": "2026-10-01"
+   },
+   {
+    "id": "gqiVP9qgWz0",
+    "t": "How to Apply for Stanford University Knight Hennessy Scholarship 2027 Fully Funded USA Scholarships",
+    "by": "Travel Destination ",
+    "date": "2026-08-14"
+   },
    {
     "id": "h6t_lEjSeXU",
     "t": "Study at Stanford for FREE? Knight-Hennessy Scholarship 2026 Explained | Study Abroad",
     "by": "upGrad Study Abroad",
     "date": "2026-09-08"
-   },
-   {
-    "id": "btcYVXti_RA",
-    "t": "Knight-Hennessy Scholars 2027 | Fully Funded Stanford Graduate Study | Deadline 6 Oct",
-    "by": "Scholarship Clarity Lab",
-    "date": "2026-08-31"
-   },
-   {
-    "id": "LrKXXCS0sHI",
-    "t": "Fully Funded Knight-Hennessy Scholars Program at Stanford University, USA | 2026",
-    "by": "Career Pulse",
-    "date": "2026-09-15"
-   },
-   {
-    "id": "YDCw2V86rMo",
-    "t": "Graduate Info Session -  Knight-Hennessy Scholars, Stanford University",
-    "by": "U.S. Mission Botswana",
-    "date": "2026-09-29"
    }
   ],
   "clarendon": [
@@ -139,16 +139,16 @@
     "date": "2026-09-03"
    },
    {
-    "id": "cyyr2vNv4vQ",
-    "t": "How to Apply for the Clarendon Scholarship 2026/2027 ||",
-    "by": "Emmanuella Osarodion ",
-    "date": "2026-10-06"
-   },
-   {
     "id": "uu4_GgAmLS4",
     "t": "Oxford Clarendon Scholarship 2027: Everything You Need to Know",
     "by": "DETECTINFO",
     "date": "2026-10-05"
+   },
+   {
+    "id": "cyyr2vNv4vQ",
+    "t": "How to Apply for the Clarendon Scholarship 2026/2027 ||",
+    "by": "Emmanuella Osarodion ",
+    "date": "2026-10-06"
    },
    {
     "id": "Y_6MqT40eMI",
@@ -159,16 +159,10 @@
   ],
   "weidenfeld": [
    {
-    "id": "x9bjGbQgJy8",
-    "t": "Weidenfeld-Hoffmann Scholarship 2027–2028 | Fully Funded Oxford University Scholarship | UK",
-    "by": " Scholarship Details ",
-    "date": "2026-12-14"
-   },
-   {
-    "id": "Slie20HCbtM",
-    "t": "Weidenfeld-Hoffmann Scholarship 2027: Fully Funded Master's at Oxford #shorts",
-    "by": "Sahil Guides You",
-    "date": "2026-12-18"
+    "id": "VuaF8ln55po",
+    "t": "How to Apply to WHT - Applications Webinar for University of Oxford 2026",
+    "by": "The Weidenfeld-Hoffmann Trust",
+    "date": "2026-11-22"
    },
    {
     "id": "feC2KL7NnzE",
@@ -177,10 +171,16 @@
     "date": "2026-12-15"
    },
    {
-    "id": "cdueQ6G0SzM",
-    "t": "Oxford Fully Funded Scholarship 2027? 😱 Weidenfeld-Hoffmann Scholarship Explained!",
-    "by": "Fun hub ",
-    "date": "2026-08-17"
+    "id": "-Kq1avSiNqI",
+    "t": "Weidenfeld Hoffmann Scholarship 2026 #2026 #scholarshipsforstudents #scholarship #oxford",
+    "by": "TN Career IND",
+    "date": "2026-09-09"
+   },
+   {
+    "id": "x9bjGbQgJy8",
+    "t": "Weidenfeld-Hoffmann Scholarship 2027–2028 | Fully Funded Oxford University Scholarship | UK",
+    "by": " Scholarship Details ",
+    "date": "2026-12-14"
    }
   ],
   "rhodes-wa": [
@@ -217,16 +217,16 @@
     "date": "2026-09-09"
    },
    {
-    "id": "B2X8TvE8tHc",
-    "t": "Sharon Adesola David - Schwarzman Scholars Introduction Video",
-    "by": "Sharon Adesola",
-    "date": "2026-09-01"
-   },
-   {
     "id": "G59E9UkcRoI",
     "t": "Arghya Mondal - Schwarzman Scholar Introduction Video",
     "by": "Arghya Mondal",
     "date": "2026-09-06"
+   },
+   {
+    "id": "B2X8TvE8tHc",
+    "t": "Sharon Adesola David - Schwarzman Scholars Introduction Video",
+    "by": "Sharon Adesola",
+    "date": "2026-09-01"
    },
    {
     "id": "OhnNpyANWQs",
@@ -315,28 +315,28 @@
   ],
   "kth": [
    {
+    "id": "q87cxIX9UK8",
+    "t": "KTH Scholarship| 100% Tuition Fee Waiver | Sweden Master's Scholarship, Eligibility & Deadline",
+    "by": "Prolific - Study Abroad and Scholarship Mentor",
+    "date": "2026-12-30"
+   },
+   {
     "id": "3zDdo2Zx63c",
     "t": "How to Apply for KTH Scholarship in Sweden 2027 | Full Tuition Fee for Master's Degree | Apply Free",
     "by": "Full Scholarships",
     "date": "2026-12-06"
    },
    {
-    "id": "Lv5OIcOWqsQ",
-    "t": "Study in Sweden for FREE | KTH Scholarships 2027–2028 🎓",
-    "by": "Cloochey Foundation",
-    "date": "2026-12-21"
+    "id": "nU3bhUT7RO8",
+    "t": "How to Apply for KTH Scholarship 2027 | Tuition Fee Waiver",
+    "by": "Full Scholarships",
+    "date": "2026-12-27"
    },
    {
-    "id": "QiKUFyUAY7Y",
-    "t": "KTH Scholarship 2027 in Sweden 🇸🇪 | Full Coverage Master's Scholarships",
-    "by": "Fund Your Study ",
-    "date": "2026-12-10"
-   },
-   {
-    "id": "G4A4x3bfRfw",
-    "t": "KTH Scholarship 2027 🇸🇪 | Fully Funded Master’s Tuition in Sweden! #Shorts",
-    "by": "Intern With Ali ",
-    "date": "2026-12-17"
+    "id": "r-JTiiWcH6g",
+    "t": "KTH Sweden: poori tuition fee maaf 🇸🇪 last date 15 Jan #scholarships",
+    "by": "Sahil Guides You",
+    "date": "2026-12-29"
    }
   ],
   "delft": [
@@ -345,6 +345,12 @@
     "t": "Netherlands Fully Funded Scholarship 2027 🇳🇱 | TU Delft Scholarship for International Students",
     "by": "TheGreaterYOU ®",
     "date": "2026-08-25"
+   },
+   {
+    "id": "JBXnjCCQFO0",
+    "t": "Dutch TU Delft Scholarships 2027 Process",
+    "by": "Scholarships",
+    "date": "2026-09-24"
    },
    {
     "id": "pbWAhMlhPCU",
@@ -357,12 +363,6 @@
     "t": "Fully Funded Scholarship in the Netherlands 2027 | Study at TU Delft",
     "by": "Gift Ifunanya",
     "date": "2026-08-26"
-   },
-   {
-    "id": "MNnzOFEqZSA",
-    "t": "🎓🇳🇱 JUSTUS & LOUISE VAN EFFEN EXCELLENCE SCHOLARSHIP 2027 – NETHERLAND",
-    "by": "Visaslotpk",
-    "date": "2026-11-14"
    }
   ],
   "radboud": [
@@ -373,22 +373,22 @@
     "date": "2026-11-16"
    },
    {
+    "id": "PLvUvQ1dz50",
+    "t": "Dutch Radboud Scholarship 2027 Application Process Step by Step",
+    "by": "Scholarships",
+    "date": "2026-10-13"
+   },
+   {
     "id": "nck-JqzXni0",
     "t": "Radboud University Scholarship 2027–2028 🇳🇱 | €5,000 NL Scholarship | Study in Netherlands",
     "by": "Nexora IT Solutions",
     "date": "2026-10-24"
    },
    {
-    "id": "PLvUvQ1dz50",
-    "t": "Dutch Radboud Scholarship 2027 Application Process Step by Step",
-    "by": "Scholarships in 2027",
-    "date": "2026-10-13"
-   },
-   {
-    "id": "eLMvGpSicPA",
-    "t": "Radboud Scholarship Programme 2027 for Non-EEA Master's Students in the Netherla #Shorts",
-    "by": "ScholarshipsAds",
-    "date": "2026-10-02"
+    "id": "uQB1wCs-rqM",
+    "t": "Radboud Scholarship Programme 2027 in the Netherlands",
+    "by": "Scholar Hunt",
+    "date": "2026-12-26"
    }
   ],
   "eth": [
@@ -399,16 +399,16 @@
     "date": "2026-11-04"
    },
    {
-    "id": "VIVFOcGxJ18",
-    "t": "ETH Zurich ESOP Scholarship 2027 | Fully Funded Master’s Eligibility for Indian Students",
-    "by": "Beyond Borders with Prakash",
-    "date": "2026-11-08"
-   },
-   {
     "id": "5qO4UEZwWm8",
     "t": "ETH Zurich Scholarship 2027🇨🇭| Fully Funded Master’s in Switzerland | ESOP #study #scholarship #new ",
     "by": "Sibgah Nadeem",
     "date": "2026-11-16"
+   },
+   {
+    "id": "VIVFOcGxJ18",
+    "t": "ETH Zurich ESOP Scholarship 2027 | Fully Funded Master’s Eligibility for Indian Students",
+    "by": "Beyond Borders with Prakash",
+    "date": "2026-11-08"
    },
    {
     "id": "9b_nCBZunsQ",
@@ -425,10 +425,10 @@
     "date": "2026-12-04"
    },
    {
-    "id": "DthdFMY6b7Q",
-    "t": "France Eiffel Excellence Scholarship 2026–2027 | Master's and PhD | Up to €2,100/Month",
-    "by": "Scholarship Lab",
-    "date": "2026-11-09"
+    "id": "NHN4Rul-sGA",
+    "t": "How to go for the Eiffel Excellence Scholarship 🇫🇷 | Step-by-Step Process",
+    "by": "Future Scholar",
+    "date": "2026-10-17"
    },
    {
     "id": "r5j-CKxsaaA",
@@ -437,10 +437,10 @@
     "date": "2026-10-20"
    },
    {
-    "id": "NHN4Rul-sGA",
-    "t": "How to go for the Eiffel Excellence Scholarship 🇫🇷 | Step-by-Step Process",
-    "by": "Future Scholar",
-    "date": "2026-10-17"
+    "id": "DthdFMY6b7Q",
+    "t": "France Eiffel Excellence Scholarship 2026–2027 | Master's and PhD | Up to €2,100/Month",
+    "by": "Scholarship Lab",
+    "date": "2026-11-09"
    }
   ],
   "ubc-isp": [
@@ -463,24 +463,24 @@
     "date": "2026-09-03"
    },
    {
-    "id": "8lDJsF8bT2A",
-    "t": "How i got into UBC as an international student",
-    "by": "JASPINDER KAUR",
-    "date": "2026-09-03"
+    "id": "Q88W93ZNKR0",
+    "t": "UBC International Scholars 2027 — Big Awards to Study in Canada 🇨🇦 (Apply by Nov 15)",
+    "by": "Isaac Explains I Study Abroad & Immigration",
+    "date": "2026-10-12"
    }
   ],
   "reach-oxford": [
-   {
-    "id": "QNrGGClaZes",
-    "t": "🎓 REACH OXFORD SCHOLARSHIP 2027",
-    "by": "Cloochey Foundation",
-    "date": "2026-09-22"
-   },
    {
     "id": "vCJUZHWYfqM",
     "t": "Reach Oxford Scholarship 2027 | Fully Funded Oxford UG | Deadline 26 Jan 2027 | Guide",
     "by": "Scholarship Junction",
     "date": "2026-11-15"
+   },
+   {
+    "id": "QNrGGClaZes",
+    "t": "🎓 REACH OXFORD SCHOLARSHIP 2027",
+    "by": "Cloochey Foundation",
+    "date": "2026-09-22"
    },
    {
     "id": "FgTwPOZIqzY",
@@ -497,28 +497,28 @@
   ],
   "uopeople": [
    {
-    "id": "lfwQn9at3t4",
-    "t": "UoPeople Scholarships: How to Study for Free (2026) | University of the People Guide",
-    "by": "Career Radar",
-    "date": "2026-10-12"
-   },
-   {
-    "id": "ohJyEMkQeNE",
-    "t": "How I got a full scholarship and financial aid at University of the People",
-    "by": "قناة الحلول",
-    "date": "2026-08-22"
-   },
-   {
     "id": "aRhPf9KkvEM",
     "t": "How to Get a Full Scholarship at UoPeople? | University of the People Financial Aid 2026",
     "by": "UoPeople with Umar",
     "date": "2026-09-13"
    },
    {
-    "id": "SBnTeShPS1A",
-    "t": "UoPeople Reaches 271,000+ Students! Now the Largest U.S. University",
-    "by": "University of the People",
-    "date": "2026-09-10"
+    "id": "XeqvJnNa_DM",
+    "t": "UoPeople Entry Requirements 2026 | Who Can Apply to University of the People? 🎓",
+    "by": "UoPeople with Umar",
+    "date": "2026-09-11"
+   },
+   {
+    "id": "s4hgTR6I2hw",
+    "t": "How Does UoPeople Study Work? | University of the People Study Model Explained",
+    "by": "UoPeople with Umar",
+    "date": "2026-09-27"
+   },
+   {
+    "id": "4qQeJHty1Xs",
+    "t": "BSc COMPUTER SCIENCE AT UOPEOPLE | FIRST DAY EXPERIENCE ",
+    "by": "PEACE MODESTA",
+    "date": "2026-09-04"
    }
   ],
   "fulbright": [
@@ -557,7 +557,7 @@
    {
     "id": "5UcCVbFts10",
     "t": "USA Scholarships 2027 for Women at AAUW Application Process",
-    "by": "Scholarships in 2027",
+    "by": "Scholarships",
     "date": "2026-09-06"
    },
    {
@@ -575,28 +575,28 @@
   ],
   "mext": [
    {
-    "id": "-EJlfti7LCY",
-    "t": "MEXT Scholarship | How to Get MEXT Scholarship | Japanese Government Scholarship",
-    "by": "Futures Abroad",
-    "date": "2026-12-18"
-   },
-   {
-    "id": "0ForJ3ztL9c",
-    "t": "MEXT Scholarship: Study in Japan for FREE! | Eligibility, Benefits & Application Tips/MEXT/JLPT",
-    "by": "Japan Learning & Living ",
-    "date": "2026-10-12"
-   },
-   {
-    "id": "9C83zhOzWSM",
-    "t": "MEXT 2027: The Document Mistakes That Can Disqualify Your Applicants 🇯🇵",
-    "by": "Mansi Bhavsar",
-    "date": "2026-09-14"
-   },
-   {
     "id": "CpvHFYY6Whk",
     "t": "MEXT Scholarship 2028 🇯🇵  Complete Guide for Indian Students Fully Funded",
     "by": "Life of kittu kun",
     "date": "2026-10-16"
+   },
+   {
+    "id": "5lWoo6aRY9A",
+    "t": "Are You Eligible for the MEXT Scholarship 2027? Don't Apply Without Knowing | Monbukagakusho Scho...",
+    "by": "AlgoBangla29",
+    "date": "2026-11-10"
+   },
+   {
+    "id": "ja7-pxheoPo",
+    "t": "Japan MEXT University Track Scholarship 2027  | Complete Application Guide",
+    "by": "Dr. Ihtesham",
+    "date": "2026-08-09"
+   },
+   {
+    "id": "JbRE2aIpAZw",
+    "t": "The Truth About the MEXT Scholarship: Is It Worth It?",
+    "by": "Japan With Adi",
+    "date": "2026-11-16"
    }
   ],
   "csc-china": [
@@ -619,13 +619,25 @@
     "date": "2026-11-19"
    },
    {
-    "id": "viqI7VWG0WM",
-    "t": "Understanding the Chinese Government Scholarship 2027/2028 |  Application Guide",
-    "by": "Dr Bash Explains",
-    "date": "2026-11-05"
+    "id": "iaa4xucmRFA",
+    "t": "CSC Scholarship 2027 | Fully Funded Scholarship in China | Bachelor, Master, PhD | Application Guide",
+    "by": "Ali in Czechia",
+    "date": "2026-09-24"
    }
   ],
   "gks": [
+   {
+    "id": "ESOL1fB14kg",
+    "t": "2027 Global Korea Scholarship Program Undergraduate Studies Guidelines ",
+    "by": "GKS In A Minute",
+    "date": "2026-09-11"
+   },
+   {
+    "id": "gCNLwZv2emQ",
+    "t": "Step-by-Step GKS Application Process | GKS Scholarship 2027 | Fully Funded Undergraduate Scholarship",
+    "by": "Full Scholarships",
+    "date": "2026-09-15"
+   },
    {
     "id": "F07tsPdnnwE",
     "t": "GKS Scholarship 2027  | Full Application Process Step by Step #studyinkorea #gksscholarship #gks",
@@ -633,25 +645,19 @@
     "date": "2026-09-15"
    },
    {
-    "id": "1wbS7uvqHwY",
-    "t": "South Korea 🇰🇷 Fully Funded GKS Scholarship 2027: Apply Now!",
-    "by": "Rabia Khan",
-    "date": "2026-09-15"
-   },
-   {
-    "id": "GTLidXdlEJI",
-    "t": "Global Korea Scholarship 2027 | GKS Scholarship 2027 GUIDELINES",
-    "by": "Naim's Diary",
-    "date": "2026-09-12"
-   },
-   {
-    "id": "gCNLwZv2emQ",
-    "t": "Step-by-Step GKS Application Process | GKS Scholarship 2027 | Fully Funded Undergraduate Scholarship",
-    "by": "Full Scholarships",
-    "date": "2026-09-15"
+    "id": "mgCKWGSArBk",
+    "t": "GKS Scholarship 2027 Complete Guide| Study in South Korea for FREE",
+    "by": "Shiksha Study Abroad",
+    "date": "2026-09-19"
    }
   ],
   "turkiye": [
+   {
+    "id": "vqBU5tPRpNA",
+    "t": "Fully Funded Turkey Scholarships 2027 🇹🇷 | No IELTS | BS, MS, PhD for Pakistanis",
+    "by": "PRAKO BACHA",
+    "date": "2026-12-30"
+   },
    {
     "id": "EtwrKD31Dh8",
     "t": "Türkiye Scholarships 2027 🇹🇷 | What to Prepare Before Applications Open",
@@ -659,25 +665,25 @@
     "date": "2026-11-16"
    },
    {
+    "id": "TmrcJ4KT11w",
+    "t": "Türkiye Bursları Scholarship 2027 🇹🇷 | Fully Funded in Turkey | BS, MS & PhD | Complete Guide",
+    "by": "Zia K vlogs ",
+    "date": "2026-12-28"
+   },
+   {
     "id": "V6KZ9an8NaE",
     "t": "Turkey Burslari Scholarship 2027 | Fully Funded Scholarship for Bachelors, Masters & PhD ",
     "by": "Abroad Facts with Mayza",
     "date": "2026-12-10"
-   },
-   {
-    "id": "8MkTcZZ9cKo",
-    "t": "🇹🇷 How I Got Selected for Türkiye Bursları (Part 2)",
-    "by": "Mujtaba Farrukh",
-    "date": "2026-08-06"
-   },
-   {
-    "id": "7zP91srnuvs",
-    "t": "🇹🇷 Türkiye Bursları (Turkey Scholarships) 2027/2028 | Complete Guide | Fully Funded Scholarship",
-    "by": "International Free scholarship",
-    "date": "2026-09-09"
    }
   ],
   "hungaricum": [
+   {
+    "id": "Wqu4ZVpVfSs",
+    "t": "Everything About Stipendium Hungaricum Scholarship 2027-28 🇭🇺 | Study in Hungary for FREE!",
+    "by": "Mudassar Chaudhry",
+    "date": "2026-12-25"
+   },
    {
     "id": "TPEx2ZNuZOY",
     "t": "Stipendium Hungaricum 2027/28 Call Is OUT! What Really Changed in This Years Call For Applications?",
@@ -691,12 +697,6 @@
     "date": "2026-12-16"
    },
    {
-    "id": "tvomEE5NXew",
-    "t": "Study in Hungary for FREE! Stipendium Hungaricum Scholarship 2027/2028 |How to Apply| BSc, MSc & PhD",
-    "by": "Fine Girl Abroad",
-    "date": "2026-12-15"
-   },
-   {
     "id": "9rnf37KE3Js",
     "t": "Stipendium Hungaricum 2026 | How to Get the Scholarship + Complete Guide",
     "by": "Murtaza Ahmed",
@@ -705,28 +705,28 @@
   ],
   "mastercard": [
    {
-    "id": "F3zy5ht6eN4",
-    "t": "How to apply for the Mastercard Foundation scholarship program 2027/Fully funded program ",
-    "by": "BecomingSelf ",
-    "date": "2026-09-25"
+    "id": "BwFod1gGuTM",
+    "t": "UBC Mastercard Foundation Scholarship 2027 🇨🇦 | How to Apply & Submit Interest Step-by-Step",
+    "by": "ABIGAIL AYUMA ",
+    "date": "2026-09-01"
    },
    {
-    "id": "SkgCeWfRPx4",
-    "t": "Mastercard Foundation Scholarship 2027 at University of Edinburgh | How to Apply + Eligibility",
-    "by": "ScholarshipTab",
-    "date": "2026-09-18"
+    "id": "7enhy3PTWlA",
+    "t": "Fully Funded Cambridge Scholarship for Africans — Mastercard Scholars Program Explained",
+    "by": "Doreen K. Kalembe",
+    "date": "2026-09-20"
    },
    {
-    "id": "VfA5w6fo5BI",
-    "t": "UBC Mastercard Foundation Scholarship 2027 | FULLY FUNDED Scholarship in Canada",
-    "by": "ScholarshipTab",
-    "date": "2026-08-24"
+    "id": "nZp9n_0QKiU",
+    "t": "Don't Miss Out! UCT MasterCard Foundation Scholarship 2027",
+    "by": "DETECTINFO",
+    "date": "2026-10-12"
    },
    {
-    "id": "SinjkhYx6iw",
-    "t": "Mastercard Foundation Scholarship 2027: Application Process, Essay Writing & Tips",
-    "by": "Akintunde Babatunde",
-    "date": "2026-11-01"
+    "id": "IiI23ZDsVlI",
+    "t": "Mastercard Foundation Scholarship at UBC 🇨🇦 | 2027 Fully Funded",
+    "by": "Marilyn Anafomah",
+    "date": "2026-08-31"
    }
   ],
   "mandela-rhodes": [
@@ -775,18 +775,18 @@
     "date": "2026-12-01"
    },
    {
-    "id": "76Vco-PIV4o",
-    "t": "Joint Japan World Bank Graduate Scholarship Program",
-    "by": "Scholarship Names",
-    "date": "2026-09-18"
+    "id": "eo_YnYBKSJw",
+    "t": "Joint Japan World Bank Graduate Scholarship 2027 | Fully Funded Masters Abroad",
+    "by": "Scholarships with Katyar",
+    "date": "2026-12-29"
    }
   ],
   "ptdf": [
    {
-    "id": "0xeZf_8CjaQ",
-    "t": "PTDF SCHOLARSHIP 2027",
-    "by": "Veronica Ife-Olaitan",
-    "date": "2026-11-20"
+    "id": "NYQ2cR31VcA",
+    "t": "PTDF Scholarships 2027: Funded Master's Abroad with a 2.2? #Shorts",
+    "by": "CareerEdu",
+    "date": "2026-12-30"
    },
    {
     "id": "pldKl2aFZb8",
@@ -795,26 +795,20 @@
     "date": "2026-12-04"
    },
    {
-    "id": "NXxi-_17hFw",
-    "t": "PTDF scholarship 2027 mentorship series ",
-    "by": "Academy of Scholarships and Transitions",
-    "date": "2026-12-21"
+    "id": "AmJVgCwThFg",
+    "t": "PTDF Strategic Courses | Win Your Scholarship in 60s",
+    "by": "Campus Hustle TV",
+    "date": "2026-11-05"
    },
    {
-    "id": "pCzf3e25YAY",
-    "t": "PTDF LSS Scholarship Interview: What to Expect & How to WIN! | PTDF Scholarship Interview Tips",
+    "id": "cFALVT2bfpY",
+    "t": "PTDF scholarship application 2027 #PTDF ",
     "by": "Academy of Scholarships and Transitions",
-    "date": "2026-08-09"
+    "date": "2026-12-28"
    }
   ],
   "fsb-bea": [],
   "nlng": [
-   {
-    "id": "fg1x6wd7JkA",
-    "t": "Title: NLNG Undergraduate Scholarship 2026 | Apply Before December 31!Description:NLNG",
-    "by": "EBSU Campus Connect",
-    "date": "2026-12-11"
-   },
    {
     "id": "CWVWXXH-gnQ",
     "t": "NLNG Undergraduate Scholarship Scheme (UGSS) 2026/2027 | Deadline 31 Dec 2026",
@@ -822,10 +816,16 @@
     "date": "2026-12-17"
    },
    {
-    "id": "dDGTJ6zTndg",
-    "t": "NLNG Scholarship 2026 for Nigerian Undergraduates | Eligibility, Benefits & How to Apply! #viral ",
-    "by": "Helpful Content",
-    "date": "2026-12-10"
+    "id": "fg1x6wd7JkA",
+    "t": "Title: NLNG Undergraduate Scholarship 2026 | Apply Before December 31!Description:NLNG",
+    "by": "EBSU Campus Connect",
+    "date": "2026-12-11"
+   },
+   {
+    "id": "JVQFgPWkg_8",
+    "t": "NLNG Undergraduate Scholarship | Scholarships with Katyar",
+    "by": "Scholarships with Katyar",
+    "date": "2026-12-30"
    },
    {
     "id": "XZKU-bvRWbg",
@@ -835,12 +835,6 @@
    }
   ],
   "total": [
-   {
-    "id": "w2yeAttjzsU",
-    "t": "NNPCL/TotalEnergies Scholarship 2027/2028 Roadmap: Application, Essays & Interview Tips",
-    "by": "Abasiofon Moses",
-    "date": "2026-12-24"
-   },
    {
     "id": "3Xc_7AmdMZk",
     "t": "Nigerians: NNPC pays for your master's in France #Shorts",
@@ -854,10 +848,16 @@
     "date": "2026-11-13"
    },
    {
-    "id": "mZHPBWDhaDM",
-    "t": "NNPC TotalEnergies Scholarship: Master's in France",
+    "id": "LoV7osMiTJk",
+    "t": "NNPC Scholarship: Get a Grant Until Graduation",
     "by": "Rekoja",
-    "date": "2026-11-18"
+    "date": "2026-11-19"
+   },
+   {
+    "id": "wL_HNeHMOyI",
+    "t": "SCHOLARSHIP ALERT for EBSU StudentsNNPC / TotalEnergies National Merit Scholarship 2026/2027",
+    "by": "EBSU Campus Connect",
+    "date": "2026-12-05"
    }
   ],
   "agbami": [],
@@ -865,31 +865,19 @@
   "seplat": [],
   "mtn": [
    {
-    "id": "AEOCD9RIQWA",
-    "t": "Still Celebrating Excellence! | MTN Scholarship Award (Abuja)",
-    "by": "MTN NIGERIA",
-    "date": "2026-11-27"
-   },
-   {
     "id": "E-bL7sd4YFU",
     "t": "MTN FOUNDATION HONOURS OUTSTANDING STUDENTS AT 16TH SCHOLARSHIP AWARDS, INDUCTS NEW ALUMNI IN ENUGU",
     "by": "AFIA TV OFFICIAL",
     "date": "2026-11-25"
-   },
-   {
-    "id": "Xu3LKFlRmSc",
-    "t": "Excellence deserves to be celebrated! | MTN Scholarship Award (Lagos)",
-    "by": "MTN NIGERIA",
-    "date": "2026-11-25"
-   },
-   {
-    "id": "WyybCDNI5yk",
-    "t": "Amazing people at MTN Scholarship Award Ceremony yesterday. Tag someone you recognise. The Phoenix.",
-    "by": "Marvellous Olomu",
-    "date": "2026-11-25"
    }
   ],
   "ovia": [
+   {
+    "id": "VFlPewNxKTQ",
+    "t": "Jim Ovia at 75: Africa’s Top Leaders Celebrate Zenith Bank Founder’s Legacy",
+    "by": "NTA Live",
+    "date": "2026-11-21"
+   },
    {
     "id": "qIyzcwvXQgg",
     "t": "THE LIFE OF DR JIM OVIA | RETIREMENT AND FOUNDER'S DINNER #LOVESTORY #copyrightfreemusic #BANKS",
@@ -912,16 +900,16 @@
     "date": "2026-11-16"
    },
    {
+    "id": "unRTAa3pv58",
+    "t": "NDDC scholarship exam pattern and questions",
+    "by": "Abasiofon Moses",
+    "date": "2026-11-17"
+   },
+   {
     "id": "dG26HKR0vxE",
     "t": "NDDC 2026/2027 LOCAL POST-GRADUATE SCHOLARSHIP",
     "by": "DR. UMOREN EDUCATION & SCHOLARSHIP HUB",
     "date": "2026-10-12"
-   },
-   {
-    "id": "dck3cNAGRQ8",
-    "t": "NDDC Concludes 2026/2027 Local Postgraduate Scholarship Screening with Over 8,000 Applicants",
-    "by": "NDDC (Niger Delta Development Commission)",
-    "date": "2026-11-25"
    }
   ],
   "tetfund": [],
@@ -945,24 +933,18 @@
     "date": "2026-09-15"
    },
    {
-    "id": "RXp7l_j8vaM",
-    "t": "How to Apply for NELFUND Student Loan 2026 | Step-by-Step Application Guide for Nigerian Students",
-    "by": "Augtinx Media",
-    "date": "2026-09-18"
+    "id": "hRBaJnpEXi0",
+    "t": "How much do you know about Nelfund?.  Join the conversation.",
+    "by": "Mitvplus_ng",
+    "date": "2026-09-15"
    }
   ],
   "state": [
    {
-    "id": "M9US_8JqLIM",
-    "t": "Top 5 Government Scholarships 2026: ₹1.5 Lakh! 💸",
-    "by": "SciAstra | College",
-    "date": "2026-12-22"
-   },
-   {
-    "id": "H0E_jbvyvy8",
-    "t": "5 Government Scholarships Closing 30 September 2026 🚨 | NSP 2026-27",
-    "by": "Buddy4Study",
-    "date": "2026-09-17"
+    "id": "ZzxlirMsHfU",
+    "t": "🎓 Government Scholarship for Study Abroad | ₹20 Lakhs Scholarship for Telangana & AP Students",
+    "by": "Global Six Sigma Education Consultants",
+    "date": "2026-10-07"
    },
    {
     "id": "0h5ywXUnwj4",
@@ -971,10 +953,16 @@
     "date": "2026-09-26"
    },
    {
-    "id": "_E8kh-URizM",
+    "id": "-uEqnK_214E",
+    "t": "October 2026 Last Date Alert: 5 Government Scholarships You Can’t Miss",
+    "by": "Buddy4Study",
+    "date": "2026-10-14"
+   },
+   {
+    "id": "6A871kURTLU",
     "t": "SCHOLARSHIPS 2026-27|SSP SCHOLARSHIP 2026|HOW TO APPLY GOVERNMENT SCHOLARSHIP 2026| #KCET #KEA #NEET",
     "by": "KCET With HM",
-    "date": "2026-08-03"
+    "date": "2026-09-12"
    }
   ]
  }
