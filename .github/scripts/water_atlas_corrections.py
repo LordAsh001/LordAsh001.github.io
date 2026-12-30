@@ -17,6 +17,7 @@ def _fix(f, text):
 def apply(F, C=None):
     """Correct the list of records in place. Returns {old id: new id} for merged records."""
     C = C or load(); by = {f["i"]: f for f in F}; moved = {}
+    for f in F: f.pop("fixed", None)                # notes are written afresh each time
     for i, c in C["state"].items():
         if i in by: by[i]["s"] = c["s"]; _fix(by[i], c["why"])
     for i, c in C["states_add"].items():
@@ -32,6 +33,7 @@ def apply(F, C=None):
     for old, c in C["merge"].items():
         moved[old] = c["into"]
         o, f = by.get(old), by.get(c["into"])
+        if f: _fix(f, "Two records were merged. " + c["why"])
         if not o or not f: continue
         if c.get("alt"):
             names = [x for x in (f.get("alt") or "").split(", ") if x]
@@ -39,7 +41,7 @@ def apply(F, C=None):
         for k in ("wd", "gdw", "elev", "catch", "g", "qual", "osrc", "pics"):
             if o.get(k) and not f.get(k): f[k] = o[k]
         f["src"] = list(dict.fromkeys((f.get("src") or []) + (o.get("src") or []) + ([c["src"]] if c.get("src") else [])))
-        _fix(f, "Two records were merged. " + c["why"]); F.remove(o)
+        F.remove(o)
     for i, c in C["area"].items():
         f = by.get(i)
         if not f: continue

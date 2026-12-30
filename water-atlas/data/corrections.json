@@ -71,12 +71,15 @@
    "into": "xzungeru",
    "alt": null,
    "why": "The unnamed satellite record is at the same place as Zungeru Dam."
+  },
+  "w127984677": {
+   "into": "g1968",
+   "alt": "Owala (Owalla) Dam",
+   "why": "Published studies say Erinle Dam was renamed Owala Dam.",
+   "src": "https://www.fountainjournals.com/index.php/FUJNAS/article/download/27/7"
   }
  },
- "note": {
-  "g1968": "Wikidata also lists an “Owala dam” about 400 m away. It may be the same dam. No source was found that settles it, so both records are kept.",
-  "w127984677": "This may be the same dam as Erinle Dam, about 400 m away. No source was found that settles it, so both records are kept."
- },
+ "note": {},
  "area": {
   "g5201": {
    "km2": 39,
