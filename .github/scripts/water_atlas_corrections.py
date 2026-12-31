@@ -89,7 +89,9 @@ def gauges(F, A, bn=None):
         if bn and not f.get("bn"): f["bn"] = bn(f["lo"], f["la"])
         F.append(f)
     A["gauges"] = [{k: g[k] for k in ("id", "river", "place", "la", "lo", "mean", "record")} for g in out]
-    doc = {"refreshed": prev.get("refreshed"), "base": "1991–2020", "v5_from": W.V5_FROM, "g": out}
+    doc = {"refreshed": prev.get("refreshed"), "base": "1991–2020", "v5_from": W.V5_FROM,
+           "v5_checked": prev.get("v5_checked", False),      # status labels show only when this is true
+           "g": out}
     p.write_text(json.dumps(doc, separators=(",", ":"), ensure_ascii=False))
 
 def main():

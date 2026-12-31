@@ -1,0 +1,37 @@
+name: "Water atlas: GloFAS v5 live check"
+# Run by hand. Compares live version 5 flows with the version 5 reanalysis for the same days.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: water-atlas-archive
+  cancel-in-progress: false
+
+jobs:
+  normals:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install helpers
+        run: pip install cdsapi xarray netCDF4
+      - name: Compare live flows with the reanalysis
+        env:
+          EWDS_API_KEY: ${{ secrets.EWDS_API_KEY }}
+        run: |
+          code=0; timeout 320m python3 -u .github/scripts/water_atlas_glofas5_check.py || code=$?
+          if [ $code -eq 124 ]; then echo "Out of time. Finished years are saved; run the job again."; exit 0; fi
+          exit $code
+      - name: Commit
+        if: always()
+        run: |
+          if [ -z "$(git status --porcelain water-atlas/data water-atlas/archive/river_flow_v5)" ]; then echo "Nothing new."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add water-atlas/data/gauges.json
+          [ -d water-atlas/archive/river_flow_v5 ] && git add water-atlas/archive/river_flow_v5/*.csv water-atlas/archive/river_flow_v5/cells.json
+          git commit -m "Water atlas: GloFAS v5 live check"
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done

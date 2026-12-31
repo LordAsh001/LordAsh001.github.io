@@ -1563,12 +1563,12 @@ const liveCache={};
 async function jget(u){if(liveCache[u])return liveCache[u];const r=await fetch(u);if(!r.ok)throw new Error(r.status);const j=await r.json();liveCache[u]=j;return j}
 const FLOOD_API='https://flood-api.open-meteo.com/v1/flood';
 async function flow(la,lo,past=60,fut=FC_DAYS){return jget(`${FLOOD_API}?latitude=${la}&longitude=${lo}&daily=river_discharge,river_discharge_median,river_discharge_p25,river_discharge_p75,river_discharge_max&past_days=${past}&forecast_days=${fut}`)}
-let GAUGES=null;async function gaugeData(){if(!GAUGES){const d=await loadJSON('gauges.json');GAUGES={};d.g.forEach(g=>GAUGES[g.id]=g);GAUGES._base=d.base;GAUGES._v5=d.v5_from||V5_FROM;d.g.forEach(g=>g.v5=GAUGES._v5)}return GAUGES}
+let GAUGES=null;async function gaugeData(){if(!GAUGES){const d=await loadJSON('gauges.json');GAUGES={};d.g.forEach(g=>GAUGES[g.id]=g);GAUGES._base=d.base;GAUGES._v5=d.v5_from||V5_FROM;d.g.forEach(g=>{g.v5=GAUGES._v5;g.v5ok=d.v5_checked===true})}return GAUGES}
 /* GloFAS changed from version 4 to version 5 in December 2026. Flows are only compared with normals from the same version. */
 const V5_FROM='2026-12-10',FC_DAYS=12;
-const climOf=(g,date)=>!g?null:date>=(g.v5||V5_FROM)?g.clim5||null:g.clim;
+const climOf=(g,date)=>!g?null:date>=(g.v5||V5_FROM)?(g.v5ok&&g.clim5)||null:g.clim;
 const PAUSED='Status paused';
-const V5_NOTE='The model behind these flows, GloFAS, changed to version 5 on 10 December 2026. Flows before and after that date cannot be compared, so the status labels and “× normal” figures are paused until version 5 normals are ready.';
+const V5_NOTE='The model behind these flows, GloFAS, changed to version 5 on 10 December 2026. Flows before and after that date cannot be compared, so the status labels and “× normal” figures are paused until the version 5 normals have been checked.';
 const doyOf=s=>{const d=new Date(s+'T00:00:00Z');return Math.min(365,Math.floor((d-Date.UTC(d.getUTCFullYear(),0,1))/864e5)+1)};
 function statusOf(v,g,date){const c=climOf(g,date);if(v==null||!c)return null;const k=doyOf(date)-1,p90=c.p90[k],mx=c.max[k],p10=c.p10?c.p10[k]:null;if(p90==null)return null;if(mx>0&&v>=mx)return 3;if(p90>0&&v>=(p90+mx)/2)return 2;if(p90>0&&v>=p90)return 1;if(p10!=null&&v<p10)return 4;return 0}
 function gaugeSummary(j,g){
@@ -1720,7 +1720,7 @@ async function buildFlood(){
       qchart(el.querySelector('.qc'),j,g,{h:150,max:false});
     }catch(e){const el=$(`.gcard[data-g="${f.gauge}"]`);if(el)el.querySelector('.gs').innerHTML=statusChip(null,'No reading')}}));
     const cnt=[0,0,0,0,0];const paused=Object.values(res).filter(r=>r.paused).length;let fut=0;Object.values(res).forEach(r=>{if(r.s!=null)cnt[r.s]++;if(r.ps>=1&&r.ps<4)fut++});
-    $('#fkpi').innerHTML=paused?`<div class="kpi"><b>${Object.keys(res).length}</b><span>river points with a flow reading</span><small>GloFAS version 5</small></div><div class="kpi"><b>Paused</b><span>status labels</span><small>until version 5 normals are ready</small></div>`:STATUS.map((s,i)=>`<div class="kpi"><b>${cnt[i]}</b><span>${statusChip(i)}</span><small>points now</small></div>`).join('')+`<div class="kpi"><b>${fut}</b><span>points forecast to reach Elevated or higher</span><small>next ${FC_DAYS} days</small></div>`;
+    $('#fkpi').innerHTML=paused?`<div class="kpi"><b>${Object.keys(res).length}</b><span>river points with a flow reading</span><small>GloFAS version 5</small></div><div class="kpi"><b>Paused</b><span>status labels</span><small>until version 5 normals are checked</small></div>`:STATUS.map((s,i)=>`<div class="kpi"><b>${cnt[i]}</b><span>${statusChip(i)}</span><small>points now</small></div>`).join('')+`<div class="kpi"><b>${fut}</b><span>points forecast to reach Elevated or higher</span><small>next ${FC_DAYS} days</small></div>`;
     if(paused)$('#v5-note').hidden=false;sortGauges();track('flood-watch','Viewed flood watch');
   }catch(e){$('#fkpi').innerHTML='<div class="kpi"><b>–</b><span>Flow service unavailable; try again later</span></div>'}
 }
