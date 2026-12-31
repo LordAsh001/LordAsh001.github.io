@@ -32,6 +32,6 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add water-atlas/data/gauges.json
-          [ -d water-atlas/archive/river_flow_v5 ] && git add water-atlas/archive/river_flow_v5/*.csv water-atlas/archive/river_flow_v5/cells.json
+          [ -d water-atlas/archive/river_flow_v5 ] && git add water-atlas/archive/river_flow_v5
           git commit -m "Water atlas: GloFAS v5 live check"
           for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
