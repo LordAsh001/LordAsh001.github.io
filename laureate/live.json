@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "sources": [
   {
    "source": "Opportunities for Africans",
@@ -9,7 +9,7 @@
   {
    "source": "Opportunity Desk",
    "ok": true,
-   "items": 5
+   "items": 6
   },
   {
    "source": "Opportunities Corners",
@@ -56,6 +56,106 @@
   }
  ],
  "items": [
+  {
+   "title": "GREAT Scholarships 2027-2028 to Study in the UK (up to £10,000)",
+   "link": "https://opportunitydesk.org/2026/12/31/great-scholarships-2027-2028/",
+   "date": "2026-12-31",
+   "source": "Opportunity Desk",
+   "official": false,
+   "ids": [],
+   "summary": "Deadline: Varies Applications for the GREAT Scholarships 2027-2028 are now open. The GREAT Scholarships, launched by the British Council’s Study UK campaign together with a number of other UK univers…",
+   "seen": "2026-12-31"
+  },
+  {
+   "title": "SEARCA Travel Grant Program 2027",
+   "link": "https://opportunitydesk.org/2026/12/31/searca-travel-grant-program-2027/",
+   "date": "2026-12-31",
+   "source": "Opportunity Desk",
+   "official": false,
+   "ids": [],
+   "summary": "Deadline: February 28, 2027 Applications are open for the SEARCA Travel Grant Program 2027. As Southeast Asia’s champion of excellence in agricultural and rural development, SEARCA offers Travel Gran…",
+   "seen": "2026-12-31"
+  },
+  {
+   "title": "Masakhane Research Foundation Principal Investigator (PI) Fellowship 2027 (up to $10,000)",
+   "link": "https://opportunitydesk.org/2026/12/31/masakhane-research-foundation-pi-fellowship-2027/",
+   "date": "2026-12-31",
+   "source": "Opportunity Desk",
+   "official": false,
+   "ids": [],
+   "summary": "Deadline: January 18, 2027 Applications are open for the Masakhane Research Foundation Principal Investigator (PI) Fellowship 2027. The Fellowship is a paid research fellowship for 10 early-career Af…",
+   "seen": "2026-12-31"
+  },
+  {
+   "title": "FutureHouse Millennium Fellowship Program 2027 ($250,000 stipend)",
+   "link": "https://opportunitydesk.org/2026/12/31/futurehouse-millennium-fellowship-program-2027/",
+   "date": "2026-12-31",
+   "source": "Opportunity Desk",
+   "official": false,
+   "ids": [],
+   "summary": "Deadline: February 19, 2027 Applications are open for the FutureHouse Millennium Fellowship Program 2027. The FutureHouse Fellowship program supports exceptional scientists charting their own paths u…",
+   "seen": "2026-12-31"
+  },
+  {
+   "title": "Docusign Customer Awards 2027",
+   "link": "https://opportunitydesk.org/2026/12/31/docusign-customer-awards-2027/",
+   "date": "2026-12-31",
+   "source": "Opportunity Desk",
+   "official": false,
+   "ids": [],
+   "summary": "Deadline: February 23, 2027 Are you transforming how your organization moves business forward? Nominations are officially open for the Docusign Customer Awards 2027! They are celebrating the innovato…",
+   "seen": "2026-12-31"
+  },
+  {
+   "title": "SRCD U.S. Policy Fellowship Program 2027-2028",
+   "link": "https://opportunitydesk.org/2026/12/31/srcd-us-policy-fellowship-program-2027-2028/",
+   "date": "2026-12-31",
+   "source": "Opportunity Desk",
+   "official": false,
+   "ids": [],
+   "summary": "Deadline: February 8, 2027 Applications are open for the SRCD U.S. Policy Fellowship Program 2027. The SRCD Policy Fellowship immerses postdoctoral child development experts over one to two years in …",
+   "seen": "2026-12-31"
+  },
+  {
+   "title": "Émile Boutmy Scholarship 2027 at Sciences Po, France: Financial Support for International Undergraduate and Master’s Students",
+   "link": "https://opportunitiesforyouth.org/2026/12/31/emile-boutmy-scholarship-2027-at-sciences-po-france-financial-support-for-international-undergraduate-and-masters-students/",
+   "date": "2026-12-31",
+   "source": "Opportunities for Youth",
+   "official": false,
+   "ids": [],
+   "summary": "International students looking to study in France may be eligible for the Émile Boutmy Scholarship at Sciences Po, a merit-based scholarship created to attract outstanding students from outside the E…",
+   "seen": "2026-12-31"
+  },
+  {
+   "title": "Ashinaga Africa Initiative (AAI): Fully Funded International Leadership and University Scholarship Programme for Young Africans",
+   "link": "https://opportunitiesforyouth.org/2026/12/31/ashinaga-africa-initiative-aai-fully-funded-international-leadership-and-university-scholarship-programme-for-young-africans/",
+   "date": "2026-12-31",
+   "source": "Opportunities for Youth",
+   "official": false,
+   "ids": [],
+   "summary": "The Ashinaga Africa Initiative (AAI) is an international leadership and educational support programme designed to develop the next generation of African leaders. Established by the Ashinaga Foundatio…",
+   "seen": "2026-12-31"
+  },
+  {
+   "title": "Hungary Government Scholarships for Ghanaian Students 2027/2028: Fully Detailed Application Guide for Undergraduate, Master’s and PhD Studies",
+   "link": "https://opportunitiesforyouth.org/2026/12/31/hungary-government-scholarships-for-ghanaian-students-2027-2028-fully-detailed-application-guide-for-undergraduate-masters-and-phd-studies/",
+   "date": "2026-12-31",
+   "source": "Opportunities for Youth",
+   "official": false,
+   "ids": [],
+   "summary": "Introduction The Government of Hungary is offering scholarships to qualified Ghanaian citizens to pursue undergraduate, master’s and doctoral degree programmes in Hungary for the 2027/2028 academic y…",
+   "seen": "2026-12-31"
+  },
+  {
+   "title": "University of Glasgow ASBS Bangladeshi Excellence Award 2027: £12,500 Scholarship for Bangladeshi Students Pursuing a Master’s Degree in the UK",
+   "link": "https://opportunitiesforyouth.org/2026/12/31/university-of-glasgow-asbs-bangladeshi-excellence-award-2027-12500-scholarship-for-bangladeshi-students-pursuing-a-masters-degree-in-the-uk/",
+   "date": "2026-12-31",
+   "source": "Opportunities for Youth",
+   "official": false,
+   "ids": [],
+   "summary": "The University of Glasgow ASBS Bangladeshi Excellence Award 2027 is an exciting scholarship opportunity for academically outstanding students from Bangladesh who wish to pursue a postgraduate taught …",
+   "seen": "2026-12-31"
+  },
   {
    "title": "EUI School of Transnational Governance Policy Leader Fellowship 2027 (Fully-funded)",
    "link": "https://opportunitydesk.org/2026/12/30/eui-school-of-transnational-governance-policy-leader-fellowship-2027/",
@@ -157,6 +257,26 @@
    "ids": [],
    "summary": "The Centre for Humanitarian Action (CHA), in collaboration with the Network Humanitarian Research (NHF), has officially announced a call for applications for its 2027 Policy Fellowship Programme in B…",
    "seen": "2026-12-30"
+  },
+  {
+   "title": "Ibrahim Impact Foundation JP Wonders Scholarship 2027 | How To Apply",
+   "link": "https://www.scholarshipregion.com/ibrahim-impact-foundation-jp-wonders/",
+   "date": "2026-12-30",
+   "source": "Scholarship Region",
+   "official": false,
+   "ids": [],
+   "summary": "Applications are open for the 2027 Ibrahim Impact Foundation JP Wonders Scholarship. The Ibrahim Impact Foundation JP Wonders award gives Nigerian students up to ₦300,000 to support their education. …",
+   "seen": "2026-12-31"
+  },
+  {
+   "title": "FAO–GEF Small Grants Programme 2027: Apply for Up to $75,000 to Fund Community-Led Environmental and Sustainable Development Projects in Uganda",
+   "link": "https://opportunitiesforyouth.org/2026/12/30/fao-gef-small-grants-programme-2027-apply-for-up-to-75000-to-fund-community-led-environmental-and-sustainable-development-projects-in-uganda/",
+   "date": "2026-12-30",
+   "source": "Opportunities for Youth",
+   "official": false,
+   "ids": [],
+   "summary": "The Food and Agriculture Organization of the United Nations (FAO), in collaboration with the Global Environment Facility (GEF) and the Government of Uganda, has announced a new funding opportunity un…",
+   "seen": "2026-12-31"
   },
   {
    "title": "Commonwealth Young Leaders Fellowship 2027",
@@ -1559,132 +1679,6 @@
    ],
    "summary": "Applications are open for the EESIC Erasmus Mundus Scholarship 2027, a fully funded two-year Master’s in environmental engineering across Italy, Portugal and Spain. Scholarship holders get €1,400 eve…",
    "seen": "2026-12-17"
-  },
-  {
-   "title": "2027 King Saud University Scholarship in Saudi Arabia | Fully Funded",
-   "link": "https://www.scholarshipregion.com/king-saud-university-scholarship/",
-   "date": "2026-12-16",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "The King Saud University Scholarship is now open to eligible and qualified international students willing to study in Saudi Arabia. The scholarship is a fully funded award with a full exemption from …",
-   "seen": "2026-12-17"
-  },
-  {
-   "title": "The University of Global Health Equity (UGHE) Mastercard Foundation Scholars Program 2028 for African healthcare professionals (Fully Funded)",
-   "link": "https://www.opportunitiesforafricans.com/the-university-of-global-health-equity-ughe-mastercard-foundation-scholars-program-2028/",
-   "date": "2026-12-15",
-   "source": "Opportunities for Africans",
-   "official": false,
-   "ids": [
-    "mastercard"
-   ],
-   "summary": "Application Deadline: 31 January 2027, at 11:59 PM CAT. Applications are now open for the 2028 University of Global Health Equity (UGHE) Mastercard Foundation Scholars Program. The Master of Science……",
-   "seen": "2026-12-16"
-  },
-  {
-   "title": "ETH for Development (ETH4D) Faculty Exchange Visiting Scientist Grant 2027 (up to 10,000 CHF)",
-   "link": "https://opportunitydesk.org/2026/12/15/eth4d-faculty-exchange-visiting-scientist-grant-2027/",
-   "date": "2026-12-15",
-   "source": "Opportunity Desk",
-   "official": false,
-   "ids": [],
-   "summary": "Deadline: January 17, 2027 Applications are open for the ETH4D Visiting Scientist Grant 2027. ETH4D provides grants for visiting scientists, belonging to an academic institution in low and lower-midd…",
-   "seen": "2026-12-16"
-  },
-  {
-   "title": "Penn-TNC Sustainability and Conservation Science Postdoctoral Fellowship 2027 ($70,000 stipend)",
-   "link": "https://opportunitydesk.org/2026/12/15/penn-tnc-sustainability-and-conservation-science-postdoctoral-fellowship-2027/",
-   "date": "2026-12-15",
-   "source": "Opportunity Desk",
-   "official": false,
-   "ids": [],
-   "summary": "Deadline: January 8, 2027 Applications are open for the Penn-TNC Sustainability and Conservation Science Postdoctoral Fellowship 2027. This postdoctoral fellowship program aims to bridge the excellen…",
-   "seen": "2026-12-16"
-  },
-  {
-   "title": "M3 Fellowship 2027 in London, UK (Fully Funded)",
-   "link": "https://opportunitiescorners.com/m3-fellowship-2027/",
-   "date": "2026-12-15",
-   "source": "Opportunities Corners",
-   "official": false,
-   "ids": [],
-   "summary": "Applications are open for the M3 Fellowship 2027 in London, United Kingdom. The M3 Fellowship is a fully funded, paid fellowship for experienced cybersecurity and security professionals looking to tr…",
-   "seen": "2026-12-16"
-  },
-  {
-   "title": "9 Oil and Gas Scholarships for Nigerian Undergraduate Students (2027)",
-   "link": "https://www.scholarshipregion.com/oil-and-gas-scholarships-for-nigerian-undergraduate-students/",
-   "date": "2026-12-15",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [
-    "nelfund"
-   ],
-   "summary": "The cost of pursuing an undergraduate degree in Nigeria has become increasingly challenging for many students and their families. According to the Nigerian Education Loan Fund (NELFUND), tuition fees…",
-   "seen": "2026-12-16"
-  },
-  {
-   "title": "China Pharmaceutical University Scholarship 2027 | Fully Funded",
-   "link": "https://www.scholarshipregion.com/china-pharmaceutical-university-scholarship/",
-   "date": "2026-12-15",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "Applications are open for the China Pharmaceutical University Scholarship 2027, a fully funded Chinese Government (CSC) scholarship for Master’s and PhD study in Nanjing, China. It covers tuition, fr…",
-   "seen": "2026-12-16"
-  },
-  {
-   "title": "ACCE+ NERC Doctoral Landscape Scholarships in UK (Fully Funded)",
-   "link": "https://www.scholarshipregion.com/acce-nerc-doctoral-landscape-scholarship/",
-   "date": "2026-12-15",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "The ACCE+ Doctoral Landscape Award is a collaborative doctoral training partnership involving the Universities of Liverpool, Sheffield and York, alongside several leading research organisations. Succ…",
-   "seen": "2026-12-16"
-  },
-  {
-   "title": "Kunming University of Science and Technology CSC Scholarship 2027 | Fully Funded",
-   "link": "https://www.scholarshipregion.com/kunming-university-science-technology-scholarship/",
-   "date": "2026-12-15",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [
-    "csc-china"
-   ],
-   "summary": "Applications are open for the Kunming University of Science and Technology CSC Scholarship 2027, a fully funded Chinese Government Scholarship for Master’s and PhD study in Kunming, China. It covers …",
-   "seen": "2026-12-16"
-  },
-  {
-   "title": "Harbin Institute of Technology Scholarships in China 2027 | Fully Funded",
-   "link": "https://www.scholarshipregion.com/harbin-institute-of-technology-scholarships/",
-   "date": "2026-12-15",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "Applications are open for the Harbin Institute of Technology Scholarships 2027, fully funded Chinese Government (CSC) scholarships for Master’s and PhD study in China. The scholarship covers tuition,…",
-   "seen": "2026-12-16"
-  },
-  {
-   "title": "JSPS-UNU Postdoctoral Fellowship 2027 in Japan | How To Apply",
-   "link": "https://www.scholarshipregion.com/jsps-unu-postdoctoral-fellowship/",
-   "date": "2026-12-15",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "Applications are open for the JSPS-UNU Postdoctoral Fellowship 2027, a fully funded two-year research fellowship in Japan for recent PhD holders. Fellows receive ¥362,000 ($2,238) every month, a sett…",
-   "seen": "2026-12-16"
-  },
-  {
-   "title": "Royal Society Wolfson Fellowship 2027 in the UK | Step-by-Step Process",
-   "link": "https://www.scholarshipregion.com/royal-society-wolfson-fellowship/",
-   "date": "2026-12-15",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "Applications are open for the Royal Society Wolfson Fellowship 2027, one of the UK’s most generous research awards for senior scientists moving to Britain. The fellowship offers up to £300,000 over f…",
-   "seen": "2026-12-16"
   }
  ]
 }
