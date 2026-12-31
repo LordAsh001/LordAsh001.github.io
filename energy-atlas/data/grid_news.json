@@ -2,8 +2,15 @@
  "source": "GDELT 2.0 DOC API (news index)",
  "query": "(\"national grid\" OR \"power grid\") (collapse OR collapsed OR disturbance OR blackout) (Nigeria OR TCN OR NISO OR NERC)",
  "note": "Automatically collected headlines; not verified.",
- "checked": "2026-12-17T13:42:24+00:00",
+ "checked": "2026-12-31T07:13:04+00:00",
  "items": [
+  {
+   "title": "Analysts Knock NISO , NERC , Minister Over Double Grid Collapse – THISDAYLIVE",
+   "url": "https://www.thisdaylive.com/2026/12/29/analysts-knock-niso-nerc-minister-over-double-grid-collapse/",
+   "domain": "thisdaylive.com",
+   "seen": "2026-12-29T01:15:00+00:00",
+   "status": "unverified"
+  },
   {
    "title": "Nigeria restores most power after national grid collapse – Ghanamma . com",
    "url": "https://www.ghanamma.com/2026/12/17/nigeria-restores-most-power-after-national-grid-collapse-2/",
