@@ -204,7 +204,7 @@
    "rows": 4194,
    "first": "2026-10-10",
    "last": "2027-01-01",
-   "bytes": 590928,
+   "bytes": 590946,
    "fields": [
     {
      "name": "date",
@@ -284,10 +284,10 @@
    "source": "GEOGLOWS, ECMWF",
    "licence": "CC BY 4.0",
    "update": "Daily",
-   "rows": 1435,
+   "rows": 1454,
    "first": "2026-10-09",
-   "last": "2026-12-31",
-   "bytes": 216658,
+   "last": "2027-01-01",
+   "bytes": 219412,
    "fields": [
     {
      "name": "issue_date",
@@ -653,5 +653,5 @@
   }
  ],
  "citation": "Amool, S. H. (2026). Nigeria Water Resources Atlas: data archive [Data set]. https://shagbaor.com/water-atlas/archive/",
- "generated": "2027-01-01T03:57Z"
+ "generated": "2027-01-01T13:03Z"
 }
