@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "sources": [
   {
    "source": "Opportunities for Africans",
@@ -9,22 +9,22 @@
   {
    "source": "Opportunity Desk",
    "ok": true,
-   "items": 6
+   "items": 2
   },
   {
    "source": "Opportunities Corners",
    "ok": true,
-   "items": 5
+   "items": 4
   },
   {
    "source": "Scholarship Region",
-   "ok": true,
-   "items": 7
+   "ok": false,
+   "error": "not well-formed (invalid token): line 1, column 119"
   },
   {
    "source": "Opportunities for Youth",
    "ok": true,
-   "items": 5
+   "items": 7
   },
   {
    "source": "Commonwealth Scholarship Commission",
@@ -56,6 +56,36 @@
   }
  ],
  "items": [
+  {
+   "title": "African Skills Hubs Competition 2027 ($10,000 award)",
+   "link": "https://opportunitydesk.org/2027/01/01/african-skills-hubs-competition-2027/",
+   "date": "2027-01-01",
+   "source": "Opportunity Desk",
+   "official": false,
+   "ids": [],
+   "summary": "Deadline: February 28, 2027 Applications are open for the African Skills Hubs Competition 2027. The African Skills Hubs Competition is a joint initiative of the International Labour Organization (ILO…",
+   "seen": "2027-01-01"
+  },
+  {
+   "title": "The New York Community Trust 2027 Paid Philanthropy Fellowships: Earn $25 Per Hour Through a One-Year Fellowship in New York, USA",
+   "link": "https://opportunitiesforyouth.org/2027/01/01/the-new-york-community-trust-2027-paid-philanthropy-fellowships-earn-25-per-hour-through-a-one-year-fellowship-in-new-york-usa/",
+   "date": "2027-01-01",
+   "source": "Opportunities for Youth",
+   "official": false,
+   "ids": [],
+   "summary": "Are you a graduate student interested in philanthropy, public policy, community development, social impact, nonprofit management, marketing and communications, or legal research? The New York Communi…",
+   "seen": "2027-01-01"
+  },
+  {
+   "title": "Baldy Center Fellowship 2027–2028 in the USA: Earn $2,200 Monthly Research Funding at the University at Buffalo – International Scholars Eligible",
+   "link": "https://opportunitiesforyouth.org/2027/01/01/baldy-center-fellowship-2027-2028-in-the-usa-earn-2200-monthly-research-funding-at-the-university-at-buffalo-international-scholars-eligible/",
+   "date": "2027-01-01",
+   "source": "Opportunities for Youth",
+   "official": false,
+   "ids": [],
+   "summary": "The Baldy Center Fellowship 2027–2028 at the University at Buffalo, New York, USA, presents an excellent academic research opportunity for established mid-career and senior scholars interested in law…",
+   "seen": "2027-01-01"
+  },
   {
    "title": "GREAT Scholarships 2027-2028 to Study in the UK (up to £10,000)",
    "link": "https://opportunitydesk.org/2026/12/31/great-scholarships-2027-2028/",
@@ -155,6 +185,78 @@
    "ids": [],
    "summary": "The University of Glasgow ASBS Bangladeshi Excellence Award 2027 is an exciting scholarship opportunity for academically outstanding students from Bangladesh who wish to pursue a postgraduate taught …",
    "seen": "2026-12-31"
+  },
+  {
+   "title": "Petroleum Technology Development Fund (PTDF) 2027/2028 Overseas Postgraduate (Masters & PhD) Scholarship Scheme for study in the United Kingdom, Germany, France and Malaysia (Full…",
+   "link": "https://www.opportunitiesforafricans.com/petroleum-technology-development-fund-ptdf-2027-2028-overseas-postgraduate-masters-phd-scholarship-scheme/",
+   "date": "2026-12-31",
+   "source": "Opportunities for Africans",
+   "official": false,
+   "ids": [
+    "ptdf"
+   ],
+   "summary": "Application Deadline: 10th February 2027 Applications are now open for the 2027/2028 Petroleum Technology Development Fund (PTDF) Overseas Postgraduate (Masters & PhD) Scholarship Scheme. The Petrole…",
+   "seen": "2027-01-01"
+  },
+  {
+   "title": "10 Grant Opportunities for NGOs and Businesses in 2027 – December 31, 2027",
+   "link": "https://opportunitydesk.org/2026/12/31/10-grant-opportunities-for-ngos-and-businesses-in-2027-december-31-2027/",
+   "date": "2026-12-31",
+   "source": "Opportunity Desk",
+   "official": false,
+   "ids": [],
+   "summary": "1. SEARCA Travel Grant Program 2027SEARCA offers funding of up to US$1,200 to agricultural professionals, social scientists and graduate students from Southeast Asia to participate in scientific conf…",
+   "seen": "2027-01-01"
+  },
+  {
+   "title": "One Family Foundation Regional Engagement Fellowship 2027 in Europe: Full-Time Opportunity for Policy, International Development and Social Innovation Professionals",
+   "link": "https://opportunitiesforyouth.org/2026/12/31/one-family-foundation-regional-engagement-fellowship-2027-in-europe-full-time-opportunity-for-policy-international-development-and-social-innovation-professionals/",
+   "date": "2026-12-31",
+   "source": "Opportunities for Youth",
+   "official": false,
+   "ids": [],
+   "summary": "Are you a graduate with experience in public policy, international relations, government affairs, political science or international development? Are you passionate about social innovation, sustainab…",
+   "seen": "2027-01-01"
+  },
+  {
+   "title": "Nike N7 Fund 2026–2027: Annual Grant Funding to Empower Indigenous Youth Through Sports in North America",
+   "link": "https://opportunitiesforyouth.org/2026/12/31/nike-n7-fund-2026-2027-annual-grant-funding-to-empower-indigenous-youth-through-sports-in-north-america/",
+   "date": "2026-12-31",
+   "source": "Opportunities for Youth",
+   "official": false,
+   "ids": [],
+   "summary": "Nike, Inc. has announced the N7 Fund 2026–2027, a major funding opportunity designed to support nonprofit organizations working to empower Indigenous youth through sports across North America. With a…",
+   "seen": "2027-01-01"
+  },
+  {
+   "title": "Harvard Berkman Klein Center 2027–2028 Fellowship Program: Apply for a Research Fellowship in Artificial Intelligence, Youth Safety and AI Transparency with Funding of Up to $75,0…",
+   "link": "https://opportunitiesforyouth.org/2026/12/31/harvard-berkman-klein-center-2027-2028-fellowship-program-apply-for-a-research-fellowship-in-artificial-intelligence-youth-safety-and-ai-transparency-with-funding-of-up-to-75000/",
+   "date": "2026-12-31",
+   "source": "Opportunities for Youth",
+   "official": false,
+   "ids": [],
+   "summary": "The Berkman Klein Center for Internet & Society at Harvard University is inviting applications for its prestigious 2027–2028 Fellowship Program, an opportunity designed for researchers, professionals…",
+   "seen": "2027-01-01"
+  },
+  {
+   "title": "White House Fellowship 2027–2028: Paid Leadership and Public Service Opportunity in Washington, D.C. for U.S. Citizens",
+   "link": "https://opportunitiesforyouth.org/2026/12/31/white-house-fellowship-2027-2028-paid-leadership-and-public-service-opportunity-in-washington-d-c-for-u-s-citizens/",
+   "date": "2026-12-31",
+   "source": "Opportunities for Youth",
+   "official": false,
+   "ids": [],
+   "summary": "The White House Fellows Program is accepting applications for its 2027–2028 class, offering an opportunity for outstanding individuals to gain first-hand experience in the United States federal gover…",
+   "seen": "2027-01-01"
+  },
+  {
+   "title": "Smithsonian-Mason School of Conservation Summer 2027 Research Opportunity: Fully Funded 10-Week Conservation Research Programme Offering $7,000 Stipend, Travel Support, Accommodat…",
+   "link": "https://opportunitiesforyouth.org/2026/12/31/smithsonian-mason-school-of-conservation-summer-2027-research-opportunity-fully-funded-10-week-conservation-research-programme-offering-7000-stipend-travel-support-accommodation-and-meals/",
+   "date": "2026-12-31",
+   "source": "Opportunities for Youth",
+   "official": false,
+   "ids": [],
+   "summary": "Students interested in conservation biology, wildlife research, biodiversity protection, ecological studies and environmental sustainability have an opportunity to gain practical research experience …",
+   "seen": "2027-01-01"
   },
   {
    "title": "EUI School of Transnational Governance Policy Leader Fellowship 2027 (Fully-funded)",
@@ -1575,110 +1677,6 @@
    "ids": [],
    "summary": "Deadline: January 4, 2027 Applications are open for the Instituut Gak Fellowship at NIAS 2027-2028. The fellowship allows researchers to concentrate fully on a topic in social security or labour mark…",
    "seen": "2026-12-16"
-  },
-  {
-   "title": "Presidential Precinct Global Democracy Fellowship 2027 (Funded)",
-   "link": "https://opportunitydesk.org/2026/12/16/presidential-precinct-global-democracy-fellowship-2027/",
-   "date": "2026-12-16",
-   "source": "Opportunity Desk",
-   "official": false,
-   "ids": [],
-   "summary": "Deadline: January 8, 2027 Applications are invited for the Presidential Precinct Global Democracy Fellowship 2027. The Global Democracy Fellowship brings together leaders working to strengthen civil …",
-   "seen": "2026-12-16"
-  },
-  {
-   "title": "Little Big Fellowship 2027 for Nonprofit and Social Enterprise Leaders",
-   "link": "https://opportunitydesk.org/2026/12/16/little-big-fellowship-2027/",
-   "date": "2026-12-16",
-   "source": "Opportunity Desk",
-   "official": false,
-   "ids": [],
-   "summary": "Deadline: January 17, 2027 Are you leading a social impact organization in its early stages? Applications are open for the Little Big Fellowship 2027. Join this 8-month fellowship, February to Septem…",
-   "seen": "2026-12-16"
-  },
-  {
-   "title": "World Press Institute Fellowship 2027 in USA (Fully Funded)",
-   "link": "https://opportunitiescorners.com/world-press-institute-fellowship-2027/",
-   "date": "2026-12-16",
-   "source": "Opportunities Corners",
-   "official": false,
-   "ids": [],
-   "summary": "Applications are now open for the World Press Institute Fellowship 2027 in the USA. The fellowship invites professional journalists from all around the world to explore American media, culture, polit…",
-   "seen": "2026-12-16"
-  },
-  {
-   "title": "Aalto University Excellence Scholarship 2027 (Study in Finland)",
-   "link": "https://opportunitiescorners.com/aalto-university-excellence-scholarship/",
-   "date": "2026-12-16",
-   "source": "Opportunities Corners",
-   "official": false,
-   "ids": [],
-   "summary": "Applications are now open for the Aalto University Excellence Scholarship 2027 in Finland. International students worldwide can apply for admission to Aalto University’s two-year master’s degree prog…",
-   "seen": "2026-12-16"
-  },
-  {
-   "title": "Central University of Finance and Economics CSC Scholarship in China 2027 | Fully Funded",
-   "link": "https://www.scholarshipregion.com/cufe-csc-scholarship/",
-   "date": "2026-12-16",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [
-    "csc-china"
-   ],
-   "summary": "Applications are open for the Central University of Finance and Economics CSC Scholarship 2027 (CUFE), a fully funded Chinese Government Scholarship for English-taught Master’s and PhD study in Beiji…",
-   "seen": "2026-12-17"
-  },
-  {
-   "title": "Fully Funded PhD in Austria 2027 at ISTA | How To Apply",
-   "link": "https://www.scholarshipregion.com/ista-phd-programme-austria/",
-   "date": "2026-12-16",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "Applications are open for the ISTA PhD Programme 2027, a fully funded PhD in Austria at the Institute of Science and Technology Austria near Vienna. PhD students are employed by ISTA and earn €3,053 …",
-   "seen": "2026-12-17"
-  },
-  {
-   "title": "Missouri S&T Kummer Vanguard Scholarship 2027 | How To Apply",
-   "link": "https://www.scholarshipregion.com/missouri-st-kummer-vanguard-scholarship/",
-   "date": "2026-12-16",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "Applications are open for the Missouri S&T Kummer Vanguard Scholarship 2027, worth $2,000 a year for up to four years ($8,000) at Missouri University of Science and Technology in the USA. The award c…",
-   "seen": "2026-12-17"
-  },
-  {
-   "title": "Commonwealth Youth Awards for Young Leaders 2027 | How To Apply",
-   "link": "https://www.scholarshipregion.com/commonwealth-youth-awards/",
-   "date": "2026-12-16",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "Entries are open for the Commonwealth Youth Awards 2027, which honour young leaders aged 15 to 29 making a difference in their communities. Twenty finalists win £1,000 each, regional winners get an e…",
-   "seen": "2026-12-17"
-  },
-  {
-   "title": "University of Pennsylvania Postdoctoral Fellowship 2027 | Apply Now",
-   "link": "https://www.scholarshipregion.com/penn-tnc-postdoctoral-fellowship/",
-   "date": "2026-12-16",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [],
-   "summary": "Applications are open for the University of Pennsylvania Postdoctoral Fellowship 2027 (the Penn–TNC Sustainability and Conservation Science Postdoctoral Fellowship) in the USA. Fellows earn $70,000 a…",
-   "seen": "2026-12-17"
-  },
-  {
-   "title": "EESIC Erasmus Mundus Scholarship 2027 | Fully Funded",
-   "link": "https://www.scholarshipregion.com/eesic-erasmus-mundus-scholarship/",
-   "date": "2026-12-16",
-   "source": "Scholarship Region",
-   "official": false,
-   "ids": [
-    "erasmus"
-   ],
-   "summary": "Applications are open for the EESIC Erasmus Mundus Scholarship 2027, a fully funded two-year Master’s in environmental engineering across Italy, Portugal and Spain. Scholarship holders get €1,400 eve…",
-   "seen": "2026-12-17"
   }
  ]
 }
