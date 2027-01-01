@@ -201,10 +201,10 @@
    "source": "GloFAS, Copernicus Emergency Management Service",
    "licence": "Copernicus licence; free with attribution",
    "update": "Daily",
-   "rows": 4124,
+   "rows": 4194,
    "first": "2026-10-10",
-   "last": "2026-12-31",
-   "bytes": 581124,
+   "last": "2027-01-01",
+   "bytes": 590928,
    "fields": [
     {
      "name": "date",
@@ -486,10 +486,10 @@
    "source": "Nigerian Meteorological Agency (NiMet) Weather API",
    "licence": "Credit NiMet",
    "update": "Daily",
-   "rows": 11715,
+   "rows": 11880,
    "first": "2026-10-10",
-   "last": "2026-12-31",
-   "bytes": 920698,
+   "last": "2027-01-01",
+   "bytes": 933029,
    "fields": [
     {
      "name": "issued",
@@ -618,8 +618,40 @@
     "snapshots/2026-12/wpdx.json.gz"
    ],
    "bytes": 2043537
+  },
+  {
+   "month": "2027-01",
+   "files": [
+    "snapshots/2027-01/aqueduct.json.gz",
+    "snapshots/2027-01/aquifers.json.gz",
+    "snapshots/2027-01/atlas.json.gz",
+    "snapshots/2027-01/bgs_groundwater_nigeria.json.gz",
+    "snapshots/2027-01/conflicts.json.gz",
+    "snapshots/2027-01/corrections.json.gz",
+    "snapshots/2027-01/curated.json.gz",
+    "snapshots/2027-01/fao_dams.json.gz",
+    "snapshots/2027-01/flood_health.json.gz",
+    "snapshots/2027-01/flood_lga.json.gz",
+    "snapshots/2027-01/floodhistory.json.gz",
+    "snapshots/2027-01/floodwatch.json.gz",
+    "snapshots/2027-01/gauges.json.gz",
+    "snapshots/2027-01/groundwater.json.gz",
+    "snapshots/2027-01/health.json.gz",
+    "snapshots/2027-01/ndcd_water.json.gz",
+    "snapshots/2027-01/oilspills.json.gz",
+    "snapshots/2027-01/reports.json.gz",
+    "snapshots/2027-01/reservoir_watch.json.gz",
+    "snapshots/2027-01/reservoir_watch_national.json.gz",
+    "snapshots/2027-01/riparian.json.gz",
+    "snapshots/2027-01/riparian_reaches.json.gz",
+    "snapshots/2027-01/roads.json.gz",
+    "snapshots/2027-01/srp.json.gz",
+    "snapshots/2027-01/waterpoints.json.gz",
+    "snapshots/2027-01/wpdx.json.gz"
+   ],
+   "bytes": 2121489
   }
  ],
  "citation": "Amool, S. H. (2026). Nigeria Water Resources Atlas: data archive [Data set]. https://shagbaor.com/water-atlas/archive/",
- "generated": "2026-12-31T22:47Z"
+ "generated": "2027-01-01T03:57Z"
 }
