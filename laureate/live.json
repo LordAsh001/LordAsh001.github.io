@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "sources": [
   {
    "source": "Opportunities for Africans",
@@ -14,12 +14,12 @@
   {
    "source": "Opportunities Corners",
    "ok": true,
-   "items": 4
+   "items": 3
   },
   {
    "source": "Scholarship Region",
-   "ok": false,
-   "error": "not well-formed (invalid token): line 1, column 119"
+   "ok": true,
+   "items": 8
   },
   {
    "source": "Opportunities for Youth",
@@ -56,6 +56,16 @@
   }
  ],
  "items": [
+  {
+   "title": "O’Shaughnessy Fellowships & Grants 2027: Up to $100,000 in Equity-Free Funding for Scientists, Entrepreneurs & Creatives Worldwide",
+   "link": "https://opportunitiesforyouth.org/2027/01/02/call-for-applications-oshaughnessy-fellowships-2024receive-100000-grant-and-awards/",
+   "date": "2027-01-02",
+   "source": "Opportunities for Youth",
+   "official": false,
+   "ids": [],
+   "summary": "The O’Shaughnessy Fellowships & Grants are a globally competitive funding program supporting visionary individuals who are advancing science, technology, art, and human progress. The program provides…",
+   "seen": "2027-01-02"
+  },
   {
    "title": "African Skills Hubs Competition 2027 ($10,000 award)",
    "link": "https://opportunitydesk.org/2027/01/01/african-skills-hubs-competition-2027/",
@@ -257,6 +267,48 @@
    "ids": [],
    "summary": "Students interested in conservation biology, wildlife research, biodiversity protection, ecological studies and environmental sustainability have an opportunity to gain practical research experience …",
    "seen": "2027-01-01"
+  },
+  {
+   "title": "European Youth Summit Scholarship in Madrid 2027 | Fully Funded",
+   "link": "https://www.scholarshipregion.com/european-youth-summit-scholarship-madrid/",
+   "date": "2026-12-31",
+   "source": "Scholarship Region",
+   "official": false,
+   "ids": [],
+   "summary": "Applications are open for the 2027 European Youth Summit Scholarship. The European Youth Summit Scholarship offers 300 places at a four-day diplomacy and leadership summit in Madrid, Spain, including…",
+   "seen": "2027-01-02"
+  },
+  {
+   "title": "ReSound Erasmus Mundus Scholarship 2027 | Fully Funded",
+   "link": "https://www.scholarshipregion.com/resound-erasmus-mundus-scholarship/",
+   "date": "2026-12-31",
+   "source": "Scholarship Region",
+   "official": false,
+   "ids": [
+    "erasmus"
+   ],
+   "summary": "Applications are open for the 2027 ReSound Erasmus Mundus Scholarship. The ReSound Erasmus Mundus Scholarship fully funds a two-year joint master’s in sound studies across Ireland, Portugal and Lithu…",
+   "seen": "2027-01-02"
+  },
+  {
+   "title": "Wesleyan African Scholars Undergraduate Scholarship USA 2027 | How To Apply",
+   "link": "https://www.scholarshipregion.com/wesleyan-african-scholars-program/",
+   "date": "2026-12-31",
+   "source": "Scholarship Region",
+   "official": false,
+   "ids": [],
+   "summary": "Applications are open for the 2027 Wesleyan African Scholars Program. The Wesleyan African Scholars Program gives exceptionally promising African students a full scholarship for a four-year bachelor’…",
+   "seen": "2027-01-02"
+  },
+  {
+   "title": "Hyundai Motor Group Scholarship SOAS University of London 2027 | Fully Funded",
+   "link": "https://www.scholarshipregion.com/hyundai-motor-group-scholarship/",
+   "date": "2026-12-31",
+   "source": "Scholarship Region",
+   "official": false,
+   "ids": [],
+   "summary": "Applications are open for the 2027 Hyundai Motor Group Scholarship at SOAS University of London. The Hyundai Motor Group Scholarship gives African students a £30,000 master’s award or a funded PhD wi…",
+   "seen": "2027-01-02"
   },
   {
    "title": "EUI School of Transnational Governance Policy Leader Fellowship 2027 (Fully-funded)",
@@ -1625,58 +1677,6 @@
    "ids": [],
    "summary": "Are you a student actively involved in movements for social change, liberation, self-determination, and social or economic justice? The Davis-Putter Scholarship Fund provides need-based financial sup…",
    "seen": "2026-12-18"
-  },
-  {
-   "title": "Columbia Climate School Global Impact Lab Accelerator 2027: Apply for Up to $50,000 in Grant Funding to Develop Innovative Climate and Sustainability Solutions",
-   "link": "https://opportunitiesforyouth.org/2026/12/17/columbia-climate-school-global-impact-lab-accelerator-2027-apply-for-up-to-50000-in-grant-funding-to-develop-innovative-climate-and-sustainability-solutions/",
-   "date": "2026-12-17",
-   "source": "Opportunities for Youth",
-   "official": false,
-   "ids": [],
-   "summary": "Overview: Columbia University Opens Applications for the Global Impact Lab Accelerator Fall 2027 Are you a researcher, entrepreneur, startup founder, nonprofit leader, or impact-driven professional w…",
-   "seen": "2026-12-18"
-  },
-  {
-   "title": "AILA International Fellowship 2027: Join a Global Network of Leaders for an Intensive Executive Leadership Programme at CSIS in Washington, D.C.",
-   "link": "https://opportunitiesforyouth.org/2026/12/17/aila-international-fellowship-2027-join-a-global-network-of-leaders-for-an-intensive-executive-leadership-programme-at-csis-in-washington-d-c/",
-   "date": "2026-12-17",
-   "source": "Opportunities for Youth",
-   "official": false,
-   "ids": [],
-   "summary": "Are you an accomplished professional, emerging entrepreneur, or aspiring global leader looking to strengthen your leadership capabilities and make a meaningful impact on today’s complex international…",
-   "seen": "2026-12-18"
-  },
-  {
-   "title": "Stipendium Hungaricum Scholarship 2027/2028 Academic Year",
-   "link": "https://education.gov.ng/stipendium-hungaricum-scholarship-2027-2028-academic-year/",
-   "date": "2026-12-16",
-   "source": "Federal Ministry of Education, Nigeria",
-   "official": true,
-   "ids": [
-    "hungaricum"
-   ],
-   "summary": "Interested candidates are to note that the scholarship award: a) Is at no cost to the Federal Government of Nigeria b) For both undergraduates with 2025 or 2026 WAEC Certificates (7 Distinctions As &…",
-   "seen": "2026-12-17"
-  },
-  {
-   "title": "Richard C. Longworth Media Fellowships 2027 (up to $20,000)",
-   "link": "https://opportunitydesk.org/2026/12/16/richard-c-longworth-media-fellowships-2027/",
-   "date": "2026-12-16",
-   "source": "Opportunity Desk",
-   "official": false,
-   "ids": [],
-   "summary": "Deadline: February 1, 2027 Applications are open for the Richard C. Longworth Media Fellowships 2027. This grant aims to promote international reporting by Midwestern journalists. The Longworth Media…",
-   "seen": "2026-12-16"
-  },
-  {
-   "title": "Instituut Gak Fellowship at NIAS 2027-2028 (Stipend available)",
-   "link": "https://opportunitydesk.org/2026/12/16/instituut-gak-fellowship-at-nias-2027-2028/",
-   "date": "2026-12-16",
-   "source": "Opportunity Desk",
-   "official": false,
-   "ids": [],
-   "summary": "Deadline: January 4, 2027 Applications are open for the Instituut Gak Fellowship at NIAS 2027-2028. The fellowship allows researchers to concentrate fully on a topic in social security or labour mark…",
-   "seen": "2026-12-16"
   }
  ]
 }
