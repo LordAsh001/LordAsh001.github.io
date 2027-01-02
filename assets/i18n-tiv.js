@@ -285,7 +285,8 @@
     if(p.closest && p.closest('[data-tiv-done]')) return;
     var t = tr(n.nodeValue); if(t === null || t === key(n.nodeValue)) return;
     var lead = n.nodeValue.match(/^\s*/)[0], tail = n.nodeValue.match(/\s*$/)[0];
-    if(p.nodeName === 'OPTION'){ n.nodeValue = lead + t + tail; return; }
+    /* an HTML span inside an SVG chart is never drawn, so chart text is changed in place */
+    if(p.nodeName === 'OPTION' || p.namespaceURI === 'http://www.w3.org/2000/svg'){ n.nodeValue = lead + t + tail; return; }
     var sp = document.createElement('span'); sp.setAttribute('lang','tiv'); sp.setAttribute('data-tiv-done',''); sp.textContent = t;
     if(lead) p.insertBefore(document.createTextNode(lead), n);
     p.insertBefore(sp, n);

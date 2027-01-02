@@ -1419,7 +1419,7 @@ function renderLegend(){
 const state={q:'',groups:new Set([0,2,3,4,5,6]),st:'',basin:'',lvl:'',sort:'size',limit:120,sel:null};
 const DEFAULT_GROUPS=[0,2,3,4,5,6];
 function initFilters(){
-  $('#state').innerHTML='<option value="">All 36 states + FCT</option>'+STATES.map(s=>`<option>${esc(s)}</option>`).join('');
+  $('#state').innerHTML='<option value="">All 36 states + FCT</option>'+STATES.map(s=>`<option value="${esc(s)}" data-tiv-done="1">${esc(s)}</option>`).join('');
   $('#basin').innerHTML='<option value="">All basins</option>'+BASINS.map(s=>`<option>${esc(s)}</option>`).join('');
   let qt;$('#q').addEventListener('input',e=>{clearTimeout(qt);qt=setTimeout(()=>{state.q=e.target.value.trim().toLowerCase();state.limit=120;if(state.q)state.groups=new Set(GROUPS.map((g,i)=>i));update()},150)});
   $('#state').onchange=()=>{state.st=$('#state').value;state.limit=120;update();zoomState(state.st)};
@@ -1631,9 +1631,11 @@ async function loadLive(f,b){
 let tipEl=null;
 function tip(el,html,x,y){if(!tipEl){tipEl=document.createElement('div');tipEl.className='vtip'}el.appendChild(tipEl);tipEl.innerHTML=html;tipEl.style.left=x+'px';tipEl.style.top=y+'px';tipEl.hidden=false}
 function hideTip(){if(tipEl)tipEl.hidden=true}
+/* state names must not go through the Tiv word list: "Rivers" is a state as well as a word */
+const keepName=n=>STATES.includes(n)?' data-tiv-done="1"':'';
 function hbar(el,rows,o={}){
   const W=560,lw=o.lw||140,rh=o.rh||20,H=rows.length*rh+8,max=Math.max(...rows.map(r=>r.v))||1,iw=W-lw-64;
-  el.innerHTML=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(o.title||'')}">${rows.map((r,i)=>{const w=Math.max(1,r.v/max*iw),y=i*rh+4;return`<g data-i="${i}" ${r.on?`style="cursor:pointer"`:''}><rect x="0" y="${y-2}" width="${W}" height="${rh}" fill="transparent"/><text x="${lw-8}" y="${y+rh/2+2}" text-anchor="end" class="lab">${esc(r.l)}</text><rect x="${lw}" y="${y+3}" width="${w}" height="${rh-8}" rx="3" fill="${r.c||'var(--bar)'}"/><text x="${lw+w+5}" y="${y+rh/2+2}">${o.f?o.f(r.v):fmt.format(r.v)}</text></g>`}).join('')}</svg>`;
+  el.innerHTML=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(o.title||'')}">${rows.map((r,i)=>{const w=Math.max(1,r.v/max*iw),y=i*rh+4;return`<g data-i="${i}" ${r.on?`style="cursor:pointer"`:''}><rect x="0" y="${y-2}" width="${W}" height="${rh}" fill="transparent"/><text x="${lw-8}" y="${y+rh/2+2}" text-anchor="end" class="lab"${keepName(r.l)}>${esc(r.l)}</text><rect x="${lw}" y="${y+3}" width="${w}" height="${rh-8}" rx="3" fill="${r.c||'var(--bar)'}"/><text x="${lw+w+5}" y="${y+rh/2+2}">${o.f?o.f(r.v):fmt.format(r.v)}</text></g>`}).join('')}</svg>`;
   el.querySelectorAll('g[data-i]').forEach(g=>{const r=rows[+g.dataset.i];g.onmousemove=e=>{const bb=el.getBoundingClientRect();tip(el,`<b>${esc(r.l)}</b> · ${o.f?o.f(r.v):fmt.format(r.v)}${r.t?'<br>'+r.t:''}`,e.clientX-bb.left,e.clientY-bb.top)};g.onmouseleave=hideTip;if(r.on)g.onclick=r.on});
 }
 function cols(el,pts,o={}){
@@ -2056,7 +2058,7 @@ function buildNgo(){
      <p style="margin:0;font-size:12.5px;line-height:1.45;color:var(--muted,inherit)">By publishing, you confirm this is your own observation, accurate as far as you know, and that it does not accuse a named or identifiable person, company or community of wrongdoing. Reports are public, shown as unverified, and may be edited or removed. <a href="/terms.html#contrib" target="_blank" rel="noopener">Contribution rules</a>.</p>
      <p id="r-msg" class="loading" style="margin:0"></p></form>
      <p class="loading" style="margin:0">In an emergency, contact your State Emergency Management Agency or NEMA first.</p></article>
-   <article class="card"><h3>Shared field log</h3><div class="sub">Most recent reports from all contributors.</div><div class="row2"><select id="rf-type"><option value="">All report types</option>${RTYPES.map(t=>`<option>${t}</option>`).join('')}</select><select id="rf-state"><option value="">All states</option>${STATES.map(s=>`<option>${esc(s)}</option>`).join('')}</select></div><div class="feed" id="feed"></div></article>
+   <article class="card"><h3>Shared field log</h3><div class="sub">Most recent reports from all contributors.</div><div class="row2"><select id="rf-type"><option value="">All report types</option>${RTYPES.map(t=>`<option>${t}</option>`).join('')}</select><select id="rf-state"><option value="">All states</option>${STATES.map(s=>`<option value="${esc(s)}" data-tiv-done="1">${esc(s)}</option>`).join('')}</select></div><div class="feed" id="feed"></div></article>
    <article class="card"><h3>My watchlist</h3><div class="sub">Places you starred in their profiles. Saved in this browser only.</div><div id="watch"></div></article>
    <article class="card"><h3>Large dams with no published profile</h3><div class="sub">Named reservoirs in Global Dam Watch without a Wikipedia article: a gap for students, journalists and RBDAs to fill.</div>${tbl(noprof,[['Dam',f=>esc(f.n)],['River',f=>esc(f.river||'')],['Mm³',f=>f.cap?fmt.format(Math.round(f.cap)):'–',1]])}</article>
    <article class="card"><h3>Reservoirs seen from space but unnamed</h3><div class="sub">${unnamed.length} reservoirs mapped from satellite images (GOODD, GROD, JRC) with no name on record. Know one? Send a “Data correction”.</div>${tbl(unnamed,[['Record',f=>esc(f.n)],['State',f=>esc(f.s)],['Mm³',f=>f.cap?fmt1.format(f.cap):'–',1]])}</article>
@@ -2193,7 +2195,7 @@ function gbars(el,rows,o={}){
   const S=[['pl','Planned','var(--bar2)'],['dv','Developed','var(--bar)'],['ir','Irrigated 2003/04','var(--g2)']];
   const W=560,lw=o.lw||110,rh=30,H=rows.length*rh+8,max=Math.max(...rows.flatMap(r=>S.map(s=>r[s[0]]||0)))||1,iw=W-lw-70;
   let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(o.title||'')}">`;
-  rows.forEach((r,i)=>{const y=i*rh+4;s+=`<g data-i="${i}" style="cursor:pointer"><rect x="0" y="${y}" width="${W}" height="${rh}" fill="transparent"/><text x="${lw-8}" y="${y+rh/2+3}" text-anchor="end" class="lab">${esc(r.n)}</text>`;
+  rows.forEach((r,i)=>{const y=i*rh+4;s+=`<g data-i="${i}" style="cursor:pointer"><rect x="0" y="${y}" width="${W}" height="${rh}" fill="transparent"/><text x="${lw-8}" y="${y+rh/2+3}" text-anchor="end" class="lab"${keepName(r.n)}>${esc(r.n)}</text>`;
     S.forEach(([k,,c],j)=>{const w=Math.max(r[k]?1:0,(r[k]||0)/max*iw);s+=`<rect x="${lw}" y="${y+3+j*8}" width="${w}" height="7" rx="2" fill="${c}"/>`});
     s+=`<text x="${lw+Math.max(1,(r.pl||0)/max*iw)+5}" y="${y+12}">${fmt.format(r.pl)}</text></g>`});
   el.innerHTML=s+`</svg><div class="qkey">${S.map(([,n,c])=>`<span><i class="band" style="--c:${c};opacity:1"></i>${n}</span>`).join('')}</div>`;
