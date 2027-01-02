@@ -2440,14 +2440,22 @@ async function liveReaches(){
 }
 function stateAt(lo,la){if(lo==null||!statesLayer)return null;let s=null;statesLayer.eachLayer(l=>{if(s)return;const ll=L.latLng(la,lo);if(l.getBounds().contains(ll)&&pip(ll,l))s=l.feature.properties.n});return s}
 function pip(ll,poly){const x=ll.lng,y=ll.lat;const rings=poly.getLatLngs().flat(1).filter(r=>Array.isArray(r)&&r.length&&r[0].lat!=null);let inside=false;rings.forEach(r=>{for(let i=0,j=r.length-1;i<r.length;j=i++){const xi=r[i].lng,yi=r[i].lat,xj=r[j].lng,yj=r[j].lat;if(((yi>y)!==(yj>y))&&(x<(xj-xi)*(y-yi)/(yj-yi)+xi))inside=!inside}});return inside}
+// Stored forecasts show at once; each live source is added when it answers, or dropped after LIVE_WAIT.
+const LIVE_WAIT=15000;let liveRun=0;
+const inTime=p=>{let t;return Promise.race([p,new Promise((_,no)=>{t=setTimeout(()=>no(new Error('timed out')),LIVE_WAIT)})]).finally(()=>clearTimeout(t))};
 async function refreshLive(){
-  const [fw,gd,rc]=await Promise.allSettled([fwData(!!LIVEFW.at),LIVE?liveGdacs():Promise.reject('offline'),LIVE?liveReaches():Promise.reject('offline')]);
-  LIVEFW.gdacs=gd.status==='fulfilled'?gd.value:null;LIVEFW.reaches=rc.status==='fulfilled'?rc.value:null;LIVEFW.at=new Date();
+  const run=++liveRun,src=(k,f)=>(LIVE?inTime(f()):Promise.reject('offline')).catch(()=>null).then(v=>{if(run!==liveRun)return;LIVEFW[k]=v;if(FW)renderLive()});
+  const live=[src('gdacs',liveGdacs),src('reaches',liveReaches)];
+  await inTime(fwData(!!LIVEFW.at)).catch(()=>{FW=FW||{}});
+  if(run!==liveRun)return;
   renderLive();
+  await Promise.all(live);
+  if(run!==liveRun)return;
+  LIVEFW.at=new Date();renderLive(true);
 }
 const gname=p=>!p.n||/^not a station$/i.test(p.n)?'GloFAS model point (no gauge)':p.n.replace(/\bA\b/,'at');
 function glofasRows(){const P=((FW||{}).glofas||{}).points||[];return P.filter(p=>p.country==='Nigeria'||/niger|benue|benoue|faro|mayo kebi|komadugu|yobe|sokoto|rima|alibori|mekrou/i.test((p.river||'')+' '+(p.basin||'')))}
-function renderLive(){
+function renderLive(done){
   if(!$('#fw-kpi'))return;const fw=FW||{};const G=fw.glofas||{},GG=fw.geoglows||{};
   const gd=LIVEFW.gdacs||((fw.gdacs||{}).events)||[];const gdLive=!!LIVEFW.gdacs;
   const rch=LIVEFW.reaches;const rcount=rch?rch.length:Object.values(GG.reach_counts||{}).reduce((a,b)=>a+b,0);
@@ -2457,7 +2465,7 @@ function renderLive(){
   $('#fw-kpi').innerHTML=`<div class="kpi"><b>${al.length}</b><span>GloFAS reporting points with an official flood alert</span><small>${any2.length} show some chance of a 2-year flood · forecast ${esc((G.time||'').slice(0,10))}</small></div>
    <div class="kpi"><b>${fmt.format(rcount)}</b><span>river stretches in Nigeria forecast above a 2-year flood flow</span><small>GEOGLOWS (ECMWF)${rbig!=null?` · ${fmt.format(rbig)} on larger rivers`:''}${rch?' · live':''}</small></div>
    <div class="kpi"><b>${active.length}</b><span>GDACS flood events active in Nigeria</span><small>${gd.length} in the last 120 days${gdLive?' · live':''}</small></div>`;
-  $('#fw-when').textContent=`Live sources checked ${LIVEFW.at.toLocaleTimeString([], {hour:'2-digit',minute:'2-digit'})} your time; the page refreshes them every 15 minutes while open. Stored forecasts updated ${fw.checked?new Date(fw.checked.replace('Z',':00Z')).toLocaleString([], {day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}):'–'}.`;
+  if(done)$('#fw-when').textContent=`Live sources checked ${LIVEFW.at.toLocaleTimeString([], {hour:'2-digit',minute:'2-digit'})} your time; the page refreshes them every 15 minutes while open. Stored forecasts updated ${fw.checked?new Date(fw.checked.replace('Z',':00Z')).toLocaleString([], {day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}):'–'}.`;
   const order={Severe:3,High:2,Medium:1};
   const rows=[...pts].sort((a,b)=>(order[b.alert]||0)-(order[a.alert]||0)||(b.p2||0)-(a.p2||0)||(b.area||0)-(a.area||0));
   $('#fw-glofas').innerHTML=rows.length?`<div class="tbl-wrap" style="max-height:420px"><table class="dt"><thead><tr><th>Station</th><th>River</th><th>Where</th><th class="n">2-yr %</th><th class="n">5-yr %</th><th class="n">20-yr %</th><th>Alert</th><th>Highest chance</th></tr></thead><tbody>${rows.map(p=>`<tr class="click" data-ll="${p.la},${p.lo}"><td><b>${esc(gname(p))}</b> <span class="mono" style="font-size:11px;color:var(--muted)">${esc(p.id==='NA'?'':p.id)}</span></td><td>${esc(p.river&&p.river!=='NA'?p.river:'')}</td><td>${esc(p.st||p.country||'')}</td><td class="n">${p.p2??'–'}</td><td class="n">${p.p5??'–'}</td><td class="n">${p.p20??'–'}</td><td>${p.alert&&p.alert!=='Inactive'?`<span class="status s${order[p.alert]||1}">${esc(p.alert)}</span>`:'<span style="color:var(--muted)">None</span>'}</td><td>${esc(p.peak||'')}</td></tr>`).join('')}</tbody></table></div><p class="sm-note">Maximum probability, across the 51-member ECMWF ensemble over the forecast period, of exceeding the 2-, 5- and 20-year flood flow at each official GloFAS reporting point. Click a row to see it on the map.</p>`:'<p class="loading">GloFAS reporting-point alerts are refreshed hourly; none are stored yet.</p>';
