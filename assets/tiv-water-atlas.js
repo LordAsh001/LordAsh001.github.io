@@ -851,6 +851,8 @@ window.__tivAdd({
  "C · single listing": "C · i nger hen ijiir môm",
  "Atlas correction": "Msôron u atlas",
  "new model": "mhen u he",
+ "Most river points read “Below normal”.": "Ajiir a ijir kpishi tese “Kpeghe a er i lu hanma shighe”.",
+ "This comes from the GloFAS model, not from gauges. Versions 4 and 5 of the model both show low flows since the middle of 2026, but both depend on similar weather data. No gauge measurements were available to confirm it.": "Kwagh ne due sha mhen u GloFAS, ka u i kar sha ijir ga. Version 4 man version 5 cii tese mngerem ma kpeghen hii ken atô u inyom i 2026, kpa ve cii ve har sha iyenge i mlu u tar i zuan yô. I zua a iyenge i i kar sha ijir i tesen er ka mimi yô ga.",
  "Map of the reservoirs": "Ikyav i tar i ajiir a kangen mngerem"
 },
  "patterns": [
