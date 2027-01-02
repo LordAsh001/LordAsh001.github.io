@@ -1,0 +1,10 @@
+{"version":"1.0","fixed_before_counts":"2027-01-01",
+"scope":"Atlas plants whose source of supply is 'Mainly gathered from the wild' (27)",
+"years":"up to and including 2026","field":"title only",
+"names":{"Anogeissus leiocarpa":["Anogeissus leiocarpa","Anogeissus leiocarpus","Terminalia leiocarpa"],"Nauclea latifolia":["Nauclea latifolia","Sarcocephalus latifolius"],"Enantia chlorantha":["Enantia chlorantha","Annickia chlorantha"],"Acacia nilotica":["Acacia nilotica","Vachellia nilotica"],"Securidaca longipedunculata":["Securidaca longipedunculata","Securidaca longepedunculata"],"Prosopis africana":["Prosopis africana","Anonychium africanum"],"Vitellaria paradoxa":["Vitellaria paradoxa","Butyrospermum paradoxum"]},
+"words":{"market":["market","markets","marketing","trade","export","commercial","commercialization","commercialisation","value chain","value chains","income","economic","price"],
+"growing":["germination","propagation","grafting","cuttings","domestication","provenance","breeding","cultivation","plantation","plantations","seedling","seedlings","nursery"],
+"pressure":["conservation","threatened","endangered","overexploitation","overharvesting","overexploited","decline","harvesting","vulnerable"]},
+"points":{"Market evidence":"0 titles = 0, 1-2 = 1, 3-9 = 2, 10 or more = 3","Growing evidence":"0 titles = 0, 1-2 = 1, 3-9 = 2, 10 or more = 3",
+"Wild pressure":"1 point if Near Threatened or worse on the IUCN Red List; 1 point if root or bark is listed as a part used; 1 point if 1 or more pressure titles"},
+"groups":"7-9 first, 4-6 second, 0-3 third","ties":"same rank"}

@@ -1223,6 +1223,43 @@
           "doi": "10.5281/zenodo.23589283"
         },
         {
+          "name": "Nigeria Phytochemical Atlas",
+          "text": "Look up 65 Nigerian herbs, spices, fruits and medicinal plants by English, scientific or local name. Each page shows where the plant is recorded, the compound it is studied for, how people use it, how strong the evidence is, and who should avoid it. Other sections compare states and plants, cover prices and world trade, and rank wild plants that could become crops with rules anyone can download and repeat. Every table downloads as CSV or JSON. It is for learning, not medical advice.",
+          "link_label": "Open tool",
+          "sdgs": [
+            3,
+            2,
+            15
+          ],
+          "hidden": false,
+          "url": "/phytochemical-atlas/",
+          "kind": "Interactive map · free",
+          "group": "Nigeria atlases & data",
+          "audience": [
+            "Researchers",
+            "Practitioners",
+            "Educators",
+            "Students"
+          ],
+          "level": "All levels",
+          "numbers": [
+            {
+              "value": "65",
+              "label": "plants"
+            },
+            {
+              "value": "308",
+              "label": "local names in 14 languages"
+            },
+            {
+              "value": "29",
+              "label": "plants with no human study found"
+            }
+          ],
+          "classroom": "give each group a plant from their state, check whether the evidence supports its recorded use, and repeat its crop score with the downloadable script.",
+          "doi": ""
+        },
+        {
           "name": "Nigeria Waste Sites Atlas",
           "text": "Map open waste dumpsites across all 36 states and the FCT on free Sentinel-2 satellite imagery. Documented sites from studies and GPS field surveys sit alongside OpenStreetMap and GRID3 survey layers, a nationwide machine-learning scan ranked by a screening bot, and a national summary of confirmed sites and hectares by state. Every site shows its source and how it was verified, and you can pin new sites and download them as GeoJSON.",
           "link_label": "Open tool",

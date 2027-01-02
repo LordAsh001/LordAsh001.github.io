@@ -1,0 +1,54 @@
+# Repeats the crop evidence score of the Nigeria Phytochemical Atlas (phytochemical-atlas/score/).
+# Runs score.py --fetch, compares the result with the published scores.csv, and writes score/replication.json,
+# which the Data tab shows. It never changes the published counts, scores or rules.
+# Runs when the script or rules change, every quarter, and on demand from the Actions tab.
+# If OpenAlex refuses the run (its free daily allowance is shared), nothing is saved. To avoid that, add a free
+# OpenAlex key as the repository secret OPENALEX_API_KEY.
+name: "Phytochemical atlas: repeat crop score"
+on:
+  workflow_dispatch: {}
+  schedule:
+    - cron: "23 5 4 1,4,7,10 *"
+  push:
+    branches: [main]
+    paths: ["phytochemical-atlas/score/score.py", "phytochemical-atlas/score/protocol.json", ".github/workflows/phytochemical-atlas-score.yml"]
+permissions:
+  contents: write
+concurrency:
+  group: phytochemical-atlas-score
+  cancel-in-progress: false
+jobs:
+  repeat:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Repeat the searches
+        id: run
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+        run: |
+          cp -r phytochemical-atlas/score /tmp/score
+          if python /tmp/score/score.py --fetch; then echo "ok=yes" >> "$GITHUB_OUTPUT"; else echo "::warning::OpenAlex did not answer, so nothing was saved."; fi
+      - name: Compare and save
+        if: steps.run.outputs.ok == 'yes'
+        run: |
+          python - <<'PY'
+          import datetime, json, pathlib, shutil, sys
+          sys.path.insert(0, "/tmp/score")
+          import score
+          old, changed = score.compare()
+          out = pathlib.Path("${{ github.workspace }}") / "phytochemical-atlas/score"
+          (out / "replication.json").write_text(json.dumps({"date": datetime.date.today().strftime("%d %B %Y").lstrip("0"), "total": len(old), "same": len(old) - len(changed), "changed": changed}, indent=1) + "\n")
+          shutil.copy("/tmp/score/counts_new.csv", out / "replication_counts.csv")
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add phytochemical-atlas/score/replication.json phytochemical-atlas/score/replication_counts.csv
+          if ! git diff --cached --quiet; then
+            git commit -m "Phytochemical atlas: repeat crop score"
+            for i in 1 2 3; do git pull --rebase --autostash --quiet && git push --quiet && break || sleep 10; done
+          fi

@@ -23,6 +23,7 @@ var NOTES = [
   [/\/energy-atlas\//, MAP + " Site locations are approximate and the data are not for engineering or investment use."],
   [/\/peoples-atlas\//, "Cultural areas, histories and rulers are indicative, from the sources cited. The atlas takes no position on land, chieftaincy or boundary questions. Map boundaries are approximate and not official."],
   [/\/waste-atlas\//, MAP + " A mapped site shows visible waste on the date given; it does not mean any person, community or company broke the law."],
+  [/\/phytochemical-atlas\//, "For learning and research: not medical advice, and no doses are given. Speak to a doctor, pharmacist or midwife before using any plant as medicine. Recorded use is not proof that a plant works or is safe. Regional supply is an estimate, not a field count."],
   [/\/literature-landscape\//, "Profiles come from public sources such as Wikidata and Wikipedia; inclusion or ranking is not an endorsement. Photos are from Wikimedia Commons, credited with each photo."],
   [/\/history-atlas\//, MAP + " Historic boundaries are reconstructed. Records come from the cited sources and some are unconfirmed. Election figures are not certified results: INEC's declaration prevails, and a flag in the checks is not an allegation of wrongdoing. The atlas does not support or oppose any party or candidate."],
   [/\/diaspora-atlas\//, MAP + " Figures are estimates from the cited sources and dates. Mission addresses, phone numbers and procedures change: confirm with the embassy or consulate before you travel or apply."],
@@ -103,7 +104,7 @@ function scanPhotos(root) { (root.querySelectorAll ? root : document).querySelec
 
 /* ---------- open licence (see /reuse.html and /LICENSE-CONTENT.md) ---------- */
 var CCBY = "https://creativecommons.org/licenses/by/4.0/";
-var OPEN = /\/(lara|market-atlas|tea-studio|eia-studio|symbiosis|laureate|forest-atlas|water-atlas|energy-atlas|health-atlas|peoples-atlas|waste-atlas|literature-landscape|diaspora-atlas|history-atlas|1stpaper)\/|\/(sustainatable|citadel)\.html/;
+var OPEN = /\/(lara|market-atlas|tea-studio|eia-studio|symbiosis|laureate|forest-atlas|water-atlas|energy-atlas|health-atlas|peoples-atlas|waste-atlas|phytochemical-atlas|literature-landscape|diaspora-atlas|history-atlas|1stpaper)\/|\/(sustainatable|citadel)\.html/;
 var isOpen = OPEN.test(path);
 function mountLicence() {
   if (!isOpen) return;

@@ -32,6 +32,7 @@ and compiled data of:
 - Nigeria Health Atlas (`/health-atlas/`)
 - Nigeria Peoples & Cultures Atlas (`/peoples-atlas/`)
 - Nigeria Waste Sites Atlas (`/waste-atlas/`)
+- Nigeria Phytochemical Atlas (`/phytochemical-atlas/`)
 - Nigeria Literature Landscape (`/literature-landscape/`)
 - Nigeria Diaspora Atlas (`/diaspora-atlas/`)
 - Nigeria History Atlas (`/history-atlas/`)
