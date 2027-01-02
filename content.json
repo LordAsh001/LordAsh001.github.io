@@ -704,6 +704,21 @@
           "extra_label": "Open the tool"
         },
         {
+          "text": "doi:10.5281/zenodo.25887555",
+          "link_label": "View on Zenodo",
+          "hidden": false,
+          "category": "Software",
+          "label": "Software · Zenodo · 2027",
+          "title": "Nigeria Phytochemical Atlas",
+          "url": "https://doi.org/10.5281/zenodo.25887555",
+          "authors": "**Amool, S. H.**",
+          "plain": "A map and dataset of 65 Nigerian herbs, spices and medicinal plants, with local names, uses, strength of evidence and safety notes. It also scores how much crop research exists for 27 wild plants, using rules and a script that anyone can repeat.",
+          "takeaway": "",
+          "cite": "Amool, S. H. (2027). Nigeria Phytochemical Atlas: an interactive map and open dataset of herbs, spices and medicinal plants, with a repeatable crop evidence score (Version 1.0) [Software and dataset]. Zenodo. https://doi.org/10.5281/zenodo.25887555",
+          "extra_url": "/phytochemical-atlas/",
+          "extra_label": "Open the tool"
+        },
+        {
           "text": "ORCID iD 0000-0001-8460-6744",
           "link_label": "Open ORCID",
           "hidden": false,
@@ -1257,7 +1272,7 @@
             }
           ],
           "classroom": "give each group a plant from their state, check whether the evidence supports its recorded use, and repeat its crop score with the downloadable script.",
-          "doi": ""
+          "doi": "10.5281/zenodo.25887555"
         },
         {
           "name": "Nigeria Waste Sites Atlas",

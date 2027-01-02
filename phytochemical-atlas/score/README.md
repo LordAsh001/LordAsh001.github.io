@@ -51,4 +51,4 @@ The rules were written down before the counts were seen. They have not been chan
 ## Licence and citation
 
 Code: MIT. Rules and data: CC BY 4.0.
-Amool, S. H. (2027). Nigeria Phytochemical Atlas (Version 1.0). https://shagbaor.com/phytochemical-atlas/
+Amool, S. H. (2027). Nigeria Phytochemical Atlas: an interactive map and open dataset of herbs, spices and medicinal plants, with a repeatable crop evidence score (Version 1.0) [Software and dataset]. Zenodo. https://doi.org/10.5281/zenodo.25887555
