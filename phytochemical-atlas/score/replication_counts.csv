@@ -1,0 +1,28 @@
+plant,market_raw,market,growing_raw,growing,pressure_raw,pressure,market_clean,growing_clean,pressure_clean,market_epmc,growing_epmc,pressure_epmc,red_list,part_used
+Anogeissus leiocarpa,2,2,7,7,2,2,,,,,,,,"Root, bark and leaf"
+Gnetum africanum,11,11,8,8,5,5,,,,,,,NT,Leaf
+Parkia biglobosa,18,18,49,49,16,16,,,,,,,,Seed and bark
+Khaya senegalensis,2,2,86,85,14,14,,,,,,,VU,Bark
+Prosopis africana,6,6,24,23,6,6,,,,,,,,Seed and bark
+Monodora myristica,3,3,8,7,3,3,,,,,,,,Seed
+Nauclea latifolia,1,1,1,1,2,2,,,,,,,,Root and stem bark
+Rauvolfia vomitoria,0,0,1,1,1,1,,,,,,,,Root bark
+Enantia chlorantha,0,0,2,2,1,1,,,,,,,,Bark
+Tetrapleura tetraptera,3,3,16,15,6,6,,,,,,,,Fruit
+Picralima nitida,9,6,5,5,1,1,,,,,,,,Seed
+Adansonia digitata,28,28,64,64,45,44,,,,,,,,Leaf and fruit
+Vitex doniana,4,4,22,22,10,10,,,,,,,,"Fruit, leaf and bark"
+Morinda lucida,0,0,3,3,3,3,,,,,,,,Leaf and bark
+Zanthoxylum zanthoxyloides,1,1,3,3,4,4,,,,,,,,Root
+Balanites aegyptiaca,5,5,49,49,17,17,,,,,,,,Fruit and kernel
+Acacia nilotica,11,11,157,157,5,5,,,,,,,,Pod and bark
+Xylopia aethiopica,5,5,3,3,5,5,,,,,,,,Dried fruit
+Guiera senegalensis,1,1,0,0,1,1,,,,,,,,Leaf
+Ricinodendron heudelotii,10,10,16,16,1,1,,,,,,,,Seed
+Vitellaria paradoxa,13,12,54,54,17,16,,,,,,,VU,Kernel
+Alstonia boonei,0,0,0,0,1,1,,,,,,,,Bark
+Tamarindus indica,24,24,131,130,13,13,,,,,,,,Fruit pulp
+Dialium guineense,2,2,13,13,2,2,,,,,,,,"Fruit, leaf and bark"
+Securidaca longipedunculata,1,1,7,7,8,8,,,,,,,,Root
+Annona senegalensis,2,2,3,3,1,1,,,,,,,,"Fruit, leaf and root"
+Cryptolepis sanguinolenta,0,0,0,0,1,1,,,,,,,,Root
