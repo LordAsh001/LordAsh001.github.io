@@ -2,7 +2,8 @@
 """Water atlas: river surface heights measured by the SWOT satellite (NASA/CNES).
 
 Reads SWOT river-reach heights from NASA PO.DAAC's open Hydrocron service for the
-reach nearest each flow point, and compares the last weeks with the same calendar
+stretches of the same river near each flow point (swot_reaches.json: at least 100 m
+wide and with a similar upstream area; chosen by hand from --find), and compares the last weeks with the same calendar
 dates in earlier years. Heights are metres above the EGM2008 geoid, not depth and
 not a gauge reading.
 
@@ -18,6 +19,7 @@ WINDOW = 45      # days of recent readings to compare
 MAX_GAP = 22     # days: longest gap bridged between two readings in an earlier year
 MAX_Q = 1        # reach_q: 0 good, 1 suspect (usable), 2 degraded, 3 bad
 MIN_DATES, MIN_YEARS = 2, 2
+CLEAR = 0.15     # metres: smaller differences are within the satellite's error
 
 def get(path, tries=4):
     for i in range(tries):
@@ -94,20 +96,36 @@ def find():
             o = readings(x['reach_id'])
             print(f"  {x['reach_id']} {km(x):5.1f} km  width {float(x['width']):6.0f}  area {float(x['facc']):9.0f}  {str(x.get('river_name'))[:24]:24} n={len(o)} usable={sum(k<=MAX_Q for *_, k in o)} last={o[-1][0] if o else '-'} {compare(o, dt.date.today().toordinal())}", flush=True)
 
+def station(r, today):
+    """Several stretches of the same river near the point: the middle value guards against one odd stretch."""
+    obs = {i: readings(i) for i in r['r']}
+    use = {i: [x for x in o if x[2] <= MAX_Q] for i, o in obs.items()}
+    use = {i: o for i, o in use.items() if o}
+    if not use: return None
+    first = next(iter(use))
+    cs = [c for c in (compare(obs[i], today) for i in use) if c]
+    out = {'km': r['km'], 'reach': first, 'last': use[first][-1][:2], 'cmp': None, 'obs': {i: [x[:2] for x in o] for i, o in use.items()}}
+    if cs:
+        ds = [c['d'] for c in cs]
+        y = {k: round(st.median([c['y'][k] for c in cs if k in c['y']]), 2) for k in sorted({k for c in cs for k in c['y']})}
+        d = round(st.median(ds), 2)
+        # A clear change needs every earlier year to point the same way.
+        clear = len(y) >= MIN_YEARS and abs(d) >= CLEAR and all(v * d > 0 for v in y.values()) and all(v * d > 0 for v in ds)
+        out['cmp'] = {'d': d, 'lo': min(ds), 'hi': max(ds), 'k': len(cs), 'n': max(c['n'] for c in cs), 'from': min(c['from'] for c in cs), 'to': max(c['to'] for c in cs), 'y': y, 'clear': clear}
+    return out
+
 def main():
     reaches = json.load(open(DATA / 'swot_reaches.json')); today = dt.date.today().toordinal()
     f = DATA / 'swot.json'; old = json.load(open(f))['g'] if f.exists() else {}
     out, failed = {}, []
     for gid, r in reaches.items():
-        try: o = readings(r['reach'])
+        try: s = station(r, today)
         except Exception as e:
             failed.append(gid); print('FAILED', gid, e)
             if gid in old: out[gid] = old[gid]
             continue
-        use = [x for x in o if x[2] <= MAX_Q]
-        if not use: print('no readings', gid); continue
-        out[gid] = {'reach': r['reach'], 'km': r['km'], 'last': use[-1][:2], 'cmp': compare(o, today), 'obs': [x[:2] for x in use]}
-        print(gid, len(use), out[gid]['last'], out[gid]['cmp'])
+        if not s: print('no readings', gid); continue
+        out[gid] = s; print(gid, s['last'], s['cmp'], flush=True)
     if len(failed) > len(reaches) / 2: sys.exit('Most stations failed; keeping the old file.')
     f.write_text(json.dumps({'checked': dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%dT%H:%MZ'), 'src': 'SWOT Level 2 River Single-Pass, NASA PO.DAAC Hydrocron', 'g': out}, separators=(',', ':')))
 

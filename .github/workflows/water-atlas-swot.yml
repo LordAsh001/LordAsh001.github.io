@@ -1,14 +1,32 @@
 name: "Water atlas: satellite river levels"
-# TEST BRANCH VERSION
+# Once a day: river surface heights from the SWOT satellite (NASA PO.DAAC). No key needed.
 on:
   push:
     branches: [swot-test]
+  schedule:
+    - cron: "23 4 * * *"
+  workflow_dispatch:
+
 permissions:
   contents: write
+
+concurrency:
+  group: water-atlas-swot
+  cancel-in-progress: false
+
 jobs:
   levels:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
-      - run: python3 -u .github/scripts/water_atlas_swot.py --find
+      - name: Read satellite river levels
+        run: python3 -u .github/scripts/water_atlas_swot.py
+      - name: Commit
+        run: |
+          git add water-atlas/data/swot.json
+          if git diff --cached --quiet; then echo "Nothing new."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Water atlas: satellite river levels"
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
