@@ -165,6 +165,48 @@
         "caption": "",
         "anchor": "Nigeria Waste Sites Atlas",
         "hidden": false
+      },
+      {
+        "src": "/images/tool-health-atlas.jpg",
+        "alt": "Screenshot of the Nigeria Health Atlas: a map of Nigeria with about 58,000 health facilities, coloured by level of care, beside the map filters.",
+        "caption": "",
+        "anchor": "Nigeria Health Atlas",
+        "hidden": false
+      },
+      {
+        "src": "/images/tool-peoples-atlas.jpg",
+        "alt": "Screenshot of the Nigeria Peoples & Cultures Atlas: a map of Nigeria's states shaded by the number of peoples recorded, beside a national overview.",
+        "caption": "",
+        "anchor": "Nigeria Peoples & Cultures Atlas",
+        "hidden": false
+      },
+      {
+        "src": "/images/tool-phytochemical-atlas.jpg",
+        "alt": "Screenshot of the Nigeria Phytochemical Atlas: a map of Nigeria's states shaded by records of one plant, roselle, beside its photo.",
+        "caption": "",
+        "anchor": "Nigeria Phytochemical Atlas",
+        "hidden": false
+      },
+      {
+        "src": "/images/tool-literature-landscape.jpg",
+        "alt": "Screenshot of the Nigeria Literature Landscape: the creative economy at a glance and the creative fields, from literature to music.",
+        "caption": "",
+        "anchor": "Nigeria Literature Landscape",
+        "hidden": false
+      },
+      {
+        "src": "/images/tool-diaspora-atlas.jpg",
+        "alt": "Screenshot of the Nigeria Diaspora Atlas: a world map shaded by the number of Nigeria-born people in each country, with Nigerian missions marked.",
+        "caption": "",
+        "anchor": "Nigeria Diaspora Atlas",
+        "hidden": false
+      },
+      {
+        "src": "/images/tool-history-atlas.jpg",
+        "alt": "Screenshot of the Nigeria History Atlas: a map of Nigeria's 36 states in 1996, coloured by the regions they came from.",
+        "caption": "",
+        "anchor": "Nigeria History Atlas",
+        "hidden": false
       }
     ]
   }
