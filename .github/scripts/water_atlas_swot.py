@@ -129,4 +129,5 @@ def main():
     if len(failed) > len(reaches) / 2: sys.exit('Most stations failed; keeping the old file.')
     f.write_text(json.dumps({'checked': dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%dT%H:%MZ'), 'src': 'SWOT Level 2 River Single-Pass, NASA PO.DAAC Hydrocron', 'g': out}, separators=(',', ':')))
 
-find() if '--find' in sys.argv else main()
+if __name__ == '__main__':
+    find() if '--find' in sys.argv else main()
