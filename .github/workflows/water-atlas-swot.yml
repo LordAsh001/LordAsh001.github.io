@@ -1,0 +1,14 @@
+name: "Water atlas: satellite river levels"
+# TEST BRANCH VERSION
+on:
+  push:
+    branches: [swot-test]
+permissions:
+  contents: write
+jobs:
+  levels:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -u .github/scripts/water_atlas_swot.py --find
